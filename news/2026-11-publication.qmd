@@ -1,6 +1,6 @@
 ---
 title: "[Publication title]"
-description: "Short one-sentence summary of the publication."
+description: "PREVIEW TEST - this line only exists on the test branch"
 date: 2026-11-15
 categories: [Paper]
 ---
