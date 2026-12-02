@@ -11,6 +11,7 @@ project:
 
 website:
   title: "C-MOOR"
+  site-url: https://science.c-moor.org/c-moor-website/
   description: "Real genomic data-science research experiences for undergraduates, starting in the first biology course."
   favicon: assets/favicon.svg
 
