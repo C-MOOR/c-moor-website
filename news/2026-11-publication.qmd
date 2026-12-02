@@ -1,6 +1,6 @@
 ---
 title: "[Publication title]"
-description: "Short one-sentence summary of the publication."
+description: "PREVIEW TEST 2 - cleanup check"
 date: 2026-11-15
 categories: [Paper]
 ---
