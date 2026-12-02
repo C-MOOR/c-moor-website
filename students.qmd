@@ -1,0 +1,33 @@
+---
+title: Students
+---
+
+::: {.page-intro}
+## Your path into research
+
+You do not need coding experience, a specific major, or a perfect transcript.
+You need curiosity — we teach the rest.
+:::
+
+## Step 1 — Take a miniCURE
+
+Your intro biology course can include a real research project: you'll analyze
+public genomic data with the same tools practicing scientists use.
+
+## Step 2 — Become a C-MOOR Scholar
+
+Students who complete a miniCURE can join the Scholars program: tutor students
+in later courses, present your work at conferences, and join a community of
+peers at community colleges, colleges and universities.
+
+## Step 3 — Internships and next steps
+
+C-MOOR runs virtual internships with partner labs and companies, and mentors
+help you plan transfer applications, graduate school, and careers.
+
+::: {.callout-tip}
+## Interested?
+
+Ask your instructor whether your course offers a miniCURE, or reach us through
+the [contact form](about.qmd#contact).
+:::

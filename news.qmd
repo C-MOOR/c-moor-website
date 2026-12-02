@@ -1,0 +1,8 @@
+---
+title: News and opportunities
+listing:
+  contents: news
+  type: grid
+  sort: "date desc"
+  categories: true
+---

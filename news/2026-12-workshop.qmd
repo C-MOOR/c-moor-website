@@ -1,0 +1,7 @@
+---
+title: "Instructor workshop announcement"
+description: "Virtual, two half-days — no prior data-science experience needed."
+date: 2026-12-01
+categories: [Workshop]
+---
+[Details: dates, registration link, what participants will do.]

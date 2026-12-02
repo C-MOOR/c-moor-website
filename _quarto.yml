@@ -1,0 +1,73 @@
+# ============================================================
+# Site-wide configuration. This YAML file controls everything
+# that is the same on every page: the top navigation bar, the
+# footer, the theme, and where output goes when you render.
+#
+# Full reference: https://quarto.org/docs/websites/
+# ============================================================
+
+project:
+  type: website
+
+website:
+  title: "C-MOOR"
+  description: "Real genomic data-science research experiences for undergraduates, starting in the first biology course."
+  favicon: assets/favicon.svg
+
+  # --- The orange strip and main navigation -------------------
+  # Quarto has no built-in "utility bar", so the Forum / Contact
+  # strip is drawn in styles.css (.utility-bar) and the nav
+  # below is the standard Quarto navbar.
+  navbar:
+    logo: assets/logo.svg
+    logo-alt: "C-MOOR home"
+    pinned: true
+    background: light
+    left:
+      - text: Reflections
+        href: reflections.qmd
+      - text: Teach
+        href: teach.qmd
+      - text: Students
+        href: students.qmd
+      - text: Mentor
+        href: mentor.qmd
+      - text: Internships
+        href: internships.qmd
+      - text: Impact
+        href: impact.qmd
+      - text: About
+        href: about.qmd
+    right:
+      - text: Forum
+        url: https://github.com/c-moor/discussions   # TODO: real forum URL
+      - text: Contact
+        href: about.qmd#contact
+      - text: Give
+        href: give.qmd
+        aria-label: Donate to C-MOOR
+
+  # --- Footer columns ------------------------------------------
+  page-footer:
+    border: false
+    center:
+      - text: "Educators · Students · Scientists · Companies · Supporters"
+
+  # Quarto adds a small "Built with Quarto" note; disable it here.
+  reader-mode: false
+
+# --- Formatting defaults applied to every page -----------------
+format:
+  html:
+    theme: cosmo          # base Bootstrap theme; _brand.yml recolors it
+    css: styles.css       # our custom layout styles (see below)
+    toc: false            # no table of contents in the sidebar
+    page-layout: full     # use the full page width (no sidebar)
+    link-external-newwindow: true
+    smooth-scroll: true
+
+# --- Execute settings (only matters for pages that run code) ---
+execute:
+  freeze: auto            # don't re-run code when only text changes
+
+editor: visual

@@ -1,0 +1,52 @@
+---
+# ---------------- Quarto page options for the homepage ----------------
+# "title" is used for the browser tab and any place the page title shows.
+title: C-MOOR
+
+# A "listing" pulls every file in news/ onto the homepage,
+# sorted newest first. You never touch the homepage to add news.
+listing:
+  id: news-block
+  contents: news
+  type: grid
+  sort: "date desc"
+  categories: false
+---
+
+<!-- Every section of the homepage lives in partials/<name>.html.
+     The {{< include ... >}} shortcode pastes that file in verbatim,
+     which avoids Quarto's markdown parser re-interpretation and keeps
+     each section independently editable. -->
+
+{{< include partials/hero.html >}}
+
+{{< include partials/stats.html >}}
+
+{{< include partials/reflections.html >}}
+
+{{< include partials/teach.html >}}
+
+{{< include partials/students.html >}}
+
+{{< include partials/panels.html >}}
+
+<!-- The news section needs the listing shortcode inline, so it is not
+     a partial. Everything inside ::: ... ::: is Quarto "fenced div"
+     syntax: an HTML <div> plus the listing engine attached to it. -->
+<style>#title-block-header{display:none}</style>
+
+<section class="section">
+<div class="wrap">
+<p class="eyebrow">Latest</p>
+<h2>News and opportunities</h2>
+
+::: {#news-block .news-grid}
+:::
+
+<p><a class="text-link" href="news.qmd">All news and opportunities →</a></p>
+</div>
+</section>
+
+{{< include partials/funders.html >}}
+
+{{< include partials/cta.html >}}

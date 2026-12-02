@@ -1,0 +1,7 @@
+---
+title: "Opportunity for students or partners"
+description: "One-sentence description of the opportunity."
+date: 2027-01-05
+categories: [Opportunity]
+---
+[Details and how to apply.]

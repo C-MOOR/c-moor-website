@@ -1,0 +1,26 @@
+---
+title: Impact
+---
+
+::: {.page-intro}
+## The evidence
+
+Numbers below are placeholders for the grant narrative — replace with your
+actual evaluation data.
+:::
+
+| Measure | Value | Notes |
+|---------|-------|-------|
+| Students reached | 1,000+ | across all institutions |
+| Students in first year of college | ~90% | of participants |
+| Institutions | [N] | community colleges and universities |
+| Instructors trained | [N] | through workshops |
+
+## Publications and presentations
+
+- [Publication title], *Journal*, year. — [link]
+- [Conference presentation], year. — [link]
+
+## Evaluation reports
+
+- [Annual evaluation report, year] — [link]

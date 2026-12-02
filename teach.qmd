@@ -1,0 +1,40 @@
+---
+title: Teach
+---
+
+::: {.page-intro}
+## Teach a miniCURE
+
+Free, open (CC-BY) research curricula designed to fit inside an intro biology
+course. No data-science background is assumed — for you or your students.
+:::
+
+## Available curricula
+
+| Curriculum | Topic | Status |
+|------------|-------|--------|
+| RNA-seq miniCURE | Differential expression analysis | Available |
+| 16S Gut Microbiome miniCURE | Microbiome community analysis | Available |
+| BioDGS miniCURE | Bioinformatics data skills | In revision |
+| Microbial Mysteries CURE | Unknown microbe identification | Available |
+| Single-cell RNA-seq CURE | Single-cell transcriptomics | Planned |
+| Model Organisms module | Comparative genomics | Planned |
+
+## What we provide
+
+- Full lesson materials, ready to teach as-is or adapt
+- Instructor training workshops (virtual, a few half-days)
+- Cloud compute and R environments for your students — no local setup
+- A mentor network of scientists who answer student questions
+
+## Upcoming workshops {#workshops}
+
+::: {.callout-note}
+## Next instructor workshop
+
+**[Month day, 2026]** — virtual, two half-days. Register with the contact form
+on the [About](about.qmd#contact) page.
+:::
+
+All curricula are released under CC-BY: use them, remix them, and tell us how
+it went.

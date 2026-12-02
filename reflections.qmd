@@ -1,0 +1,8 @@
+---
+title: Reflections
+listing:
+  contents: reflections
+  type: grid
+  sort: "date desc"
+  categories: true
+---

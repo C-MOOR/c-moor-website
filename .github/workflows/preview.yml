@@ -1,0 +1,51 @@
+# ============================================================
+# Pull-request preview
+#
+# Whenever someone opens or updates a pull request:
+#   1. The site is rendered from the PR's code
+#   2. The rendered copy is deployed to a subfolder of the
+#      live site:  c-moor.org/pr-preview/pr-<PR number>/
+#   3. A bot comments on the PR with the preview link
+#
+# When the PR is closed or merged, the preview folder is
+# deleted automatically. Nothing is linked from the main
+# site navigation, so previews are unlisted — though anyone
+# who knows the exact URL could still view one.
+#
+# The same action (rossjrw/pr-preview-action) handles deploy,
+# update, comment, and cleanup based on the event type.
+#
+# Full reference: https://github.com/rossjrw/pr-preview-action
+# ============================================================
+
+name: PR preview
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+
+permissions:
+  contents: write # push the preview into gh-pages
+  pull-requests: write # comment on the PR
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository (PR code)
+        if: github.event.action != 'closed'
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        if: github.event.action != 'closed'
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render site
+        if: github.event.action != 'closed'
+        uses: quarto-dev/quarto-actions/render@v2
+
+      - name: Deploy / update / remove preview
+        uses: rossjrw/pr-preview-action@v1
+        with:
+          source-dir: _site/
+          umbrella-dir: pr-preview

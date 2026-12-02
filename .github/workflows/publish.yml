@@ -1,0 +1,58 @@
+# ============================================================
+# Publish the live website
+#
+# Runs every time a change is merged to `main`:
+#   1. Installs Quarto on a fresh GitHub runner
+#   2. Renders the whole site into `_site/`
+#   3. Deploys `_site/` to the `gh-pages` branch
+#
+# GitHub Pages serves the `gh-pages` branch, which is what
+# makes the site appear at c-moor.org (and at the repo's
+# github.io address).
+#
+# NOTE: We deploy with JamesIves/github-pages-deploy-action
+# instead of quarto-dev/quarto-actions/publish because the
+# publish action force-wipes the whole branch — which would
+# delete every PR preview (pr-preview/*) each time we merge.
+# The `clean-exclude` option removes everything EXCEPT the
+# pr-preview folder, so previews survive merges.
+#
+# Full reference: https://quarto.org/docs/publishing/github-pages.html
+# ============================================================
+
+name: Publish site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # also allows manual runs from the Actions tab
+
+permissions:
+  contents: write # push to the gh-pages branch
+  pages: write
+  id-token: write
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+
+      - name: Render site
+        uses: quarto-dev/quarto-actions/render@v2
+
+      # Uncomment these two lines (and install R above) if any page
+      # runs R code chunks at render time:
+      # - uses: r-lib/actions/setup-r@v2
+      # - uses: r-lib/actions/setup-renv@v2
+
+      - name: Deploy to GitHub Pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: _site # the folder Quarto just rendered
+          clean-exclude: pr-preview # keep PR previews alive
+          force: false # add files, don't wipe the branch

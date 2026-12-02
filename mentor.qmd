@@ -1,0 +1,27 @@
+---
+title: Mentor
+---
+
+::: {.page-intro}
+## Share what you know with students starting out
+
+Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need
+feedback on posters, answers to career questions, and proof that people like
+them do science.
+:::
+
+## What mentoring looks like
+
+- **Poster feedback** — asynchronous written feedback, a few hours a month
+- **Q&A sessions** — answer student questions in a virtual session
+- **Career chats** — talk about your path, including the detours
+
+You choose how much you give and when. Everything is virtual and scheduled
+around your research.
+
+::: {.callout-note}
+## Become a mentor
+
+Email us through the [contact form](about.qmd#contact) with "mentor" in the
+subject line, and we'll send the onboarding details.
+:::

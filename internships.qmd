@@ -1,0 +1,28 @@
+---
+title: Internships
+---
+
+::: {.page-intro}
+## Host or sponsor a C-MOOR virtual intern
+
+Our scholars arrive with real research skills, built in the classroom.
+:::
+
+## What scholars can do
+
+- **R and Bioconductor on cloud platforms** — tidy, plot, and model data
+- **RNA-seq analysis through differential expression** — from raw counts to
+  interpretable results
+- **Scientific posters and presentations** — they present at real conferences
+
+## How hosting works
+
+1. Tell us your project and the skills it needs
+2. We match you with scholars and agree on scope
+3. The internship runs virtually, typically 8–10 weeks
+
+## Sponsoring an internship {#sponsor}
+
+Sponsorships fund scholar stipends and keep participation free for students at
+community colleges and under-resourced institutions. [Contact us](about.qmd#contact)
+to discuss sponsoring.

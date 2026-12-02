@@ -1,0 +1,8 @@
+---
+title: "[Title of an invited instructor or student post]"
+description: "A shorter excerpt from a recent invited post."
+date: 2026-10-20
+categories: [Instructor voice]
+author: "[Name] · [Institution]"
+---
+[The invited post.]

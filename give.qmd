@@ -1,0 +1,22 @@
+---
+title: Give
+---
+
+::: {.page-intro}
+## Help the next student start
+
+Your gift funds student stipends, cloud compute, and instructor training.
+:::
+
+[Donation platform embed or link goes here — e.g. campus foundation page.]
+
+## What your gift supports
+
+- **$50** — cloud compute for one student for a semester
+- **$250** — a scholar's conference poster printing
+- **$1,000** — a mentorship cohort for one course
+
+## Other ways to help
+
+[Mentor a student](mentor.qmd) · [Host an intern](internships.qmd) ·
+[Partner with us](about.qmd#contact)

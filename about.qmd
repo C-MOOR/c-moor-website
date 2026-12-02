@@ -1,0 +1,33 @@
+---
+title: About
+---
+
+::: {.page-intro}
+## About C-MOOR
+
+C-MOOR (Community-driven Open Microbiome & Omics Research) brings free, open
+genomic data-science research experiences to students at all institutions.
+:::
+
+## Who we are
+
+- **Rosa Alcazar** — Co-founder. [short bio]
+- **[Name]** — Co-founder. [short bio]
+- **[Name]** — [role]. [short bio]
+
+## Values
+
+**Human dignity.** [one sentence]
+**Opportunity.** [one sentence]
+**Community.** [one sentence]
+
+## Funding
+
+C-MOOR is supported by NSF IUSE #6621013 and NIH NHGRI UESHHG013799, with
+support from Carnegie Science.
+
+## Contact {#contact}
+
+- **Email:** [hello@c-moor.org]
+- **Forum:** [link]
+- **Newsletter:** [signup link]

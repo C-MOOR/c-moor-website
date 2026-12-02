@@ -1,0 +1,42 @@
+# ============================================================
+# Quarto brand file — the single source of truth for how the
+# site LOOKS. Change a color here and it changes everywhere
+# (headings, buttons, links, charts...). See:
+#   https://quarto.org/docs/brands/
+# ============================================================
+meta:
+  name: C-MOOR
+  link:
+    url: https://www.c-moor.org
+
+color:
+  # core palette, defined once:
+  foreground: "#14232B"   # near-black navy — body text
+  background: "#FFFFFF"   # white
+  primary:    "#0D6A72"   # C-MOOR teal — links, headings, buttons
+  secondary:  "#E89B3C"   # warm orange — the "action" color (Give, Donate)
+  tertiary:   "#8FBF4D"   # green — small accents
+  # lighter tints derived from the teal (section backgrounds):
+  palette:
+    teal-dark:   "#0A5056"   # deep teal — footer / dark cards
+    teal-light:  "#EAF3F3"   # pale teal wash — hero, tinted sections
+    teal-mist:   "#F4F8F8"   # barely-there teal — alternating rows
+    slate:       "#5B6B72"   # muted gray-teal — secondary text
+    line:        "#D8E0E2"   # hairline borders
+
+typography:
+  # Load two Google fonts: Inter Tight for headings, Inter for body.
+  fonts:
+    - family: Inter Tight
+      source: google
+      weight: [400, 600, 700, 800]
+      style: [normal]
+    - family: Inter
+      source: google
+      weight: [400, 500, 600, 700]
+      style: [normal, italic]
+  headings:
+    family: Inter Tight
+    weight: 700
+  base:
+    family: Inter
