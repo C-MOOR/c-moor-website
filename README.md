@@ -110,6 +110,54 @@ Previews are unlisted — nothing on the live site links to them — but anyone
 who knows the exact URL could still open one. Don't put draft content in a
 preview that must stay secret.
 
+## Previewing before you open a PR
+
+The PR preview is for review and sign-off. Before you get that far, use one
+of these two faster loops so that only *finished* work ever opens a PR.
+
+### Loop 1 — on your own laptop (same as OTTR books)
+
+1. Install Quarto: <https://quarto.org/docs/get-started> (one download).
+2. In the repo folder, run:
+
+   ```bash
+   quarto preview .
+   ```
+
+3. A browser tab opens at `http://localhost:<port>` (the port prints in the
+   terminal — Quarto picks a free one and shows it). Edit any `.qmd` file and
+   save: the page refreshes automatically. This watches the whole site, so
+   you can navigate normally.
+
+This is read-only live preview — nothing is written back to `_site/`, and
+nothing leaves your computer.
+
+### Loop 2 — on Zo (for AI-assisted edits)
+
+When you ask Zo to make changes, Zo edits the copy in your workspace, runs
+`quarto render`, and serves the result from a private staging server on your
+Zo machine:
+
+**https://cmoor-website-preview-syork.zo.computer**
+
+It is private (requires signing in to your Zo account), it always reflects
+the *current working copy* — ahead of `main`, ahead of any PR — and it
+updates the moment Zo re-renders. Treat it as "the rough draft": poke it,
+request changes freely. Only when it looks right does a branch + PR get
+opened, at which point the GitHub preview gives you the final check.
+
+**Suggested rhythm:** iterate on the Zo staging site → when happy, open one
+PR containing the whole change → review the GitHub preview → merge. One PR
+per *feature*, not per tweak, keeps notification noise down.
+
+### Taming notifications
+
+- Watch level: set **Custom → Issues and Pull Requests** for the repo, or
+  unwatch it entirely and rely on @-mentions.
+- Each PR comment triggers an email; batched PRs are the main fix (above).
+- In Settings → Notifications you can also route GitHub mail to a filtered
+  folder so it never lands in your primary inbox.
+
 ## The two workflows
 
 Both live in `.github/workflows/`:
