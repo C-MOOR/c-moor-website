@@ -32,8 +32,9 @@ jobs:
   preview:
     runs-on: ubuntu-latest
     steps:
+      # Checked out on every run: the preview action needs a git
+      # repository to deploy into, even when removing a preview.
       - name: Check out repository (PR code)
-        if: github.event.action != 'closed'
         uses: actions/checkout@v4
 
       - name: Set up Quarto
