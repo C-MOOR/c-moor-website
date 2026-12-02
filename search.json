@@ -77,6 +77,41 @@
     "text": "[The reflection itself — a few paragraphs, first person.]"
   },
   {
+    "objectID": "instructors/katherine-cox.html",
+    "href": "instructors/katherine-cox.html",
+    "title": "Katherine Cox",
+    "section": "",
+    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#katherine-cox",
+    "href": "instructors/katherine-cox.html#katherine-cox",
+    "title": "Katherine Cox",
+    "section": "",
+    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#about",
+    "href": "instructors/katherine-cox.html#about",
+    "title": "Katherine Cox",
+    "section": "About",
+    "text": "About\nI am an assistant research scientist working under Dr. Joel Schildbach at Johns Hopkins University. Currently, I am the Director of C-MOOR and am collaborating with Dr. Frederick Tan at the Carnegie Institution Department of Embryology to develop curricula and online tutorials teaching bioinformatics. I am particularly excited about using technology to enhance education, and want to use C-MOOR to help my students learn how real scientific research is being done today and participate in discovering the secrets of biology using data analysis."
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#interests",
+    "href": "instructors/katherine-cox.html#interests",
+    "title": "Katherine Cox",
+    "section": "Interests",
+    "text": "Interests\n\nBioinformatics\nTeaching\nR\nWeb development\nEducation research"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#education",
+    "href": "instructors/katherine-cox.html#education",
+    "title": "Katherine Cox",
+    "section": "Education",
+    "text": "Education\n\nPreparing Future Faculty Teaching Academy, 2018 — Johns Hopkins University\nPhD in Biology, 2017 — Johns Hopkins University\nBS in Biology, 2009 — Cornell University\nAS in Biology, 2007 — West Valley Community College"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "C-MOOR",
@@ -89,6 +124,97 @@
     "title": "Reflections",
     "section": "",
     "text": "Rosa Alcazar on dignity, data, and who gets to do science\n\n\n\nFrom Rosa\n\n\n\nWhy C-MOOR exists, in the co-founder’s own words.\n\n\n\nRosa Alcazar\n\n\nNov 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Title of an invited instructor or student post]\n\n\n\nInstructor voice\n\n\n\nA shorter excerpt from a recent invited post.\n\n\n\n[Name] · [Institution]\n\n\nOct 20, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "teach.html",
+    "href": "teach.html",
+    "title": "Teach",
+    "section": "",
+    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
+  },
+  {
+    "objectID": "teach.html#teach-a-minicure",
+    "href": "teach.html#teach-a-minicure",
+    "title": "Teach",
+    "section": "",
+    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
+  },
+  {
+    "objectID": "teach.html#available-curricula",
+    "href": "teach.html#available-curricula",
+    "title": "Teach",
+    "section": "Available curricula",
+    "text": "Available curricula\n\n\n\n\n\n\n\n\nCurriculum\nTopic\nStatus\n\n\n\n\nRNA-seq miniCURE\nDifferential expression analysis\nAvailable\n\n\n16S Gut Microbiome miniCURE\nMicrobiome community analysis\nAvailable\n\n\nBioDGS miniCURE\nBioinformatics data skills\nIn revision\n\n\nMicrobial Mysteries CURE\nUnknown microbe identification\nAvailable\n\n\nSingle-cell RNA-seq CURE\nSingle-cell transcriptomics\nPlanned\n\n\nModel Organisms module\nComparative genomics\nPlanned"
+  },
+  {
+    "objectID": "teach.html#what-we-provide",
+    "href": "teach.html#what-we-provide",
+    "title": "Teach",
+    "section": "What we provide",
+    "text": "What we provide\n\nFull lesson materials, ready to teach as-is or adapt\nInstructor training workshops (virtual, a few half-days)\nCloud compute and R environments for your students — no local setup\nA mentor network of scientists who answer student questions"
+  },
+  {
+    "objectID": "teach.html#workshops",
+    "href": "teach.html#workshops",
+    "title": "Teach",
+    "section": "Upcoming workshops",
+    "text": "Upcoming workshops\n\n\n\n\n\n\nNoteNext instructor workshop\n\n\n\n[Month day, 2026] — virtual, two half-days. Register with the contact form on the About page.\n\n\nAll curricula are released under CC-BY: use them, remix them, and tell us how it went."
+  },
+  {
+    "objectID": "mentor.html",
+    "href": "mentor.html",
+    "title": "Mentor",
+    "section": "",
+    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
+  },
+  {
+    "objectID": "mentor.html#share-what-you-know-with-students-starting-out",
+    "href": "mentor.html#share-what-you-know-with-students-starting-out",
+    "title": "Mentor",
+    "section": "",
+    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
+  },
+  {
+    "objectID": "mentor.html#what-mentoring-looks-like",
+    "href": "mentor.html#what-mentoring-looks-like",
+    "title": "Mentor",
+    "section": "What mentoring looks like",
+    "text": "What mentoring looks like\n\nPoster feedback — asynchronous written feedback, a few hours a month\nQ&A sessions — answer student questions in a virtual session\nCareer chats — talk about your path, including the detours\n\nYou choose how much you give and when. Everything is virtual and scheduled around your research.\n\n\n\n\n\n\nNoteBecome a mentor\n\n\n\nEmail us through the contact form with “mentor” in the subject line, and we’ll send the onboarding details."
+  },
+  {
+    "objectID": "students.html",
+    "href": "students.html",
+    "title": "Students",
+    "section": "",
+    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
+  },
+  {
+    "objectID": "students.html#your-path-into-research",
+    "href": "students.html#your-path-into-research",
+    "title": "Students",
+    "section": "",
+    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
+  },
+  {
+    "objectID": "students.html#step-1-take-a-minicure",
+    "href": "students.html#step-1-take-a-minicure",
+    "title": "Students",
+    "section": "Step 1 — Take a miniCURE",
+    "text": "Step 1 — Take a miniCURE\nYour intro biology course can include a real research project: you’ll analyze public genomic data with the same tools practicing scientists use."
+  },
+  {
+    "objectID": "students.html#step-2-become-a-c-moor-scholar",
+    "href": "students.html#step-2-become-a-c-moor-scholar",
+    "title": "Students",
+    "section": "Step 2 — Become a C-MOOR Scholar",
+    "text": "Step 2 — Become a C-MOOR Scholar\nStudents who complete a miniCURE can join the Scholars program: tutor students in later courses, present your work at conferences, and join a community of peers at community colleges, colleges and universities."
+  },
+  {
+    "objectID": "students.html#step-3-internships-and-next-steps",
+    "href": "students.html#step-3-internships-and-next-steps",
+    "title": "Students",
+    "section": "Step 3 — Internships and next steps",
+    "text": "Step 3 — Internships and next steps\nC-MOOR runs virtual internships with partner labs and companies, and mentors help you plan transfer applications, graduate school, and careers.\n\n\n\n\n\n\nTipInterested?\n\n\n\nAsk your instructor whether your course offers a miniCURE, or reach us through the contact form."
   },
   {
     "objectID": "about.html",
@@ -133,95 +259,11 @@
     "text": "Contact\n\nEmail: [hello@c-moor.org]\nForum: [link]\nNewsletter: [signup link]"
   },
   {
-    "objectID": "students.html",
-    "href": "students.html",
-    "title": "Students",
+    "objectID": "instructors.html",
+    "href": "instructors.html",
+    "title": "Instructors",
     "section": "",
-    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
-  },
-  {
-    "objectID": "students.html#your-path-into-research",
-    "href": "students.html#your-path-into-research",
-    "title": "Students",
-    "section": "",
-    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
-  },
-  {
-    "objectID": "students.html#step-1-take-a-minicure",
-    "href": "students.html#step-1-take-a-minicure",
-    "title": "Students",
-    "section": "Step 1 — Take a miniCURE",
-    "text": "Step 1 — Take a miniCURE\nYour intro biology course can include a real research project: you’ll analyze public genomic data with the same tools practicing scientists use."
-  },
-  {
-    "objectID": "students.html#step-2-become-a-c-moor-scholar",
-    "href": "students.html#step-2-become-a-c-moor-scholar",
-    "title": "Students",
-    "section": "Step 2 — Become a C-MOOR Scholar",
-    "text": "Step 2 — Become a C-MOOR Scholar\nStudents who complete a miniCURE can join the Scholars program: tutor students in later courses, present your work at conferences, and join a community of peers at community colleges, colleges and universities."
-  },
-  {
-    "objectID": "students.html#step-3-internships-and-next-steps",
-    "href": "students.html#step-3-internships-and-next-steps",
-    "title": "Students",
-    "section": "Step 3 — Internships and next steps",
-    "text": "Step 3 — Internships and next steps\nC-MOOR runs virtual internships with partner labs and companies, and mentors help you plan transfer applications, graduate school, and careers.\n\n\n\n\n\n\nTipInterested?\n\n\n\nAsk your instructor whether your course offers a miniCURE, or reach us through the contact form."
-  },
-  {
-    "objectID": "mentor.html",
-    "href": "mentor.html",
-    "title": "Mentor",
-    "section": "",
-    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
-  },
-  {
-    "objectID": "mentor.html#share-what-you-know-with-students-starting-out",
-    "href": "mentor.html#share-what-you-know-with-students-starting-out",
-    "title": "Mentor",
-    "section": "",
-    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
-  },
-  {
-    "objectID": "mentor.html#what-mentoring-looks-like",
-    "href": "mentor.html#what-mentoring-looks-like",
-    "title": "Mentor",
-    "section": "What mentoring looks like",
-    "text": "What mentoring looks like\n\nPoster feedback — asynchronous written feedback, a few hours a month\nQ&A sessions — answer student questions in a virtual session\nCareer chats — talk about your path, including the detours\n\nYou choose how much you give and when. Everything is virtual and scheduled around your research.\n\n\n\n\n\n\nNoteBecome a mentor\n\n\n\nEmail us through the contact form with “mentor” in the subject line, and we’ll send the onboarding details."
-  },
-  {
-    "objectID": "teach.html",
-    "href": "teach.html",
-    "title": "Teach",
-    "section": "",
-    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
-  },
-  {
-    "objectID": "teach.html#teach-a-minicure",
-    "href": "teach.html#teach-a-minicure",
-    "title": "Teach",
-    "section": "",
-    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
-  },
-  {
-    "objectID": "teach.html#available-curricula",
-    "href": "teach.html#available-curricula",
-    "title": "Teach",
-    "section": "Available curricula",
-    "text": "Available curricula\n\n\n\n\n\n\n\n\nCurriculum\nTopic\nStatus\n\n\n\n\nRNA-seq miniCURE\nDifferential expression analysis\nAvailable\n\n\n16S Gut Microbiome miniCURE\nMicrobiome community analysis\nAvailable\n\n\nBioDGS miniCURE\nBioinformatics data skills\nIn revision\n\n\nMicrobial Mysteries CURE\nUnknown microbe identification\nAvailable\n\n\nSingle-cell RNA-seq CURE\nSingle-cell transcriptomics\nPlanned\n\n\nModel Organisms module\nComparative genomics\nPlanned"
-  },
-  {
-    "objectID": "teach.html#what-we-provide",
-    "href": "teach.html#what-we-provide",
-    "title": "Teach",
-    "section": "What we provide",
-    "text": "What we provide\n\nFull lesson materials, ready to teach as-is or adapt\nInstructor training workshops (virtual, a few half-days)\nCloud compute and R environments for your students — no local setup\nA mentor network of scientists who answer student questions"
-  },
-  {
-    "objectID": "teach.html#workshops",
-    "href": "teach.html#workshops",
-    "title": "Teach",
-    "section": "Upcoming workshops",
-    "text": "Upcoming workshops\n\n\n\n\n\n\nNoteNext instructor workshop\n\n\n\n[Month day, 2026] — virtual, two half-days. Register with the contact form on the About page.\n\n\nAll curricula are released under CC-BY: use them, remix them, and tell us how it went."
+    "text": "C-MOOR instructors bring authentic genomic data-science research into their courses. Each profile below describes the instructor, where they teach, and how they use C-MOOR materials.\nWant to be listed here? Reach out — we would love to feature your course.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKatherine Cox\n\n\n\nCarnegie Institution for Science\n\nJohns Hopkins University\n\n\n\nC-MOOR Director & Assistant Research Scientist, Biology\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRosa Alcazar\n\n\n\nClovis Community College\n\n\n\nBiology Instructor & Former C-MOOR Director\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "give.html",
@@ -257,6 +299,34 @@
     "title": "News and opportunities",
     "section": "",
     "text": "Opportunity for students or partners\n\n\n\nOpportunity\n\n\n\nOne-sentence description of the opportunity.\n\n\n\n\n\n\nJan 5, 2027\n\n\n\n\n\n\n\n\n\n\n\nInstructor workshop announcement\n\n\n\nWorkshop\n\n\n\nVirtual, two half-days — no prior data-science experience needed.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Publication title]\n\n\n\nPaper\n\n\n\nShort one-sentence summary of the publication.\n\n\n\n\n\n\nNov 15, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html",
+    "href": "instructors/rosa-alcazar.html",
+    "title": "Rosa Alcazar",
+    "section": "",
+    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#rosa-alcazar",
+    "href": "instructors/rosa-alcazar.html#rosa-alcazar",
+    "title": "Rosa Alcazar",
+    "section": "",
+    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#about",
+    "href": "instructors/rosa-alcazar.html#about",
+    "title": "Rosa Alcazar",
+    "section": "About",
+    "text": "About\nI am an Instructor at Clovis Community College and the former Director of C-MOOR. I use the C-MOOR platform in our Biology for Majors course, BIOL11A. In addition, C-MOOR is a central component of our new course, Research in Biology, BIOL12. These courses provide our students with authentic data science research opportunities and prepare them for rigorous upper-level courses after transfer. My goal is to narrow the STEM gap for minority and first-generation college students, and to provide all students with an authentic research experience."
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#education",
+    "href": "instructors/rosa-alcazar.html#education",
+    "title": "Rosa Alcazar",
+    "section": "Education",
+    "text": "Education\n\nPostdoc in Behavioral Neuroscience, 2009–2015 — Stanford University\nPhD in Biology, 2007 — Johns Hopkins University\nBS in Biology, 1998 — University of California, Riverside\nAS in Business Administration and Management, 1995 — Pasadena City College"
   },
   {
     "objectID": "reflections/instructor-voice.html",

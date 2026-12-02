@@ -15,6 +15,13 @@
     ]
   },
   {
+    "listing": "/instructors.html",
+    "items": [
+      "/instructors/katherine-cox.html",
+      "/instructors/rosa-alcazar.html"
+    ]
+  },
+  {
     "listing": "/news.html",
     "items": [
       "/news/2027-01-opportunity.html",
