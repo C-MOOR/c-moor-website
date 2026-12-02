@@ -145,3 +145,21 @@ Everything so far renders without R. If you add a `.qmd` page with R chunks
 setup steps listed (commented out) in `publish.yml` and `preview.yml`.
 Note `execute: freeze: auto` is already set in `_quarto.yml`: code only
 re-runs when its inputs change, keeping builds fast.
+
+## How to add an instructor profile
+
+1. Copy `instructors/katherine-cox.qmd` (the template file) to
+   `instructors/first-last.qmd` (lowercase, hyphenated).
+2. Save the photo in `instructors/img/first-last.jpg` — square, about
+   800 px, renamed for humans.
+3. Edit the front matter: `title` (name), `description` (one-line role),
+   `image` (path to the photo), `categories` (institutions). Edit the body
+   (About, Education, ...).
+4. Push the branch and open a pull request — the preview link will appear
+   as a comment. Merge when reviewed; the live site updates ~1 min later.
+
+No other files need to change: the Instructors page is a "listing" that
+picks up every profile in `instructors/` automatically (same pattern as
+news). Each profile page references its own small stylesheet
+(`instructors/profile.css`) that hides Quarto's automatic title block,
+since the photo header replaces it.
