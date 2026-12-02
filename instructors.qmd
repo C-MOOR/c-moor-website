@@ -1,0 +1,18 @@
+---
+title: "Instructors"
+description: "Meet the instructors who teach with C-MOOR curricula."
+listing:
+  contents: instructors
+  type: grid
+  sort: "title asc"
+  categories: true
+  sort-ui: false
+  filter-ui: false
+---
+
+C-MOOR instructors bring authentic genomic data-science research into their
+courses. Each profile below describes the instructor, where they teach, and
+how they use C-MOOR materials.
+
+Want to be listed here? [Reach out](about.qmd#contact) — we would love to
+feature your course.

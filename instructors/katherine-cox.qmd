@@ -1,0 +1,55 @@
+---
+# =============================================================
+# Instructor profile — copy this file and edit it to add yourself.
+# Fields:
+#   title       full name (shows on the Instructors listing)
+#   description one-line role statement (shows on the card)
+#   image       your photo, saved in img/ (square, ~800px)
+#   categories  institutions (shown as tags on the card)
+# =============================================================
+title: "Katherine Cox"
+description: "C-MOOR Director & Assistant Research Scientist, Biology"
+image: "img/katherine-cox.jpg"
+categories:
+  - Carnegie Institution for Science
+  - Johns Hopkins University
+css: profile.css
+---
+
+::: {.profile-head}
+![](img/katherine-cox.jpg){.profile-photo}
+
+## Katherine Cox
+
+<span class="profile-roles">C-MOOR Director</span> · Assistant Research
+Scientist, Biology
+
+<span class="profile-inst">Carnegie Institution for Science ·
+Johns Hopkins University</span>
+:::
+
+## About
+
+I am an assistant research scientist working under Dr. Joel Schildbach at
+Johns Hopkins University. Currently, I am the Director of C-MOOR and am
+collaborating with Dr. Frederick Tan at the Carnegie Institution Department
+of Embryology to develop curricula and online tutorials teaching
+bioinformatics. I am particularly excited about using technology to enhance
+education, and want to use C-MOOR to help my students learn how real
+scientific research is being done today and participate in discovering the
+secrets of biology using data analysis.
+
+## Interests
+
+- Bioinformatics
+- Teaching
+- R
+- Web development
+- Education research
+
+## Education
+
+- Preparing Future Faculty Teaching Academy, 2018 — Johns Hopkins University
+- PhD in Biology, 2017 — Johns Hopkins University
+- BS in Biology, 2009 — Cornell University
+- AS in Biology, 2007 — West Valley Community College

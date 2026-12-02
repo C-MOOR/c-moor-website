@@ -1,0 +1,45 @@
+---
+# =============================================================
+# Instructor profile — copy this file and edit it to add yourself.
+# Fields:
+#   title       full name (shows on the Instructors listing)
+#   description one-line role statement (shows on the card)
+#   image       your photo, saved in img/ (square, ~800px)
+#   categories  institutions (shown as tags on the card)
+# =============================================================
+title: "Rosa Alcazar"
+description: "Biology Instructor & Former C-MOOR Director"
+image: "img/rosa-alcazar.jpg"
+categories:
+  - Clovis Community College
+css: profile.css
+---
+
+::: {.profile-head}
+![](img/rosa-alcazar.jpg){.profile-photo}
+
+## Rosa Alcazar
+
+<span class="profile-roles">Biology Instructor</span> · Former C-MOOR
+Director
+
+<span class="profile-inst">Clovis Community College</span>
+:::
+
+## About
+
+I am an Instructor at Clovis Community College and the former Director of
+C-MOOR. I use the C-MOOR platform in our Biology for Majors course, BIOL11A.
+In addition, C-MOOR is a central component of our new course, Research in
+Biology, BIOL12. These courses provide our students with authentic data
+science research opportunities and prepare them for rigorous upper-level
+courses after transfer. My goal is to narrow the STEM gap for minority and
+first-generation college students, and to provide all students with an
+authentic research experience.
+
+## Education
+
+- Postdoc in Behavioral Neuroscience, 2009–2015 — Stanford University
+- PhD in Biology, 2007 — Johns Hopkins University
+- BS in Biology, 1998 — University of California, Riverside
+- AS in Business Administration and Management, 1995 — Pasadena City College

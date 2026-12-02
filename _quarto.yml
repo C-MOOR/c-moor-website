@@ -29,6 +29,8 @@ website:
         href: reflections.qmd
       - text: Teach
         href: teach.qmd
+      - text: Instructors
+        href: instructors.qmd
       - text: Students
         href: students.qmd
       - text: Mentor

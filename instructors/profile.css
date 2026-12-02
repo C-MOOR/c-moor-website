@@ -1,0 +1,3 @@
+/* Instructor profile pages: the photo + roles header replaces
+   Quarto's automatic title block, so hide the automatic one. */
+#title-block-header { display: none; }
