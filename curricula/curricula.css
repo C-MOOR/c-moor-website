@@ -22,8 +22,8 @@
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--teal);
-  background: var(--teal-light);
+  color: var(--blue);
+  background: var(--sky-pale);
   border-radius: 4px;
   padding: .18rem .55rem;
   margin-bottom: .45rem;
@@ -40,7 +40,7 @@
   display: flex;
   gap: 2.2rem;
   flex-wrap: wrap;
-  background: var(--teal-mist);
+  background: var(--mist);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: .9rem 1.2rem;
@@ -53,7 +53,7 @@
 .curriculum-facts-strip .fact strong {
   display: block;
   font-size: 1.15rem;
-  color: var(--teal-dark);
+  color: var(--blue-deep);
 }
 
 /* ---- Module list ------------------------------------------- */
@@ -74,7 +74,7 @@
 
 /* ---- OTTR book call-to-action ------------------------------- */
 .curriculum-cta {
-  background: var(--teal-dark);
+  background: var(--blue-deep);
   border-radius: 10px;
   color: #fff;
   padding: 1.4rem 1.6rem;

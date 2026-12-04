@@ -13,7 +13,7 @@ website:
   title: "C-MOOR"
   site-url: https://science.c-moor.org/c-moor-website/
   description: "Real genomic data-science research experiences for undergraduates, starting in the first biology course."
-  favicon: assets/favicon.svg
+  favicon: assets/favicon.png
 
   # --- The orange strip and main navigation -------------------
   # Quarto has no built-in "utility bar", so the Forum / Contact
