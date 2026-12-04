@@ -42,501 +42,102 @@
     "text": "[Details and how to apply.]"
   },
   {
-    "objectID": "curricula/rna-seq.html",
-    "href": "curricula/rna-seq.html",
-    "title": "RNA-seq miniCURE",
+    "objectID": "curricula/model-organisms-biological-databases.html",
+    "href": "curricula/model-organisms-biological-databases.html",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "",
-    "text": "miniCURE\n\n\nStudents analyze real RNA-seq data from a published study on the genetic basis of fly behavior, learning the standard gene-expression analysis pipeline as they go."
+    "text": "CURE\n\n\nSome description here. This is a test to add a new curricula"
   },
   {
-    "objectID": "curricula/rna-seq.html#rna-seq-minicure",
-    "href": "curricula/rna-seq.html#rna-seq-minicure",
-    "title": "RNA-seq miniCURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#model-organisms-and-biological-databases-module",
+    "href": "curricula/model-organisms-biological-databases.html#model-organisms-and-biological-databases-module",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "",
-    "text": "Students analyze real RNA-seq data from a published study on the genetic basis of fly behavior, learning the standard gene-expression analysis pipeline as they go."
+    "text": "Some description here. This is a test to add a new curricula"
   },
   {
-    "objectID": "curricula/rna-seq.html#about-this-curriculum",
-    "href": "curricula/rna-seq.html#about-this-curriculum",
-    "title": "RNA-seq miniCURE",
-    "section": "About this curriculum",
-    "text": "About this curriculum\nThe RNA-seq miniCURE walks students through a complete transcriptomics investigation using published Drosophila data: they form hypotheses, explore the literature, run the RNA-seq analysis pipeline (from raw counts to differential expression), and present their findings as a scientific poster. The miniCURE format concentrates the core research experience into a short series of modules so it can fit inside an existing intro biology course.\nNo prior coding experience is assumed — analysis is done through guided activities in R, with every step explained."
-  },
-  {
-    "objectID": "curricula/rna-seq.html#what-students-do",
-    "href": "curricula/rna-seq.html#what-students-do",
-    "title": "RNA-seq miniCURE",
-    "section": "What students do",
-    "text": "What students do\n\nFoundations. Scientific literature, model organisms, biological databases, and onboarding to the analysis platforms.\nAnalysis skills. RNA-seq analysis and differential gene expression, working with the course dataset.\nResearch project. Students pick from additional datasets, run their own analysis, and present results as a scientific poster."
-  },
-  {
-    "objectID": "curricula/rna-seq.html#modules",
-    "href": "curricula/rna-seq.html#modules",
-    "title": "RNA-seq miniCURE",
-    "section": "Modules",
-    "text": "Modules\n\n\nIntroduction\nScientific Literature\nModel Organisms and Databases\nRNA-seq Analysis\nDifferential Gene Expression\nKickstart Project Work\nAdditional Datasets\nConducting Research\nScientific Posters"
-  },
-  {
-    "objectID": "curricula/rna-seq.html#datasets",
-    "href": "curricula/rna-seq.html#datasets",
-    "title": "RNA-seq miniCURE",
-    "section": "Datasets",
-    "text": "Datasets\n\n\nFly RNA-seq dataset — gene-expression data from a published Drosophila study on behavior, the main dataset for the course.\nMouse brain RNA-seq — an extension dataset students can choose for their independent project work."
-  },
-  {
-    "objectID": "curricula/rna-seq.html#explore-the-full-curriculum",
-    "href": "curricula/rna-seq.html#explore-the-full-curriculum",
-    "title": "RNA-seq miniCURE",
-    "section": "Explore the full curriculum",
-    "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/miniCURE-RNA-seq.\nOpen the book →"
-  },
-  {
-    "objectID": "curricula/microbial-mysteries.html",
-    "href": "curricula/microbial-mysteries.html",
-    "title": "Microbial Mysteries CURE",
-    "section": "",
-    "text": "CURE\n\n\nA semester-long CURE where students identify unknown microbes from soil, assemble their genomes, and search them for antimicrobial resistance genes."
-  },
-  {
-    "objectID": "curricula/microbial-mysteries.html#microbial-mysteries-cure",
-    "href": "curricula/microbial-mysteries.html#microbial-mysteries-cure",
-    "title": "Microbial Mysteries CURE",
-    "section": "",
-    "text": "A semester-long CURE where students identify unknown microbes from soil, assemble their genomes, and search them for antimicrobial resistance genes."
-  },
-  {
-    "objectID": "curricula/microbial-mysteries.html#about-this-curriculum",
-    "href": "curricula/microbial-mysteries.html#about-this-curriculum",
-    "title": "Microbial Mysteries CURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#about-this-curriculum",
+    "href": "curricula/model-organisms-biological-databases.html#about-this-curriculum",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "About this curriculum",
     "text": "About this curriculum\nMicrobial Mysteries is a full CURE — a longer-format research course compared with the miniCUREs. Students are given “mystery” microbial genomes assembled from soil metagenomes and work out what they are: profiling taxonomy, comparing against reference genomes, and screening for antimicrobial resistance genes.\nStudents also learn how to identify and retrieve their own datasets from public repositories such as NCBI SRA, a key step toward independent research. Analysis runs in Galaxy and SciServer."
   },
   {
-    "objectID": "curricula/microbial-mysteries.html#what-students-do",
-    "href": "curricula/microbial-mysteries.html#what-students-do",
-    "title": "Microbial Mysteries CURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#what-students-do",
+    "href": "curricula/model-organisms-biological-databases.html#what-students-do",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "What students do",
     "text": "What students do\n\nFoundations. Scientific literature and microbial genomics fundamentals.\nAnalysis skills. Genome assembly concepts, taxonomy profiling, and finding AMR genes.\nResearch project. Students identify their own datasets, conduct their research, and present results as a scientific poster."
   },
   {
-    "objectID": "curricula/microbial-mysteries.html#modules",
-    "href": "curricula/microbial-mysteries.html#modules",
-    "title": "Microbial Mysteries CURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#modules",
+    "href": "curricula/model-organisms-biological-databases.html#modules",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "Modules",
     "text": "Modules\n\n\nIntroduction\nScientific Literature\nMicrobial Genomes\nTaxonomy Profiling\nFinding AMRs\nKickstart Project Work\nIdentifying Datasets\nConducting Your Research\nScientific Posters"
   },
   {
-    "objectID": "curricula/microbial-mysteries.html#datasets",
-    "href": "curricula/microbial-mysteries.html#datasets",
-    "title": "Microbial Mysteries CURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#datasets",
+    "href": "curricula/model-organisms-biological-databases.html#datasets",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "Datasets",
     "text": "Datasets\n\n\nMystery microbial genomes — metagenome-assembled genomes from soil sequencing data, used throughout the course.\nPublic sequence repositories — students learn to find and download their own datasets from NCBI SRA for the research phase."
   },
   {
-    "objectID": "curricula/microbial-mysteries.html#explore-the-full-curriculum",
-    "href": "curricula/microbial-mysteries.html#explore-the-full-curriculum",
-    "title": "Microbial Mysteries CURE",
+    "objectID": "curricula/model-organisms-biological-databases.html#explore-the-full-curriculum",
+    "href": "curricula/model-organisms-biological-databases.html#explore-the-full-curriculum",
+    "title": "Model Organisms and Biological Databases Module",
     "section": "Explore the full curriculum",
     "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/CURE-MicrobialMysteries.\nOpen the book →"
   },
   {
-    "objectID": "workshops.html",
-    "href": "workshops.html",
-    "title": "Training workshops",
+    "objectID": "curricula/16s-microbiome.html",
+    "href": "curricula/16s-microbiome.html",
+    "title": "16S Microbiome miniCURE",
     "section": "",
-    "text": "Free, online, synchronous workshops that prepare instructors to teach a C-MOOR miniCURE in the upcoming academic year."
+    "text": "miniCURE\n\n\nStudents analyze 16S rRNA sequencing data from the MiSO study, a published human diet-intervention trial, to ask how what we eat shapes which microbes live in our gut."
   },
   {
-    "objectID": "workshops.html#instructor-training-workshops",
-    "href": "workshops.html#instructor-training-workshops",
-    "title": "Training workshops",
+    "objectID": "curricula/16s-microbiome.html#s-microbiome-minicure",
+    "href": "curricula/16s-microbiome.html#s-microbiome-minicure",
+    "title": "16S Microbiome miniCURE",
     "section": "",
-    "text": "Free, online, synchronous workshops that prepare instructors to teach a C-MOOR miniCURE in the upcoming academic year."
+    "text": "Students analyze 16S rRNA sequencing data from the MiSO study, a published human diet-intervention trial, to ask how what we eat shapes which microbes live in our gut."
   },
   {
-    "objectID": "workshops.html#overview",
-    "href": "workshops.html#overview",
-    "title": "Training workshops",
-    "section": "Overview",
-    "text": "Overview\nC-MOOR workshops train instructors to teach the RNA-seq and 16S Microbiome miniCUREs, which are designed to fit in an introductory biology course. If you teach a different course and want to run an independent research group in the style of our miniCUREs, you are welcome to attend; the training transfers.\nCloud computing costs for teaching C-MOOR curricula are covered for workshop participants through the end of 2027, so there is no cost to you or your institution.\nNo prior experience with genomics or bioinformatics is required — this program is especially designed for instructors without any prior experience.\n\n\n\n\n\n\nNoteJoin the waitlist\n\n\n\nWe are currently planning the dates for our next workshop. Join the waitlist and we will notify you as soon as applications open.\nJoin the workshop waitlist ↗\nAlready interested in teaching but not tied to a workshop? Use the I want to teach form — we accept expressions of interest year-round."
+    "objectID": "curricula/16s-microbiome.html#about-this-curriculum",
+    "href": "curricula/16s-microbiome.html#about-this-curriculum",
+    "title": "16S Microbiome miniCURE",
+    "section": "About this curriculum",
+    "text": "About this curriculum\nThe 16S Microbiome miniCURE introduces students to microbiome analysis using real data from the MiSO study, a published diet intervention in human volunteers. Students compare microbiome communities across study variables such as diet, age, and gender, learning the standard 16S rRNA analysis workflow along the way.\nAnalysis is done with the phyloseq R package through guided, no-prior-experience activities, hosted on AnVIL."
   },
   {
-    "objectID": "workshops.html#frequently-asked-questions",
-    "href": "workshops.html#frequently-asked-questions",
-    "title": "Training workshops",
-    "section": "Frequently asked questions",
-    "text": "Frequently asked questions\n\nWhat will I learn in the workshop?\n\nHow to run a C-MOOR miniCURE: the course materials, the cloud computing tools your students will use, and how mentor support works during the semester.\n\nWho can apply?\n\nInstructors at two- and four-year institutions who plan to teach a C-MOOR miniCURE in the upcoming academic year. If you teach a different course, you are welcome to join and run an independent research group.\n\nDo I need prior experience?\n\nNo. The program is designed especially for instructors without prior experience in genomics or bioinformatics.\n\nHow much does it cost?\n\nThe workshop is free. Cloud computing costs for teaching the curricula are covered through the end of 2027.\n\nWhat is expected of me afterwards?\n\nTeach a miniCURE (or run an independent research group) in the upcoming academic year, with support from C-MOOR mentors.\n\nCan my students use the materials too?\n\nYes — all C-MOOR curricula are open access and free for anyone to use."
+    "objectID": "curricula/16s-microbiome.html#what-students-do",
+    "href": "curricula/16s-microbiome.html#what-students-do",
+    "title": "16S Microbiome miniCURE",
+    "section": "What students do",
+    "text": "What students do\n\nFoundations. Scientific literature and an introduction to 16S rRNA data in spreadsheets.\nAnalysis skills. Exploring and analyzing 16S rRNA data with phyloseq, working with the course dataset.\nResearch project. Students dig into additional datasets, run their own comparisons, and present results as a scientific poster."
   },
   {
-    "objectID": "workshops.html#questions",
-    "href": "workshops.html#questions",
-    "title": "Training workshops",
-    "section": "Questions?",
-    "text": "Questions?\nContact Sayumi York at syork@ndm.edu."
+    "objectID": "curricula/16s-microbiome.html#modules",
+    "href": "curricula/16s-microbiome.html#modules",
+    "title": "16S Microbiome miniCURE",
+    "section": "Modules",
+    "text": "Modules\n\n\nIntroduction\nScientific Literature\n16S rRNA Data in spreadsheets\nExploring 16S rRNA Data with phyloseq\nAnalyzing 16S rRNA Data with phyloseq\nKickstart Project Work\nAdditional Datasets\nScientific Posters\nProfessional Development"
   },
   {
-    "objectID": "impact.html",
-    "href": "impact.html",
-    "title": "Impact",
-    "section": "",
-    "text": "Numbers below are placeholders for the grant narrative — replace with your actual evaluation data."
+    "objectID": "curricula/16s-microbiome.html#datasets",
+    "href": "curricula/16s-microbiome.html#datasets",
+    "title": "16S Microbiome miniCURE",
+    "section": "Datasets",
+    "text": "Datasets\n\n\nMiSO study dataset — 16S rRNA data from a published human diet-intervention study, with sample metadata covering diet, age, and gender.\nAdditional microbiome datasets — public 16S datasets students can choose for their independent projects."
   },
   {
-    "objectID": "impact.html#the-evidence",
-    "href": "impact.html#the-evidence",
-    "title": "Impact",
-    "section": "",
-    "text": "Numbers below are placeholders for the grant narrative — replace with your actual evaluation data."
-  },
-  {
-    "objectID": "impact.html#publications-and-presentations",
-    "href": "impact.html#publications-and-presentations",
-    "title": "Impact",
-    "section": "Publications and presentations",
-    "text": "Publications and presentations\n\n[Publication title], Journal, year. — [link]\n[Conference presentation], year. — [link]"
-  },
-  {
-    "objectID": "impact.html#evaluation-reports",
-    "href": "impact.html#evaluation-reports",
-    "title": "Impact",
-    "section": "Evaluation reports",
-    "text": "Evaluation reports\n\n[Annual evaluation report, year] — [link]"
-  },
-  {
-    "objectID": "reflections/instructor-voice.html",
-    "href": "reflections/instructor-voice.html",
-    "title": "[Title of an invited instructor or student post]",
-    "section": "",
-    "text": "[The invited post.]"
-  },
-  {
-    "objectID": "instructor-directory.html",
-    "href": "instructor-directory.html",
-    "title": "Instructor directory",
-    "section": "",
-    "text": "NoneComing soon\n\n\n\n\n\nThe full instructor directory is under construction. In the meantime, meet a few of our instructors on the Instructors page.\n\n\n\nIf you teach with C-MOOR materials and would like to be listed here, use the I want to teach form and mention the directory."
-  },
-  {
-    "objectID": "instructors/katherine-cox.html",
-    "href": "instructors/katherine-cox.html",
-    "title": "Katherine Cox",
-    "section": "",
-    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
-  },
-  {
-    "objectID": "instructors/katherine-cox.html#katherine-cox",
-    "href": "instructors/katherine-cox.html#katherine-cox",
-    "title": "Katherine Cox",
-    "section": "",
-    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
-  },
-  {
-    "objectID": "instructors/katherine-cox.html#about",
-    "href": "instructors/katherine-cox.html#about",
-    "title": "Katherine Cox",
-    "section": "About",
-    "text": "About\nI am an assistant research scientist working under Dr. Joel Schildbach at Johns Hopkins University. Currently, I am the Director of C-MOOR and am collaborating with Dr. Frederick Tan at the Carnegie Institution Department of Embryology to develop curricula and online tutorials teaching bioinformatics. I am particularly excited about using technology to enhance education, and want to use C-MOOR to help my students learn how real scientific research is being done today and participate in discovering the secrets of biology using data analysis."
-  },
-  {
-    "objectID": "instructors/katherine-cox.html#interests",
-    "href": "instructors/katherine-cox.html#interests",
-    "title": "Katherine Cox",
-    "section": "Interests",
-    "text": "Interests\n\nBioinformatics\nTeaching\nR\nWeb development\nEducation research"
-  },
-  {
-    "objectID": "instructors/katherine-cox.html#education",
-    "href": "instructors/katherine-cox.html#education",
-    "title": "Katherine Cox",
-    "section": "Education",
-    "text": "Education\n\nPreparing Future Faculty Teaching Academy, 2018 — Johns Hopkins University\nPhD in Biology, 2017 — Johns Hopkins University\nBS in Biology, 2009 — Cornell University\nAS in Biology, 2007 — West Valley Community College"
-  },
-  {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News and opportunities",
-    "section": "",
-    "text": "Opportunity for students or partners\n\n\n\nOpportunity\n\n\n\nOne-sentence description of the opportunity.\n\n\n\n\n\n\nJan 5, 2027\n\n\n\n\n\n\n\n\n\n\n\nInstructor workshop announcement\n\n\n\nWorkshop\n\n\n\nVirtual, two half-days — no prior data-science experience needed.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Publication title]\n\n\n\nPaper\n\n\n\nShort one-sentence summary of the publication.\n\n\n\n\n\n\nNov 15, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "give.html",
-    "href": "give.html",
-    "title": "Give",
-    "section": "",
-    "text": "Your gift funds student stipends, cloud compute, and instructor training.\n[Donation platform embed or link goes here — e.g. campus foundation page.]"
-  },
-  {
-    "objectID": "give.html#help-the-next-student-start",
-    "href": "give.html#help-the-next-student-start",
-    "title": "Give",
-    "section": "",
-    "text": "Your gift funds student stipends, cloud compute, and instructor training."
-  },
-  {
-    "objectID": "give.html#what-your-gift-supports",
-    "href": "give.html#what-your-gift-supports",
-    "title": "Give",
-    "section": "What your gift supports",
-    "text": "What your gift supports\n\n$50 — cloud compute for one student for a semester\n$250 — a scholar’s conference poster printing\n$1,000 — a mentorship cohort for one course"
-  },
-  {
-    "objectID": "give.html#other-ways-to-help",
-    "href": "give.html#other-ways-to-help",
-    "title": "Give",
-    "section": "Other ways to help",
-    "text": "Other ways to help\nMentor a student · Host an intern · Partner with us"
-  },
-  {
-    "objectID": "instructors.html",
-    "href": "instructors.html",
-    "title": "Instructors",
-    "section": "",
-    "text": "C-MOOR instructors bring authentic genomic data-science research into their courses. Each profile below describes the instructor, where they teach, and how they use C-MOOR materials.\nWant to be listed here? Reach out — we would love to feature your course.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKatherine Cox\n\n\n\nCarnegie Institution for Science\n\nJohns Hopkins University\n\n\n\nC-MOOR Director & Assistant Research Scientist, Biology\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRosa Alcazar\n\n\n\nClovis Community College\n\n\n\nBiology Instructor & Former C-MOOR Director\n\n\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "C-MOOR (Community-driven Open Microbiome & Omics Research) brings free, open genomic data-science research experiences to students at all institutions."
-  },
-  {
-    "objectID": "about.html#about-c-moor",
-    "href": "about.html#about-c-moor",
-    "title": "About",
-    "section": "",
-    "text": "C-MOOR (Community-driven Open Microbiome & Omics Research) brings free, open genomic data-science research experiences to students at all institutions."
-  },
-  {
-    "objectID": "about.html#who-we-are",
-    "href": "about.html#who-we-are",
-    "title": "About",
-    "section": "Who we are",
-    "text": "Who we are\n\nRosa Alcazar — Co-founder. [short bio]\n[Name] — Co-founder. [short bio]\n[Name] — [role]. [short bio]"
-  },
-  {
-    "objectID": "about.html#values",
-    "href": "about.html#values",
-    "title": "About",
-    "section": "Values",
-    "text": "Values\nHuman dignity. [one sentence] Opportunity. [one sentence] Community. [one sentence]"
-  },
-  {
-    "objectID": "about.html#funding",
-    "href": "about.html#funding",
-    "title": "About",
-    "section": "Funding",
-    "text": "Funding\nC-MOOR is supported by NSF IUSE #6621013 and NIH NHGRI UESHHG013799, with support from Carnegie Science."
-  },
-  {
-    "objectID": "about.html#contact",
-    "href": "about.html#contact",
-    "title": "About",
-    "section": "Contact",
-    "text": "Contact\n\nEmail: [hello@c-moor.org]\nForum: [link]\nNewsletter: [signup link]"
-  },
-  {
-    "objectID": "students.html",
-    "href": "students.html",
-    "title": "Students",
-    "section": "",
-    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
-  },
-  {
-    "objectID": "students.html#your-path-into-research",
-    "href": "students.html#your-path-into-research",
-    "title": "Students",
-    "section": "",
-    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
-  },
-  {
-    "objectID": "students.html#step-1-take-a-minicure",
-    "href": "students.html#step-1-take-a-minicure",
-    "title": "Students",
-    "section": "Step 1 — Take a miniCURE",
-    "text": "Step 1 — Take a miniCURE\nYour intro biology course can include a real research project: you’ll analyze public genomic data with the same tools practicing scientists use."
-  },
-  {
-    "objectID": "students.html#step-2-become-a-c-moor-scholar",
-    "href": "students.html#step-2-become-a-c-moor-scholar",
-    "title": "Students",
-    "section": "Step 2 — Become a C-MOOR Scholar",
-    "text": "Step 2 — Become a C-MOOR Scholar\nStudents who complete a miniCURE can join the Scholars program: tutor students in later courses, present your work at conferences, and join a community of peers at community colleges, colleges and universities."
-  },
-  {
-    "objectID": "students.html#step-3-internships-and-next-steps",
-    "href": "students.html#step-3-internships-and-next-steps",
-    "title": "Students",
-    "section": "Step 3 — Internships and next steps",
-    "text": "Step 3 — Internships and next steps\nC-MOOR runs virtual internships with partner labs and companies, and mentors help you plan transfer applications, graduate school, and careers.\n\n\n\n\n\n\nTipInterested?\n\n\n\nAsk your instructor whether your course offers a miniCURE, or reach us through the contact form."
-  },
-  {
-    "objectID": "mentor.html",
-    "href": "mentor.html",
-    "title": "Research mentors",
-    "section": "",
-    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
-  },
-  {
-    "objectID": "mentor.html#share-what-you-know-with-students-starting-out",
-    "href": "mentor.html#share-what-you-know-with-students-starting-out",
-    "title": "Research mentors",
-    "section": "",
-    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
-  },
-  {
-    "objectID": "mentor.html#what-mentoring-looks-like",
-    "href": "mentor.html#what-mentoring-looks-like",
-    "title": "Research mentors",
-    "section": "What mentoring looks like",
-    "text": "What mentoring looks like\n\nPoster feedback — asynchronous written feedback, a few hours a month\nQ&A sessions — answer student questions in a virtual session\nCareer chats — talk about your path, including the detours\n\nYou choose how much you give and when. Everything is virtual and scheduled around your research.\n\n\n\n\n\n\nNoteBecome a mentor\n\n\n\nEmail us through the contact form with “mentor” in the subject line, and we’ll send the onboarding details."
-  },
-  {
-    "objectID": "teach.html",
-    "href": "teach.html",
-    "title": "Teach",
-    "section": "",
-    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
-  },
-  {
-    "objectID": "teach.html#teach-a-minicure",
-    "href": "teach.html#teach-a-minicure",
-    "title": "Teach",
-    "section": "",
-    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
-  },
-  {
-    "objectID": "teach.html#available-curricula",
-    "href": "teach.html#available-curricula",
-    "title": "Teach",
-    "section": "Available curricula",
-    "text": "Available curricula\n\n\n\n\n\n\n\n\nCurriculum\nTopic\nStatus\n\n\n\n\nRNA-seq miniCURE\nDifferential expression analysis\nAvailable\n\n\n16S Gut Microbiome miniCURE\nMicrobiome community analysis\nAvailable\n\n\nBioDGS miniCURE\nBioinformatics data skills\nIn revision\n\n\nMicrobial Mysteries CURE\nUnknown microbe identification\nAvailable\n\n\nSingle-cell RNA-seq CURE\nSingle-cell transcriptomics\nPlanned\n\n\nModel Organisms module\nComparative genomics\nPlanned"
-  },
-  {
-    "objectID": "teach.html#what-we-provide",
-    "href": "teach.html#what-we-provide",
-    "title": "Teach",
-    "section": "What we provide",
-    "text": "What we provide\n\nFull lesson materials, ready to teach as-is or adapt\nInstructor training workshops (virtual, a few half-days)\nCloud compute and R environments for your students — no local setup\nA mentor network of scientists who answer student questions"
-  },
-  {
-    "objectID": "teach.html#workshops",
-    "href": "teach.html#workshops",
-    "title": "Teach",
-    "section": "Upcoming workshops",
-    "text": "Upcoming workshops\n\n\n\n\n\n\nNoteNext instructor workshop\n\n\n\n[Month day, 2026] — virtual, two half-days. Register with the contact form on the About page.\n\n\nAll curricula are released under CC-BY: use them, remix them, and tell us how it went."
-  },
-  {
-    "objectID": "reflections.html",
-    "href": "reflections.html",
-    "title": "Reflections",
-    "section": "",
-    "text": "Rosa Alcazar on dignity, data, and who gets to do science\n\n\n\nFrom Rosa\n\n\n\nWhy C-MOOR exists, in the co-founder’s own words.\n\n\n\nRosa Alcazar\n\n\nNov 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Title of an invited instructor or student post]\n\n\n\nInstructor voice\n\n\n\nA shorter excerpt from a recent invited post.\n\n\n\n[Name] · [Institution]\n\n\nOct 20, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "C-MOOR",
-    "section": "",
-    "text": "Real genomics research, starting in a student’s first biology course.\n\n\nC-MOOR brings free, open genomic data-science research experiences to students at all institutions, including community colleges — with training for instructors and support from scientists who mentor.\n\n\nI teach I’m a student I want to mentor Host an intern\n\n\n\n\n\n\n\n\n\n\n\n\n1,000+students\n\n\n~90%in their first year of college\n\n\nN·Ninstitutions · instructors trained\n\nSee the evidence →\n\n\n\n\n\nReflections\n\n\nWhy we do this work, in our own words\n\n\n  From Rosa\n\nRosa Alcazar on dignity, data, and who gets to do science\n\n\n“…a short excerpt of about sixty words from the newest post leads the page. Rosa’s posts are always featured first, with invited instructors and students alongside.”\n\nRosa Alcazar · Co-founder · [date]   Instructor voice\n\n[Title of an invited instructor or student post]\n\n\n“…a shorter excerpt from a recent invited post.”\n\n[Name] · [Institution] \n\n\nHuman Dignity Opportunity Community Read Reflections →\n\n\n\n\n\n\n\n\n\n\n\nTeach\n\n\nNo data-science background needed\n\n\nFree, open (CC-BY) research curricula that fit inside an intro biology course, with training and cloud compute provided.\n\n\nRNA-seq miniCURE available 16S Microbiome miniCURE available BioDIGS miniCURE available Microbial Mysteries CURE available Single-cell RNA-seq CURE in development Model Organisms module in development\n\n\nExplore curricula Next workshop: [date]\n\n\n\n\n\n\n\nStudents\n\n\nYour path into research\n\n\n\n1\n\nTake a miniCURE\n\n\nDo real genomics research in your intro biology course. No coding experience needed.\n\n\n\n→\n\n\n2\n\nBecome a C-MOOR Scholar\n\n\nTutor other students, present posters, and join the community.\n\n\n\n→\n\n\n3\n\nInternships and next steps\n\n\nVirtual internships, transfer, and graduate school.\n\n\n\n\nYaneth is now at UCLA. [full story with consent] Start here →\n\n\n\n\n\n\n\nMentor · For scientists\n\n\nShare what you know with students starting out in research\n\n\nGrad students, postdocs and PIs: give feedback on posters, answer questions, talk careers. A few hours a month, on your schedule.\n\n\n“[Quote from a current mentor]”\n\n\nBecome a mentor\n\n\n\n\nInternships · For companies\n\n\nHost or sponsor a C-MOOR virtual intern\n\n\nOur scholars arrive with real research skills:\n\n\n\nR and Bioconductor on cloud platforms\n\n\nRNA-seq analysis through differential expression\n\n\nScientific posters and presentations\n\n\n\nHost an intern Sponsor an internship\n\n\n\n\n\n\n\n\n\nLatest\n\n\nNews and opportunities\n\n\n\n\n\n\n\n\n\nOpportunity for students or partners\n\n\nOne-sentence description of the opportunity.\n\n\n\n\n\n\nJan 5, 2027\n\n\n\n\n\n\n\n\n\n\n\nInstructor workshop announcement\n\n\nVirtual, two half-days — no prior data-science experience needed.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Publication title]\n\n\nShort one-sentence summary of the publication.\n\n\n\n\n\n\nNov 15, 2026\n\n\n\n\n\n\nNo matching items\n\n\nAll news and opportunities →\n\n\n\n\n\n\nFunded by and partnering with\n\n\n\nNSF NIH NHGRI Carnegie Science Clovis Community College Notre Dame of Maryland Diné College Johns Hopkins\n\n\n\n\n\n\nHelp the next student start\n\n\nGive Contact us"
-  },
-  {
-    "objectID": "want-to-teach.html",
-    "href": "want-to-teach.html",
-    "title": "I want to teach",
-    "section": "",
-    "text": "Tell us about your course, and we will follow up about the next training workshop, cloud computing, and the mentor support available to you.\nUse this form to let us know you are interested in teaching a C-MOOR curriculum. It is curriculum-agnostic — a miniCURE or an independent research group in our style — and we accept expressions of interest year-round, whether or not a workshop is currently scheduled.\nOpen the interest form ↗\nPrefer to fill it out here? The same form is embedded below."
-  },
-  {
-    "objectID": "want-to-teach.html#i-want-to-teach-a-c-moor-curriculum",
-    "href": "want-to-teach.html#i-want-to-teach-a-c-moor-curriculum",
-    "title": "I want to teach",
-    "section": "",
-    "text": "Tell us about your course, and we will follow up about the next training workshop, cloud computing, and the mentor support available to you."
-  },
-  {
-    "objectID": "want-to-teach.html#questions",
-    "href": "want-to-teach.html#questions",
-    "title": "I want to teach",
-    "section": "Questions?",
-    "text": "Questions?\nContact Sayumi York at syork@ndm.edu."
-  },
-  {
-    "objectID": "instructors/rosa-alcazar.html",
-    "href": "instructors/rosa-alcazar.html",
-    "title": "Rosa Alcazar",
-    "section": "",
-    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
-  },
-  {
-    "objectID": "instructors/rosa-alcazar.html#rosa-alcazar",
-    "href": "instructors/rosa-alcazar.html#rosa-alcazar",
-    "title": "Rosa Alcazar",
-    "section": "",
-    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
-  },
-  {
-    "objectID": "instructors/rosa-alcazar.html#about",
-    "href": "instructors/rosa-alcazar.html#about",
-    "title": "Rosa Alcazar",
-    "section": "About",
-    "text": "About\nI am an Instructor at Clovis Community College and the former Director of C-MOOR. I use the C-MOOR platform in our Biology for Majors course, BIOL11A. In addition, C-MOOR is a central component of our new course, Research in Biology, BIOL12. These courses provide our students with authentic data science research opportunities and prepare them for rigorous upper-level courses after transfer. My goal is to narrow the STEM gap for minority and first-generation college students, and to provide all students with an authentic research experience."
-  },
-  {
-    "objectID": "instructors/rosa-alcazar.html#education",
-    "href": "instructors/rosa-alcazar.html#education",
-    "title": "Rosa Alcazar",
-    "section": "Education",
-    "text": "Education\n\nPostdoc in Behavioral Neuroscience, 2009–2015 — Stanford University\nPhD in Biology, 2007 — Johns Hopkins University\nBS in Biology, 1998 — University of California, Riverside\nAS in Business Administration and Management, 1995 — Pasadena City College"
-  },
-  {
-    "objectID": "reflections/rosa-on-why.html",
-    "href": "reflections/rosa-on-why.html",
-    "title": "Rosa Alcazar on dignity, data, and who gets to do science",
-    "section": "",
-    "text": "[The reflection itself — a few paragraphs, first person.]"
-  },
-  {
-    "objectID": "accessibility.html",
-    "href": "accessibility.html",
-    "title": "Accessibility",
-    "section": "",
-    "text": "C-MOOR is committed to making our website and curricula usable by everyone, including people using screen readers, keyboard-only navigation, and other assistive technologies."
-  },
-  {
-    "objectID": "accessibility.html#accessibility-statement",
-    "href": "accessibility.html#accessibility-statement",
-    "title": "Accessibility",
-    "section": "",
-    "text": "C-MOOR is committed to making our website and curricula usable by everyone, including people using screen readers, keyboard-only navigation, and other assistive technologies."
-  },
-  {
-    "objectID": "accessibility.html#our-commitment",
-    "href": "accessibility.html#our-commitment",
-    "title": "Accessibility",
-    "section": "Our commitment",
-    "text": "Our commitment\nWe aim to meet WCAG 2.1 Level AA, the standard referenced by NIH and NSF grantees. Concretely, that means:\n\nText alternatives (alt text) for images that carry meaning\nSufficient color contrast between text and background\nKeyboard-accessible navigation and forms\nDescriptive link text (no bare “click here” links)\nCaptions or transcripts for video content"
-  },
-  {
-    "objectID": "accessibility.html#known-issues",
-    "href": "accessibility.html#known-issues",
-    "title": "Accessibility",
-    "section": "Known issues",
-    "text": "Known issues\nWe test new pages as we publish them, and we fix what we find. If something on this site is hard for you to use, that is a bug we want to know about."
-  },
-  {
-    "objectID": "accessibility.html#feedback",
-    "href": "accessibility.html#feedback",
-    "title": "Accessibility",
-    "section": "Feedback",
-    "text": "Feedback\nEmail us or use the contact form with the subject “Accessibility” and we will respond as quickly as we can."
-  },
-  {
-    "objectID": "curricula.html",
-    "href": "curricula.html",
-    "title": "Curricula",
-    "section": "",
-    "text": "C-MOOR curricula bring authentic genomic data-science research into the classroom. miniCUREs concentrate a research experience into a few weeks that fit inside an existing course; CUREs run as a full-semester research course. Each page below summarizes what students do, which datasets they work with, and links to the complete OTTR book.\nWant to teach one of these? Reach out — we provide the training, cloud compute, and a community of instructors using the same materials.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n16S Microbiome miniCURE\n\n\n\nminiCURE\n\n\n\nInvestigate the human gut microbiome using real diet-intervention study data and the phyloseq R package.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBioDIGS miniCURE\n\n\n\nminiCURE\n\n\n\nExplore soil metagenomes from the built environment with modern long-read tools — genome assembly to AMR genes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMicrobial Mysteries CURE\n\n\n\nCURE\n\n\n\nIdentify unknown microbes from soil metagenomes, assemble their genomes, and probe them for antimicrobial resistance.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq miniCURE\n\n\n\nminiCURE\n\n\n\nAnalyze real gene-expression data from a published Drosophila study — designed to fit inside an intro biology course.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+    "objectID": "curricula/16s-microbiome.html#explore-the-full-curriculum",
+    "href": "curricula/16s-microbiome.html#explore-the-full-curriculum",
+    "title": "16S Microbiome miniCURE",
+    "section": "Explore the full curriculum",
+    "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/miniCURE-16S-Microbiome.\nOpen the book →"
   },
   {
     "objectID": "curricula/biodigs.html",
@@ -588,53 +189,501 @@
     "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/miniCURE-BioDIGS.\nOpen the book →"
   },
   {
-    "objectID": "curricula/16s-microbiome.html",
-    "href": "curricula/16s-microbiome.html",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "curricula.html",
+    "href": "curricula.html",
+    "title": "Curricula",
     "section": "",
-    "text": "miniCURE\n\n\nStudents analyze 16S rRNA sequencing data from the MiSO study, a published human diet-intervention trial, to ask how what we eat shapes which microbes live in our gut."
+    "text": "C-MOOR curricula bring authentic genomic data-science research into the classroom. miniCUREs concentrate a research experience into a few weeks that fit inside an existing course; CUREs run as a full-semester research course. Each page below summarizes what students do, which datasets they work with, and links to the complete OTTR book.\nWant to teach one of these? Reach out — we provide the training, cloud compute, and a community of instructors using the same materials.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n16S Microbiome miniCURE\n\n\n\nminiCURE\n\n\n\nInvestigate the human gut microbiome using real diet-intervention study data and the phyloseq R package.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBioDIGS miniCURE\n\n\n\nminiCURE\n\n\n\nExplore soil metagenomes from the built environment with modern long-read tools — genome assembly to AMR genes.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMicrobial Mysteries CURE\n\n\n\nCURE\n\n\n\nIdentify unknown microbes from soil metagenomes, assemble their genomes, and probe them for antimicrobial resistance.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nModel Organisms and Biological Databases Module\n\n\n\nOther\n\n\n\nExplore various model organisms and learn how to use popular online biological databases.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRNA-seq miniCURE\n\n\n\nminiCURE\n\n\n\nAnalyze real gene-expression data from a published Drosophila study — designed to fit inside an intro biology course.\n\n\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "curricula/16s-microbiome.html#s-microbiome-minicure",
-    "href": "curricula/16s-microbiome.html#s-microbiome-minicure",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "accessibility.html",
+    "href": "accessibility.html",
+    "title": "Accessibility",
     "section": "",
-    "text": "Students analyze 16S rRNA sequencing data from the MiSO study, a published human diet-intervention trial, to ask how what we eat shapes which microbes live in our gut."
+    "text": "C-MOOR is committed to making our website and curricula usable by everyone, including people using screen readers, keyboard-only navigation, and other assistive technologies."
   },
   {
-    "objectID": "curricula/16s-microbiome.html#about-this-curriculum",
-    "href": "curricula/16s-microbiome.html#about-this-curriculum",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "accessibility.html#accessibility-statement",
+    "href": "accessibility.html#accessibility-statement",
+    "title": "Accessibility",
+    "section": "",
+    "text": "C-MOOR is committed to making our website and curricula usable by everyone, including people using screen readers, keyboard-only navigation, and other assistive technologies."
+  },
+  {
+    "objectID": "accessibility.html#our-commitment",
+    "href": "accessibility.html#our-commitment",
+    "title": "Accessibility",
+    "section": "Our commitment",
+    "text": "Our commitment\nWe aim to meet WCAG 2.1 Level AA, the standard referenced by NIH and NSF grantees. Concretely, that means:\n\nText alternatives (alt text) for images that carry meaning\nSufficient color contrast between text and background\nKeyboard-accessible navigation and forms\nDescriptive link text (no bare “click here” links)\nCaptions or transcripts for video content"
+  },
+  {
+    "objectID": "accessibility.html#known-issues",
+    "href": "accessibility.html#known-issues",
+    "title": "Accessibility",
+    "section": "Known issues",
+    "text": "Known issues\nWe test new pages as we publish them, and we fix what we find. If something on this site is hard for you to use, that is a bug we want to know about."
+  },
+  {
+    "objectID": "accessibility.html#feedback",
+    "href": "accessibility.html#feedback",
+    "title": "Accessibility",
+    "section": "Feedback",
+    "text": "Feedback\nEmail us or use the contact form with the subject “Accessibility” and we will respond as quickly as we can."
+  },
+  {
+    "objectID": "reflections/rosa-on-why.html",
+    "href": "reflections/rosa-on-why.html",
+    "title": "Rosa Alcazar on dignity, data, and who gets to do science",
+    "section": "",
+    "text": "[The reflection itself — a few paragraphs, first person.]"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html",
+    "href": "instructors/rosa-alcazar.html",
+    "title": "Rosa Alcazar",
+    "section": "",
+    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#rosa-alcazar",
+    "href": "instructors/rosa-alcazar.html#rosa-alcazar",
+    "title": "Rosa Alcazar",
+    "section": "",
+    "text": "Biology Instructor · Former C-MOOR Director\nClovis Community College"
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#about",
+    "href": "instructors/rosa-alcazar.html#about",
+    "title": "Rosa Alcazar",
+    "section": "About",
+    "text": "About\nI am an Instructor at Clovis Community College and the former Director of C-MOOR. I use the C-MOOR platform in our Biology for Majors course, BIOL11A. In addition, C-MOOR is a central component of our new course, Research in Biology, BIOL12. These courses provide our students with authentic data science research opportunities and prepare them for rigorous upper-level courses after transfer. My goal is to narrow the STEM gap for minority and first-generation college students, and to provide all students with an authentic research experience."
+  },
+  {
+    "objectID": "instructors/rosa-alcazar.html#education",
+    "href": "instructors/rosa-alcazar.html#education",
+    "title": "Rosa Alcazar",
+    "section": "Education",
+    "text": "Education\n\nPostdoc in Behavioral Neuroscience, 2009–2015 — Stanford University\nPhD in Biology, 2007 — Johns Hopkins University\nBS in Biology, 1998 — University of California, Riverside\nAS in Business Administration and Management, 1995 — Pasadena City College"
+  },
+  {
+    "objectID": "want-to-teach.html",
+    "href": "want-to-teach.html",
+    "title": "I want to teach",
+    "section": "",
+    "text": "Tell us about your course, and we will follow up about the next training workshop, cloud computing, and the mentor support available to you.\nUse this form to let us know you are interested in teaching a C-MOOR curriculum. It is curriculum-agnostic — a miniCURE or an independent research group in our style — and we accept expressions of interest year-round, whether or not a workshop is currently scheduled.\nOpen the interest form ↗\nPrefer to fill it out here? The same form is embedded below."
+  },
+  {
+    "objectID": "want-to-teach.html#i-want-to-teach-a-c-moor-curriculum",
+    "href": "want-to-teach.html#i-want-to-teach-a-c-moor-curriculum",
+    "title": "I want to teach",
+    "section": "",
+    "text": "Tell us about your course, and we will follow up about the next training workshop, cloud computing, and the mentor support available to you."
+  },
+  {
+    "objectID": "want-to-teach.html#questions",
+    "href": "want-to-teach.html#questions",
+    "title": "I want to teach",
+    "section": "Questions?",
+    "text": "Questions?\nContact Sayumi York at syork@ndm.edu."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "C-MOOR",
+    "section": "",
+    "text": "Real genomics research, starting in a student’s first biology course.\n\n\nC-MOOR brings free, open genomic data-science research experiences to students at all institutions, including community colleges — with training for instructors and support from scientists who mentor.\n\n\nI teach I’m a student I want to mentor Host an intern\n\n\n\n\n\n\n\n\n\n\n\n\n1,000+students\n\n\n~90%in their first year of college\n\n\nN·Ninstitutions · instructors trained\n\nSee the evidence →\n\n\n\n\n\nReflections\n\n\nWhy we do this work, in our own words\n\n\n  From Rosa\n\nRosa Alcazar on dignity, data, and who gets to do science\n\n\n“…a short excerpt of about sixty words from the newest post leads the page. Rosa’s posts are always featured first, with invited instructors and students alongside.”\n\nRosa Alcazar · Co-founder · [date]   Instructor voice\n\n[Title of an invited instructor or student post]\n\n\n“…a shorter excerpt from a recent invited post.”\n\n[Name] · [Institution] \n\n\nHuman Dignity Opportunity Community Read Reflections →\n\n\n\n\n\n\n\n\n\n\n\nTeach\n\n\nNo data-science background needed\n\n\nFree, open (CC-BY) research curricula that fit inside an intro biology course, with training and cloud compute provided.\n\n\nRNA-seq miniCURE available 16S Microbiome miniCURE available BioDIGS miniCURE available Microbial Mysteries CURE available Single-cell RNA-seq CURE in development Model Organisms module in development\n\n\nExplore curricula Next workshop: [date]\n\n\n\n\n\n\n\nStudents\n\n\nYour path into research\n\n\n\n1\n\nTake a miniCURE\n\n\nDo real genomics research in your intro biology course. No coding experience needed.\n\n\n\n→\n\n\n2\n\nBecome a C-MOOR Scholar\n\n\nTutor other students, present posters, and join the community.\n\n\n\n→\n\n\n3\n\nInternships and next steps\n\n\nVirtual internships, transfer, and graduate school.\n\n\n\n\nYaneth is now at UCLA. [full story with consent] Start here →\n\n\n\n\n\n\n\nMentor · For scientists\n\n\nShare what you know with students starting out in research\n\n\nGrad students, postdocs and PIs: give feedback on posters, answer questions, talk careers. A few hours a month, on your schedule.\n\n\n“[Quote from a current mentor]”\n\n\nBecome a mentor\n\n\n\n\nInternships · For companies\n\n\nHost or sponsor a C-MOOR virtual intern\n\n\nOur scholars arrive with real research skills:\n\n\n\nR and Bioconductor on cloud platforms\n\n\nRNA-seq analysis through differential expression\n\n\nScientific posters and presentations\n\n\n\nHost an intern Sponsor an internship\n\n\n\n\n\n\n\n\n\nLatest\n\n\nNews and opportunities\n\n\n\n\n\n\n\n\n\nOpportunity for students or partners\n\n\nOne-sentence description of the opportunity.\n\n\n\n\n\n\nJan 5, 2027\n\n\n\n\n\n\n\n\n\n\n\nInstructor workshop announcement\n\n\nVirtual, two half-days — no prior data-science experience needed.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Publication title]\n\n\nShort one-sentence summary of the publication.\n\n\n\n\n\n\nNov 15, 2026\n\n\n\n\n\n\nNo matching items\n\n\nAll news and opportunities →\n\n\n\n\n\n\nFunded by and partnering with\n\n\n\nNSF NIH NHGRI Carnegie Science Clovis Community College Notre Dame of Maryland Diné College Johns Hopkins\n\n\n\n\n\n\nHelp the next student start\n\n\nGive Contact us"
+  },
+  {
+    "objectID": "reflections.html",
+    "href": "reflections.html",
+    "title": "Reflections",
+    "section": "",
+    "text": "Rosa Alcazar on dignity, data, and who gets to do science\n\n\n\nFrom Rosa\n\n\n\nWhy C-MOOR exists, in the co-founder’s own words.\n\n\n\nRosa Alcazar\n\n\nNov 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Title of an invited instructor or student post]\n\n\n\nInstructor voice\n\n\n\nA shorter excerpt from a recent invited post.\n\n\n\n[Name] · [Institution]\n\n\nOct 20, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "teach.html",
+    "href": "teach.html",
+    "title": "Teach",
+    "section": "",
+    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
+  },
+  {
+    "objectID": "teach.html#teach-a-minicure",
+    "href": "teach.html#teach-a-minicure",
+    "title": "Teach",
+    "section": "",
+    "text": "Free, open (CC-BY) research curricula designed to fit inside an intro biology course. No data-science background is assumed — for you or your students."
+  },
+  {
+    "objectID": "teach.html#available-curricula",
+    "href": "teach.html#available-curricula",
+    "title": "Teach",
+    "section": "Available curricula",
+    "text": "Available curricula\n\n\n\n\n\n\n\n\nCurriculum\nTopic\nStatus\n\n\n\n\nRNA-seq miniCURE\nDifferential expression analysis\nAvailable\n\n\n16S Gut Microbiome miniCURE\nMicrobiome community analysis\nAvailable\n\n\nBioDGS miniCURE\nBioinformatics data skills\nIn revision\n\n\nMicrobial Mysteries CURE\nUnknown microbe identification\nAvailable\n\n\nSingle-cell RNA-seq CURE\nSingle-cell transcriptomics\nPlanned\n\n\nModel Organisms module\nComparative genomics\nPlanned"
+  },
+  {
+    "objectID": "teach.html#what-we-provide",
+    "href": "teach.html#what-we-provide",
+    "title": "Teach",
+    "section": "What we provide",
+    "text": "What we provide\n\nFull lesson materials, ready to teach as-is or adapt\nInstructor training workshops (virtual, a few half-days)\nCloud compute and R environments for your students — no local setup\nA mentor network of scientists who answer student questions"
+  },
+  {
+    "objectID": "teach.html#workshops",
+    "href": "teach.html#workshops",
+    "title": "Teach",
+    "section": "Upcoming workshops",
+    "text": "Upcoming workshops\n\n\n\n\n\n\nNoteNext instructor workshop\n\n\n\n[Month day, 2026] — virtual, two half-days. Register with the contact form on the About page.\n\n\nAll curricula are released under CC-BY: use them, remix them, and tell us how it went."
+  },
+  {
+    "objectID": "mentor.html",
+    "href": "mentor.html",
+    "title": "Research mentors",
+    "section": "",
+    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
+  },
+  {
+    "objectID": "mentor.html#share-what-you-know-with-students-starting-out",
+    "href": "mentor.html#share-what-you-know-with-students-starting-out",
+    "title": "Research mentors",
+    "section": "",
+    "text": "Graduate students, postdocs, staff scientists and PIs: C-MOOR scholars need feedback on posters, answers to career questions, and proof that people like them do science."
+  },
+  {
+    "objectID": "mentor.html#what-mentoring-looks-like",
+    "href": "mentor.html#what-mentoring-looks-like",
+    "title": "Research mentors",
+    "section": "What mentoring looks like",
+    "text": "What mentoring looks like\n\nPoster feedback — asynchronous written feedback, a few hours a month\nQ&A sessions — answer student questions in a virtual session\nCareer chats — talk about your path, including the detours\n\nYou choose how much you give and when. Everything is virtual and scheduled around your research.\n\n\n\n\n\n\nNoteBecome a mentor\n\n\n\nEmail us through the contact form with “mentor” in the subject line, and we’ll send the onboarding details."
+  },
+  {
+    "objectID": "students.html",
+    "href": "students.html",
+    "title": "Students",
+    "section": "",
+    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
+  },
+  {
+    "objectID": "students.html#your-path-into-research",
+    "href": "students.html#your-path-into-research",
+    "title": "Students",
+    "section": "",
+    "text": "You do not need coding experience, a specific major, or a perfect transcript. You need curiosity — we teach the rest."
+  },
+  {
+    "objectID": "students.html#step-1-take-a-minicure",
+    "href": "students.html#step-1-take-a-minicure",
+    "title": "Students",
+    "section": "Step 1 — Take a miniCURE",
+    "text": "Step 1 — Take a miniCURE\nYour intro biology course can include a real research project: you’ll analyze public genomic data with the same tools practicing scientists use."
+  },
+  {
+    "objectID": "students.html#step-2-become-a-c-moor-scholar",
+    "href": "students.html#step-2-become-a-c-moor-scholar",
+    "title": "Students",
+    "section": "Step 2 — Become a C-MOOR Scholar",
+    "text": "Step 2 — Become a C-MOOR Scholar\nStudents who complete a miniCURE can join the Scholars program: tutor students in later courses, present your work at conferences, and join a community of peers at community colleges, colleges and universities."
+  },
+  {
+    "objectID": "students.html#step-3-internships-and-next-steps",
+    "href": "students.html#step-3-internships-and-next-steps",
+    "title": "Students",
+    "section": "Step 3 — Internships and next steps",
+    "text": "Step 3 — Internships and next steps\nC-MOOR runs virtual internships with partner labs and companies, and mentors help you plan transfer applications, graduate school, and careers.\n\n\n\n\n\n\nTipInterested?\n\n\n\nAsk your instructor whether your course offers a miniCURE, or reach us through the contact form."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "C-MOOR (Community-driven Open Microbiome & Omics Research) brings free, open genomic data-science research experiences to students at all institutions."
+  },
+  {
+    "objectID": "about.html#about-c-moor",
+    "href": "about.html#about-c-moor",
+    "title": "About",
+    "section": "",
+    "text": "C-MOOR (Community-driven Open Microbiome & Omics Research) brings free, open genomic data-science research experiences to students at all institutions."
+  },
+  {
+    "objectID": "about.html#who-we-are",
+    "href": "about.html#who-we-are",
+    "title": "About",
+    "section": "Who we are",
+    "text": "Who we are\n\nRosa Alcazar — Co-founder. [short bio]\n[Name] — Co-founder. [short bio]\n[Name] — [role]. [short bio]"
+  },
+  {
+    "objectID": "about.html#values",
+    "href": "about.html#values",
+    "title": "About",
+    "section": "Values",
+    "text": "Values\nHuman dignity. [one sentence] Opportunity. [one sentence] Community. [one sentence]"
+  },
+  {
+    "objectID": "about.html#funding",
+    "href": "about.html#funding",
+    "title": "About",
+    "section": "Funding",
+    "text": "Funding\nC-MOOR is supported by NSF IUSE #6621013 and NIH NHGRI UESHHG013799, with support from Carnegie Science."
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\n\nEmail: [hello@c-moor.org]\nForum: [link]\nNewsletter: [signup link]"
+  },
+  {
+    "objectID": "instructors.html",
+    "href": "instructors.html",
+    "title": "Instructors",
+    "section": "",
+    "text": "C-MOOR instructors bring authentic genomic data-science research into their courses. Each profile below describes the instructor, where they teach, and how they use C-MOOR materials.\nWant to be listed here? Reach out — we would love to feature your course.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nKatherine Cox\n\n\n\nCarnegie Institution for Science\n\nJohns Hopkins University\n\n\n\nC-MOOR Director & Assistant Research Scientist, Biology\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nRosa Alcazar\n\n\n\nClovis Community College\n\n\n\nBiology Instructor & Former C-MOOR Director\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "give.html",
+    "href": "give.html",
+    "title": "Give",
+    "section": "",
+    "text": "Your gift funds student stipends, cloud compute, and instructor training.\n[Donation platform embed or link goes here — e.g. campus foundation page.]"
+  },
+  {
+    "objectID": "give.html#help-the-next-student-start",
+    "href": "give.html#help-the-next-student-start",
+    "title": "Give",
+    "section": "",
+    "text": "Your gift funds student stipends, cloud compute, and instructor training."
+  },
+  {
+    "objectID": "give.html#what-your-gift-supports",
+    "href": "give.html#what-your-gift-supports",
+    "title": "Give",
+    "section": "What your gift supports",
+    "text": "What your gift supports\n\n$50 — cloud compute for one student for a semester\n$250 — a scholar’s conference poster printing\n$1,000 — a mentorship cohort for one course"
+  },
+  {
+    "objectID": "give.html#other-ways-to-help",
+    "href": "give.html#other-ways-to-help",
+    "title": "Give",
+    "section": "Other ways to help",
+    "text": "Other ways to help\nMentor a student · Host an intern · Partner with us"
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News and opportunities",
+    "section": "",
+    "text": "Opportunity for students or partners\n\n\n\nOpportunity\n\n\n\nOne-sentence description of the opportunity.\n\n\n\n\n\n\nJan 5, 2027\n\n\n\n\n\n\n\n\n\n\n\nInstructor workshop announcement\n\n\n\nWorkshop\n\n\n\nVirtual, two half-days — no prior data-science experience needed.\n\n\n\n\n\n\nDec 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n[Publication title]\n\n\n\nPaper\n\n\n\nShort one-sentence summary of the publication.\n\n\n\n\n\n\nNov 15, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html",
+    "href": "instructors/katherine-cox.html",
+    "title": "Katherine Cox",
+    "section": "",
+    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#katherine-cox",
+    "href": "instructors/katherine-cox.html#katherine-cox",
+    "title": "Katherine Cox",
+    "section": "",
+    "text": "C-MOOR Director · Assistant Research Scientist, Biology\nCarnegie Institution for Science · Johns Hopkins University"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#about",
+    "href": "instructors/katherine-cox.html#about",
+    "title": "Katherine Cox",
+    "section": "About",
+    "text": "About\nI am an assistant research scientist working under Dr. Joel Schildbach at Johns Hopkins University. Currently, I am the Director of C-MOOR and am collaborating with Dr. Frederick Tan at the Carnegie Institution Department of Embryology to develop curricula and online tutorials teaching bioinformatics. I am particularly excited about using technology to enhance education, and want to use C-MOOR to help my students learn how real scientific research is being done today and participate in discovering the secrets of biology using data analysis."
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#interests",
+    "href": "instructors/katherine-cox.html#interests",
+    "title": "Katherine Cox",
+    "section": "Interests",
+    "text": "Interests\n\nBioinformatics\nTeaching\nR\nWeb development\nEducation research"
+  },
+  {
+    "objectID": "instructors/katherine-cox.html#education",
+    "href": "instructors/katherine-cox.html#education",
+    "title": "Katherine Cox",
+    "section": "Education",
+    "text": "Education\n\nPreparing Future Faculty Teaching Academy, 2018 — Johns Hopkins University\nPhD in Biology, 2017 — Johns Hopkins University\nBS in Biology, 2009 — Cornell University\nAS in Biology, 2007 — West Valley Community College"
+  },
+  {
+    "objectID": "instructor-directory.html",
+    "href": "instructor-directory.html",
+    "title": "Instructor directory",
+    "section": "",
+    "text": "NoneComing soon\n\n\n\n\n\nThe full instructor directory is under construction. In the meantime, meet a few of our instructors on the Instructors page.\n\n\n\nIf you teach with C-MOOR materials and would like to be listed here, use the I want to teach form and mention the directory."
+  },
+  {
+    "objectID": "reflections/instructor-voice.html",
+    "href": "reflections/instructor-voice.html",
+    "title": "[Title of an invited instructor or student post]",
+    "section": "",
+    "text": "[The invited post.]"
+  },
+  {
+    "objectID": "impact.html",
+    "href": "impact.html",
+    "title": "Impact",
+    "section": "",
+    "text": "Numbers below are placeholders for the grant narrative — replace with your actual evaluation data."
+  },
+  {
+    "objectID": "impact.html#the-evidence",
+    "href": "impact.html#the-evidence",
+    "title": "Impact",
+    "section": "",
+    "text": "Numbers below are placeholders for the grant narrative — replace with your actual evaluation data."
+  },
+  {
+    "objectID": "impact.html#publications-and-presentations",
+    "href": "impact.html#publications-and-presentations",
+    "title": "Impact",
+    "section": "Publications and presentations",
+    "text": "Publications and presentations\n\n[Publication title], Journal, year. — [link]\n[Conference presentation], year. — [link]"
+  },
+  {
+    "objectID": "impact.html#evaluation-reports",
+    "href": "impact.html#evaluation-reports",
+    "title": "Impact",
+    "section": "Evaluation reports",
+    "text": "Evaluation reports\n\n[Annual evaluation report, year] — [link]"
+  },
+  {
+    "objectID": "workshops.html",
+    "href": "workshops.html",
+    "title": "Training workshops",
+    "section": "",
+    "text": "Free, online, synchronous workshops that prepare instructors to teach a C-MOOR miniCURE in the upcoming academic year."
+  },
+  {
+    "objectID": "workshops.html#instructor-training-workshops",
+    "href": "workshops.html#instructor-training-workshops",
+    "title": "Training workshops",
+    "section": "",
+    "text": "Free, online, synchronous workshops that prepare instructors to teach a C-MOOR miniCURE in the upcoming academic year."
+  },
+  {
+    "objectID": "workshops.html#overview",
+    "href": "workshops.html#overview",
+    "title": "Training workshops",
+    "section": "Overview",
+    "text": "Overview\nC-MOOR workshops train instructors to teach the RNA-seq and 16S Microbiome miniCUREs, which are designed to fit in an introductory biology course. If you teach a different course and want to run an independent research group in the style of our miniCUREs, you are welcome to attend; the training transfers.\nCloud computing costs for teaching C-MOOR curricula are covered for workshop participants through the end of 2027, so there is no cost to you or your institution.\nNo prior experience with genomics or bioinformatics is required — this program is especially designed for instructors without any prior experience.\n\n\n\n\n\n\nNoteJoin the waitlist\n\n\n\nWe are currently planning the dates for our next workshop. Join the waitlist and we will notify you as soon as applications open.\nJoin the workshop waitlist ↗\nAlready interested in teaching but not tied to a workshop? Use the I want to teach form — we accept expressions of interest year-round."
+  },
+  {
+    "objectID": "workshops.html#frequently-asked-questions",
+    "href": "workshops.html#frequently-asked-questions",
+    "title": "Training workshops",
+    "section": "Frequently asked questions",
+    "text": "Frequently asked questions\n\nWhat will I learn in the workshop?\n\nHow to run a C-MOOR miniCURE: the course materials, the cloud computing tools your students will use, and how mentor support works during the semester.\n\nWho can apply?\n\nInstructors at two- and four-year institutions who plan to teach a C-MOOR miniCURE in the upcoming academic year. If you teach a different course, you are welcome to join and run an independent research group.\n\nDo I need prior experience?\n\nNo. The program is designed especially for instructors without prior experience in genomics or bioinformatics.\n\nHow much does it cost?\n\nThe workshop is free. Cloud computing costs for teaching the curricula are covered through the end of 2027.\n\nWhat is expected of me afterwards?\n\nTeach a miniCURE (or run an independent research group) in the upcoming academic year, with support from C-MOOR mentors.\n\nCan my students use the materials too?\n\nYes — all C-MOOR curricula are open access and free for anyone to use."
+  },
+  {
+    "objectID": "workshops.html#questions",
+    "href": "workshops.html#questions",
+    "title": "Training workshops",
+    "section": "Questions?",
+    "text": "Questions?\nContact Sayumi York at syork@ndm.edu."
+  },
+  {
+    "objectID": "curricula/microbial-mysteries.html",
+    "href": "curricula/microbial-mysteries.html",
+    "title": "Microbial Mysteries CURE",
+    "section": "",
+    "text": "CURE\n\n\nA semester-long CURE where students identify unknown microbes from soil, assemble their genomes, and search them for antimicrobial resistance genes."
+  },
+  {
+    "objectID": "curricula/microbial-mysteries.html#microbial-mysteries-cure",
+    "href": "curricula/microbial-mysteries.html#microbial-mysteries-cure",
+    "title": "Microbial Mysteries CURE",
+    "section": "",
+    "text": "A semester-long CURE where students identify unknown microbes from soil, assemble their genomes, and search them for antimicrobial resistance genes."
+  },
+  {
+    "objectID": "curricula/microbial-mysteries.html#about-this-curriculum",
+    "href": "curricula/microbial-mysteries.html#about-this-curriculum",
+    "title": "Microbial Mysteries CURE",
     "section": "About this curriculum",
-    "text": "About this curriculum\nThe 16S Microbiome miniCURE introduces students to microbiome analysis using real data from the MiSO study, a published diet intervention in human volunteers. Students compare microbiome communities across study variables such as diet, age, and gender, learning the standard 16S rRNA analysis workflow along the way.\nAnalysis is done with the phyloseq R package through guided, no-prior-experience activities, hosted on AnVIL."
+    "text": "About this curriculum\nMicrobial Mysteries is a full CURE — a longer-format research course compared with the miniCUREs. Students are given “mystery” microbial genomes assembled from soil metagenomes and work out what they are: profiling taxonomy, comparing against reference genomes, and screening for antimicrobial resistance genes.\nStudents also learn how to identify and retrieve their own datasets from public repositories such as NCBI SRA, a key step toward independent research. Analysis runs in Galaxy and SciServer."
   },
   {
-    "objectID": "curricula/16s-microbiome.html#what-students-do",
-    "href": "curricula/16s-microbiome.html#what-students-do",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "curricula/microbial-mysteries.html#what-students-do",
+    "href": "curricula/microbial-mysteries.html#what-students-do",
+    "title": "Microbial Mysteries CURE",
     "section": "What students do",
-    "text": "What students do\n\nFoundations. Scientific literature and an introduction to 16S rRNA data in spreadsheets.\nAnalysis skills. Exploring and analyzing 16S rRNA data with phyloseq, working with the course dataset.\nResearch project. Students dig into additional datasets, run their own comparisons, and present results as a scientific poster."
+    "text": "What students do\n\nFoundations. Scientific literature and microbial genomics fundamentals.\nAnalysis skills. Genome assembly concepts, taxonomy profiling, and finding AMR genes.\nResearch project. Students identify their own datasets, conduct their research, and present results as a scientific poster."
   },
   {
-    "objectID": "curricula/16s-microbiome.html#modules",
-    "href": "curricula/16s-microbiome.html#modules",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "curricula/microbial-mysteries.html#modules",
+    "href": "curricula/microbial-mysteries.html#modules",
+    "title": "Microbial Mysteries CURE",
     "section": "Modules",
-    "text": "Modules\n\n\nIntroduction\nScientific Literature\n16S rRNA Data in spreadsheets\nExploring 16S rRNA Data with phyloseq\nAnalyzing 16S rRNA Data with phyloseq\nKickstart Project Work\nAdditional Datasets\nScientific Posters\nProfessional Development"
+    "text": "Modules\n\n\nIntroduction\nScientific Literature\nMicrobial Genomes\nTaxonomy Profiling\nFinding AMRs\nKickstart Project Work\nIdentifying Datasets\nConducting Your Research\nScientific Posters"
   },
   {
-    "objectID": "curricula/16s-microbiome.html#datasets",
-    "href": "curricula/16s-microbiome.html#datasets",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "curricula/microbial-mysteries.html#datasets",
+    "href": "curricula/microbial-mysteries.html#datasets",
+    "title": "Microbial Mysteries CURE",
     "section": "Datasets",
-    "text": "Datasets\n\n\nMiSO study dataset — 16S rRNA data from a published human diet-intervention study, with sample metadata covering diet, age, and gender.\nAdditional microbiome datasets — public 16S datasets students can choose for their independent projects."
+    "text": "Datasets\n\n\nMystery microbial genomes — metagenome-assembled genomes from soil sequencing data, used throughout the course.\nPublic sequence repositories — students learn to find and download their own datasets from NCBI SRA for the research phase."
   },
   {
-    "objectID": "curricula/16s-microbiome.html#explore-the-full-curriculum",
-    "href": "curricula/16s-microbiome.html#explore-the-full-curriculum",
-    "title": "16S Microbiome miniCURE",
+    "objectID": "curricula/microbial-mysteries.html#explore-the-full-curriculum",
+    "href": "curricula/microbial-mysteries.html#explore-the-full-curriculum",
+    "title": "Microbial Mysteries CURE",
     "section": "Explore the full curriculum",
-    "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/miniCURE-16S-Microbiome.\nOpen the book →"
+    "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/CURE-MicrobialMysteries.\nOpen the book →"
+  },
+  {
+    "objectID": "curricula/rna-seq.html",
+    "href": "curricula/rna-seq.html",
+    "title": "RNA-seq miniCURE",
+    "section": "",
+    "text": "miniCURE\n\n\nStudents analyze real RNA-seq data from a published study on the genetic basis of fly behavior, learning the standard gene-expression analysis pipeline as they go."
+  },
+  {
+    "objectID": "curricula/rna-seq.html#rna-seq-minicure",
+    "href": "curricula/rna-seq.html#rna-seq-minicure",
+    "title": "RNA-seq miniCURE",
+    "section": "",
+    "text": "Students analyze real RNA-seq data from a published study on the genetic basis of fly behavior, learning the standard gene-expression analysis pipeline as they go."
+  },
+  {
+    "objectID": "curricula/rna-seq.html#about-this-curriculum",
+    "href": "curricula/rna-seq.html#about-this-curriculum",
+    "title": "RNA-seq miniCURE",
+    "section": "About this curriculum",
+    "text": "About this curriculum\nThe RNA-seq miniCURE walks students through a complete transcriptomics investigation using published Drosophila data: they form hypotheses, explore the literature, run the RNA-seq analysis pipeline (from raw counts to differential expression), and present their findings as a scientific poster. The miniCURE format concentrates the core research experience into a short series of modules so it can fit inside an existing intro biology course.\nNo prior coding experience is assumed — analysis is done through guided activities in R, with every step explained."
+  },
+  {
+    "objectID": "curricula/rna-seq.html#what-students-do",
+    "href": "curricula/rna-seq.html#what-students-do",
+    "title": "RNA-seq miniCURE",
+    "section": "What students do",
+    "text": "What students do\n\nFoundations. Scientific literature, model organisms, biological databases, and onboarding to the analysis platforms.\nAnalysis skills. RNA-seq analysis and differential gene expression, working with the course dataset.\nResearch project. Students pick from additional datasets, run their own analysis, and present results as a scientific poster."
+  },
+  {
+    "objectID": "curricula/rna-seq.html#modules",
+    "href": "curricula/rna-seq.html#modules",
+    "title": "RNA-seq miniCURE",
+    "section": "Modules",
+    "text": "Modules\n\n\nIntroduction\nScientific Literature\nModel Organisms and Databases\nRNA-seq Analysis\nDifferential Gene Expression\nKickstart Project Work\nAdditional Datasets\nConducting Research\nScientific Posters"
+  },
+  {
+    "objectID": "curricula/rna-seq.html#datasets",
+    "href": "curricula/rna-seq.html#datasets",
+    "title": "RNA-seq miniCURE",
+    "section": "Datasets",
+    "text": "Datasets\n\n\nFly RNA-seq dataset — gene-expression data from a published Drosophila study on behavior, the main dataset for the course.\nMouse brain RNA-seq — an extension dataset students can choose for their independent project work."
+  },
+  {
+    "objectID": "curricula/rna-seq.html#explore-the-full-curriculum",
+    "href": "curricula/rna-seq.html#explore-the-full-curriculum",
+    "title": "RNA-seq miniCURE",
+    "section": "Explore the full curriculum",
+    "text": "Explore the full curriculum\nThe complete OTTR book — every module, plus the instructor guide with sample schedules and support materials — lives at science.c-moor.org/miniCURE-RNA-seq.\nOpen the book →"
   },
   {
     "objectID": "news/2026-12-workshop.html",
