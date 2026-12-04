@@ -31,7 +31,6 @@ website:
         menu:
           - text: Overview
             href: curricula.qmd
-          - text: "---"
           - text: RNA-seq miniCURE
             href: curricula/rna-seq.qmd
           - text: 16S Microbiome miniCURE
