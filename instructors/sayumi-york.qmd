@@ -1,0 +1,37 @@
+---
+# =============================================================
+# Instructor profile — copy this file and edit it to add yourself.
+# Fields:
+#   title       full name (shows on the Instructors listing)
+#   description one-line role statement (shows on the card)
+#   image       your photo, saved in img/ (square, ~800px)
+#   categories  institutions (shown as tags on the card)
+# =============================================================
+title: "Sayumi York"
+description: "Genomic Data Science Curriculum Developer"
+image: "img/sayumi-york.jpg"
+categories:
+  - Notre Dame of Maryland University
+  - Lesley University
+css: profile.css
+---
+
+::: {.profile-head}
+![](img/sayumi-york.jpg){.profile-photo}
+
+## Sayumi york
+
+<span class="profile-roles">Genomic Data Science Curriculum Developer</span> · Adjunct instructor
+
+<span class="profile-inst">Notre Dame of Maryland University . Lesley University</span>
+:::
+
+## About
+
+Sayumi York is the Genomic Data Science Educational Developer at C-MOOR and Notre Dame of Maryland University, where she is working to develop RNA-seq, 16S, and Whole Genome Sequencing based miniCURE curriculum for undergraduate biology classes. She has a PhD in biology with a concentration in ecology, behavior, and evolution with a focus in marine genomics as well as a bachelor’s degree in science education. 
+
+## Education
+
+- PhD in Biology, 2024 — Boston University
+- BA in Biology, 2017 — Boston University
+- BS in Science Education, 2017 — Boston University
