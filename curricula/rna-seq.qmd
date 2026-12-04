@@ -150,3 +150,28 @@ sample schedules and support materials — lives at
 [Open the book →](https://science.c-moor.org/miniCURE-RNA-seq/){.btn .btn-primary}
 
 </div>
+
+<!-- TEMPORARY preview diagnostics — delete before merging -->
+::: {#pv-diag .pv-diag}
+Checking preview generation…
+:::
+
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+  var htmlState = document.querySelector('.dataset-grid') ? 'HTML current' : 'HTML STALE';
+  var cssState = 'checking CSS…';
+  var box = document.getElementById('pv-diag');
+  function paint() {
+    box.innerHTML = 'preview diagnostics — build 2026-12-08 &middot; ' + htmlState + ' &middot; ' + cssState;
+    box.style.background = (htmlState.indexOf('STALE') > -1 || cssState.indexOf('STALE') > -1) ? '#e89b3c' : '#8FBF4D';
+  }
+  paint();
+  fetch('curricula.css', {cache: 'no-store'})
+    .then(function (r) { return r.text(); })
+    .then(function (t) {
+      cssState = t.indexOf('max-width: 940px') > -1 ? 'CSS current' : 'CSS STALE';
+      paint();
+    })
+    .catch(function () { cssState = 'CSS fetch failed'; paint(); });
+});
+</script>

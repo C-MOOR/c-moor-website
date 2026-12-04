@@ -116,3 +116,10 @@
 .dataset-card-body a { color: var(--teal); text-decoration: none; }
 .dataset-card-body a:hover { text-decoration: underline; }
 .dataset-card-body h4 { font-size: 1rem; }
+
+/* TEMPORARY diagnostic banner (delete before merging) */
+.pv-diag {
+  position: fixed; top: 8px; right: 8px; z-index: 9999;
+  background: #ddd; color: #14232B; font-size: .8rem; font-weight: 600;
+  padding: .3rem .7rem; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
