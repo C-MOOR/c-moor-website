@@ -13,7 +13,7 @@ description: "Explore soil metagenomes from the built environment with modern lo
 image: "img/biodigs.svg"
 categories:
   - miniCURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}

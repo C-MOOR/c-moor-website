@@ -13,7 +13,7 @@ description: "Analyze real gene-expression data from a published Drosophila stud
 image: "img/rna-seq.svg"
 categories:
   - miniCURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}
@@ -151,13 +151,17 @@ sample schedules and support materials — lives at
 
 </div>
 
-<!-- TEMPORARY preview diagnostics — delete before merging -->
+<!-- TEMPORARY preview diagnostics — delete before merging --><style>
+.pv-diag { position: fixed; top: 8px; right: 8px; z-index: 9999;
+  background: #8FBF4D; color: #14232B; font-size: 13px; font-weight: 600;
+  padding: 6px 12px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
+</style>
 ::: {#pv-diag .pv-diag}
 Checking preview generation…
 :::
 
 <script>
-window.addEventListener('DOMContentLoaded', function () {
+window.addEventListener('DOMContentLoaded', function () {  /* sanity: also report the stylesheet's dataset-grid rule directly */
   var htmlState = document.querySelector('.dataset-grid') ? 'HTML current' : 'HTML STALE';
   var cssState = 'checking CSS…';
   var box = document.getElementById('pv-diag');
@@ -166,7 +170,7 @@ window.addEventListener('DOMContentLoaded', function () {
     box.style.background = (htmlState.indexOf('STALE') > -1 || cssState.indexOf('STALE') > -1) ? '#e89b3c' : '#8FBF4D';
   }
   paint();
-  fetch('curricula.css', {cache: 'no-store'})
+  fetch('curricula-pages.css', {cache: 'no-store'})
     .then(function (r) { return r.text(); })
     .then(function (t) {
       cssState = t.indexOf('max-width: 940px') > -1 ? 'CSS current' : 'CSS STALE';

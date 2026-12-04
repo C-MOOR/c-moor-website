@@ -13,7 +13,7 @@ description: "Investigate the human gut microbiome using real diet-intervention 
 image: "img/16s-microbiome.svg"
 categories:
   - miniCURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}

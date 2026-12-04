@@ -13,7 +13,7 @@ description: "Identify unknown microbes from soil metagenomes, assemble their ge
 image: "img/microbial-mysteries.svg"
 categories:
   - CURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}

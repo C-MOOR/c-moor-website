@@ -5,7 +5,7 @@ image: "img/mouse-brain-comparison.png"
 categories:
   - Dataset
   - RNA-seq
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.dataset-hero}

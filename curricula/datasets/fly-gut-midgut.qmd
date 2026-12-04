@@ -5,7 +5,7 @@ image: "img/fly-gut.png"
 categories:
   - Dataset
   - RNA-seq
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.dataset-hero}
