@@ -1,0 +1,24 @@
+<!-- Dropdown parents ("Curriculum", "Instructors") also navigate on
+     click when the navbar is expanded (desktop). On mobile, or when
+     activated with the keyboard, tapping still just opens the menu.
+     The URL map below is the only thing to edit when sections move. -->
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var PARENT_LINKS = {
+    'Curriculum':  'curricula.html',
+    'Instructors': 'instructors.html'
+  };
+  document.querySelectorAll('.navbar .dropdown-toggle').forEach(function (t) {
+    t.addEventListener('click', function (e) {
+      var expanded  = window.innerWidth >= 992;   /* navbar breakpoint */
+      var mouseClick = e.detail > 0;              /* 0 = keyboard activation */
+      var target = PARENT_LINKS[t.textContent.trim()];
+      if (expanded && mouseClick && target) {
+        e.preventDefault();
+        e.stopPropagation();
+        window.location.href = target;
+      }
+    });
+  });
+});
+</script>

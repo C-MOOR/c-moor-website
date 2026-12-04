@@ -1,0 +1,31 @@
+---
+title: "Instructor directory"
+description: "The educators who teach C-MOOR curricula at their home institutions."
+---
+
+<!-- ==========================================================
+     PLACEHOLDER PAGE
+
+     The full instructor directory launches later. Two options
+     when we build it out (decide with the team):
+
+     1. A Quarto listing, same recipe as instructors.qmd —
+        one .qmd file per instructor in a folder, listing
+        auto-generates the cards.
+
+     2. A table/grid generated from a spreadsheet, if the team
+        prefers maintaining one CSV instead of many files.
+
+     For now this page just holds the URL so the dropdown
+     works. Edit this text freely.
+     ========================================================== -->
+
+::: {.callout title="Coming soon" collapse="false"}
+The full instructor directory is under construction. In the
+meantime, meet a few of our instructors on the
+[Instructors](instructors.qmd) page.
+:::
+
+If you teach with C-MOOR materials and would like to be listed
+here, use the [I want to teach](instructor-teach.qmd) form and
+mention the directory.

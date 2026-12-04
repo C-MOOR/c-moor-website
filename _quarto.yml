@@ -29,8 +29,24 @@ website:
     right:
       - text: Curriculum
         href: curricula.qmd
+        menu:
+          - text: RNA-seq miniCURE
+            href: curricula/rna-seq.qmd
+          - text: 16S Microbiome miniCURE
+            href: curricula/16s-microbiome.qmd
+          - text: BioDIGS miniCURE
+            href: curricula/biodigs.qmd
+          - text: Microbial Mysteries CURE
+            href: curricula/microbial-mysteries.qmd
       - text: Instructors
-        href: instructors.qmd
+        menu:
+          - text: Directory
+            href: instructors.qmd
+          - text: "---"
+          - text: Training workshops
+            href: workshops.qmd
+          - text: I want to teach
+            href: want-to-teach.qmd
       - text: Students
         href: students.qmd
       - text: Research mentors
@@ -64,6 +80,7 @@ format:
   html:
     theme: cosmo          # base Bootstrap theme; _brand.yml recolors it
     css: styles.css       # our custom layout styles (see below)
+    include-in-header: assets/navbar-parent.html
     toc: false            # no table of contents in the sidebar
     page-layout: full     # use the full page width (no sidebar)
     link-external-newwindow: true

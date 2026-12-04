@@ -1,0 +1,27 @@
+---
+title: I want to teach
+---
+
+::: {.page-intro}
+## I want to teach a C-MOOR curriculum
+
+Tell us about your course, and we will follow up about the next training
+workshop, cloud computing, and the mentor support available to you.
+:::
+
+Use this form to let us know you are interested in teaching a C-MOOR
+curriculum. It is curriculum-agnostic — a miniCURE or an independent
+research group in our style — and we accept expressions of interest
+year-round, whether or not a workshop is currently scheduled.
+
+<p><a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLScnhhavCPp1tEAchuKtNE9Aoy1M3NTArjhkca87oFV76G4iJQ/viewform" target="_blank" rel="noopener">Open the interest form ↗</a></p>
+
+Prefer to fill it out here? The same form is embedded below.
+
+::: {.form-embed}
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScnhhavCPp1tEAchuKtNE9Aoy1M3NTArjhkca87oFV76G4iJQ/viewform?embedded=true" width="100%" height="950" style="border:0;" title="C-MOOR instructor interest form" loading="lazy">Loading…</iframe>
+:::
+
+## Questions?
+
+Contact Sayumi York at <syork@ndm.edu>.

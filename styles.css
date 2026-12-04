@@ -79,7 +79,7 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
    the left side is empty, so only the logo sits on the left. */
 .navbar-title { display: none; }  /* the logo image already says C-MOOR */
 .navbar { background: var(--parchment) !important; padding-top: .55rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
-.navbar-brand img { height: 44px; width: auto; margin-top: .1rem; }
+.navbar-brand img { height: 58px; width: auto; margin-top: .1rem; }
 /* Collapse hamburger button when the 9 items no longer fit */
 .navbar-toggler { border: 1px solid var(--line); }
 .navbar-toggler-icon { filter: invert(22%) sepia(18%) saturate(900%) hue-rotate(120deg); }
@@ -268,3 +268,30 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
 .profile-head .profile-photo { width: 170px; height: 170px; border-radius: 50%; object-fit: cover; }
 .profile-head .profile-roles { font-weight: 700; color: var(--ink); }
 .profile-head .profile-inst { color: var(--slate); }
+
+/* ---------- Navbar dropdowns (desktop) ---------- */
+/* On desktop the dropdown opens on HOVER, so a click on the parent
+   can navigate to the section page instead (see assets/navbar-parent.html).
+   On mobile the hamburger works the normal Bootstrap way. */
+@media (min-width: 992px) {
+  .navbar .nav-item.dropdown:hover > .dropdown-menu { display: block; margin-top: 0; }
+  .navbar .dropdown-menu {
+    background: var(--parchment);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(10, 80, 86, .14);
+    padding: .4rem;
+  }
+  .navbar .dropdown-item {
+    color: var(--ink);
+    font-weight: 600;
+    font-size: .95rem;
+    border-radius: 6px;
+    padding: .45rem .8rem;
+  }
+  .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: var(--teal-light); color: var(--teal-dark); }
+  .navbar .dropdown-divider { border-color: var(--line); margin: .3rem 0; }
+}
+
+/* ---------- Embedded Google Form ---------- */
+.form-embed { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 1rem 0 1.6rem; }
