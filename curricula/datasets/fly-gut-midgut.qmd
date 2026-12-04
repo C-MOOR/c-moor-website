@@ -1,0 +1,123 @@
+---
+title: "RNA-seq: Fruit-fly Midgut Regions"
+description: "Explore regionalization of the digestive system"
+image: "img/fly-gut.png"
+categories:
+  - Dataset
+  - RNA-seq
+css: curricula.css
+---
+
+::: {.dataset-hero}
+![](img/fly-gut.png){.dataset-hero-img}
+
+<span class="chip">RNA-seq</span> <span class="chip">Biology</span> <span class="chip">30 samples</span>
+:::
+
+## About this dataset
+
+The digestive system is often pictured as a long, uniform tube — but is
+it? If different regions of the gut do different jobs, then where each
+region ends matters for understanding healthy digestion and diseases
+such as cancer and Crohn's disease.
+
+Fruit-flies (*Drosophila melanogaster*) let us ask that question
+directly: they breed quickly, are easy to care for, and many human
+genes have matching fly genes. Drs. Marianes and Spradling dissected
+the *Drosophila* midgut into regions and subregions and sequenced RNA
+from each, producing the read-count data in this dataset. Their
+published analysis showed that gene expression differs from region to
+region in ways that match the midgut's known anatomy — but thousands of
+genes remain for you to explore.
+
+## Download the data
+
+[Click here](https://drive.google.com/uc?id=13wOmFWPOdmDRLFIaM_8Vu4aJKX99kXEh)
+to download a zip file containing RNA-seq read-count data for all 30
+samples. Raw reads are available on SRA under NCBI
+[BioProject PRJNA207813](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA207813).
+
+## What can you investigate?
+
+- Which nutrient-processing pathways dominate in different regions of
+  the gut — sterol metabolism, lipid metabolism, carbohydrate
+  metabolism, protein metabolism, or other smaller nutrient categories
+  such as salts, metals, or vitamins? Databases such as
+  [FlyBase](https://flybase.org/) and
+  [BioMART](https://www.biomart.org/) can help you identify interesting
+  genes to investigate.
+- Are there other groups of genes that dominate in particular regions?
+  This is a more open-ended, "unbiased" question — look at the data as
+  a whole and see what stands out. You might find something surprising!
+- What are the most highly expressed genes in each region, and what
+  are their functions? Are they expressed across the whole midgut or
+  only in specific regions?
+- What are the most differentially expressed genes between regions?
+- What genes behave similarly to each other across regions (heatmaps,
+  clustering)?
+- What groups of genes are significantly different between regions, or
+  behave similarly across all regions (gene-set analysis of
+  differential expression or clustering results)?
+
+## The samples
+
+There are 30 read-count files, one per sample. Each midgut region (or
+group of regions) has three replicate samples — three data files, each
+containing RNA-seq data from a different fly. Replicates let us
+distinguish a real pattern from a one-off: if a gene is highly
+expressed in *all three* samples from a region, we can be much more
+confident that the pattern is real.
+
+![Three large regions (top) and seven smaller subregions (bottom) of the *Drosophila* midgut. Marianes & Spradling (2013), eLife 2:e00886, Figure 3.](img/marianes-regions.jpg)
+
+The first nine samples (am1–am9) are large sections of the midgut — the
+three anterior regions (`a1_3`), the middle regions (`CuLFCFe`), and
+the four posterior regions (`p1_4`). The remaining 21 samples
+(am10–am30) are individual regions, or pairs of regions where a single
+region could not be dissected out.
+
+| Sample | Filename          | Region  |
+|--------|-------------------|---------|
+| am1    | SRR891601.htseq   | a1_3    |
+| am2    | SRR891602.htseq   | a1_3    |
+| am3    | SRR891603.htseq   | a1_3    |
+| am4    | SRR891604.htseq   | CuLFCFe |
+| am5    | SRR891605.htseq   | CuLFCFe |
+| am6    | SRR891606.htseq   | CuLFCFe |
+| am7    | SRR891607.htseq   | p1_4    |
+| am8    | SRR891608.htseq   | p1_4    |
+| am9    | SRR891609.htseq   | p1_4    |
+| am10   | SRR891610.htseq   | a1      |
+| am11   | SRR891611.htseq   | a1      |
+| am12   | SRR891612.htseq   | a1      |
+| am13   | SRR891613.htseq   | a2_3    |
+| am14   | SRR891614.htseq   | a2_3    |
+| am15   | SRR891615.htseq   | a2_3    |
+| am16   | SRR891616.htseq   | Cu      |
+| am17   | SRR891617.htseq   | Cu      |
+| am18   | SRR891618.htseq   | Cu      |
+| am19   | SRR891619.htseq   | LFCFe   |
+| am20   | SRR891620.htseq   | LFCFe   |
+| am21   | SRR891621.htseq   | LFCFe   |
+| am22   | SRR891622.htseq   | Fe      |
+| am23   | SRR891623.htseq   | Fe      |
+| am24   | SRR891624.htseq   | Fe      |
+| am25   | SRR891625.htseq   | p1      |
+| am26   | SRR891626.htseq   | p1      |
+| am27   | SRR891627.htseq   | p1      |
+| am28   | SRR891628.htseq   | p2_4    |
+| am29   | SRR891629.htseq   | p2_4    |
+| am30   | SRR891630.htseq   | p2_4    |
+
+## Credits
+
+Data produced by Drs. Marianes and Spradling at the Carnegie
+Institution for Science, Department of Embryology, and published as
+Marianes, A., & Spradling, A. C. (2013). Physiological and stem cell
+compartmentalization within the *Drosophila* midgut. *eLife*, 2,
+e00886. [doi:10.7554/eLife.00886](http://doi.org/10.7554/eLife.00886).
+
+Join the C-MOOR
+[community](https://github.com/c-moor/discussions) to talk with other
+people working on C-MOOR datasets — we'd love to hear what you're
+investigating.

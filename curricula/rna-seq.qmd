@@ -87,11 +87,34 @@ guided activities in R, with every step explained.
 
 ## Datasets
 
-::: {.dataset-list}
-- **Fly RNA-seq dataset** — gene-expression data from a published
-  Drosophila study on behavior, the main dataset for the course.
-- **Mouse brain RNA-seq** — an extension dataset students can choose
-  for their independent project work.
+::: {.card-grid}
+
+::: {.dataset-card}
+[![](datasets/img/fly-gut.png){.dataset-thumb}](datasets/fly-gut-midgut.qmd)
+
+::: {.dataset-card-body}
+#### [RNA-seq: Fruit-fly Midgut Regions](datasets/fly-gut-midgut.qmd)
+
+Explore regionalization of the digestive system — 30 samples across the
+major midgut regions (Marianes & Spradling, 2013).
+
+[See the dataset →](datasets/fly-gut-midgut.qmd)
+:::
+:::
+
+::: {.dataset-card}
+::: {.dataset-thumb-placeholder}
+More datasets coming soon
+:::
+
+::: {.dataset-card-body}
+#### Extension datasets
+
+Additional datasets students can choose for independent project work
+will be listed here.
+:::
+:::
+
 :::
 
 <div class="curriculum-cta">

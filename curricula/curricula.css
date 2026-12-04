@@ -92,3 +92,20 @@
    kind badge, and description — hide Quarto's automatic title
    block to avoid printing everything twice. */
 #title-block-header { display: none; }
+
+/* ---------- Dataset cards (old science.c-moor.org style) ---------- */
+/* Image on top, title, one-line pitch — mirrors the card that lived
+   on the original Datasets page. */
+.dataset-card { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
+.dataset-card .dataset-thumb,
+.dataset-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.dataset-thumb-placeholder {
+  width: 100%; aspect-ratio: 4 / 3; display: flex; align-items: center;
+  justify-content: center; background: var(--mist);
+  color: var(--slate); font-weight: 600; font-size: .95rem;
+  border-bottom: 1px solid var(--line);
+}
+.dataset-card-body { padding: .9rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; }
+.dataset-card-body h4 { margin: 0; font-size: 1.02rem; }
+.dataset-card-body p { margin: 0; color: var(--slate); font-size: .92rem; }
+.dataset-card .text-link { font-size: .9rem; font-weight: 600; margin-top: .2rem; }
