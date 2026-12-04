@@ -39,6 +39,8 @@ website:
             href: curricula/biodigs.qmd
           - text: Microbial Mysteries CURE
             href: curricula/microbial-mysteries.qmd
+          - text: Model Organisms and Biological Databases Module
+            href: curricula/model-organisms-biological-databases.qmd
       - text: Instructors
         menu:
           - text: Directory
