@@ -1,0 +1,42 @@
+[
+  {
+    "listing": "/curricula.html",
+    "items": [
+      "/curricula/16s-microbiome.html",
+      "/curricula/biodigs.html",
+      "/curricula/microbial-mysteries.html",
+      "/curricula/model-organisms-biological-databases.html",
+      "/curricula/rna-seq.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/2027-01-opportunity.html",
+      "/news/2026-12-workshop.html",
+      "/news/2026-11-publication.html"
+    ]
+  },
+  {
+    "listing": "/reflections.html",
+    "items": [
+      "/reflections/rosa-on-why.html",
+      "/reflections/instructor-voice.html"
+    ]
+  },
+  {
+    "listing": "/instructors.html",
+    "items": [
+      "/instructors/katherine-cox.html",
+      "/instructors/rosa-alcazar.html"
+    ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/news/2027-01-opportunity.html",
+      "/news/2026-12-workshop.html",
+      "/news/2026-11-publication.html"
+    ]
+  }
+]
