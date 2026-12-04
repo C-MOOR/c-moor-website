@@ -1,17 +1,10 @@
 [
   {
-    "listing": "/index.html",
+    "listing": "/news.html",
     "items": [
       "/news/2027-01-opportunity.html",
       "/news/2026-12-workshop.html",
       "/news/2026-11-publication.html"
-    ]
-  },
-  {
-    "listing": "/reflections.html",
-    "items": [
-      "/reflections/rosa-on-why.html",
-      "/reflections/instructor-voice.html"
     ]
   },
   {
@@ -22,11 +15,27 @@
     ]
   },
   {
-    "listing": "/news.html",
+    "listing": "/reflections.html",
+    "items": [
+      "/reflections/rosa-on-why.html",
+      "/reflections/instructor-voice.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
     "items": [
       "/news/2027-01-opportunity.html",
       "/news/2026-12-workshop.html",
       "/news/2026-11-publication.html"
+    ]
+  },
+  {
+    "listing": "/curricula.html",
+    "items": [
+      "/curricula/16s-microbiome.html",
+      "/curricula/biodigs.html",
+      "/curricula/microbial-mysteries.html",
+      "/curricula/rna-seq.html"
     ]
   }
 ]

@@ -1,0 +1,94 @@
+/* Layout helpers for the individual curriculum pages.
+   The listing cards on curricula.qmd use Quarto's built-in grid
+   styling, so only the inside-of-page pieces are styled here. */
+
+/* ---- Header block: icon, title, quick-facts ---------------- */
+.curriculum-head {
+  display: flex;
+  gap: 1.8rem;
+  align-items: center;
+  margin: .4rem 0 .8rem;
+}
+.curriculum-head .curriculum-icon {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.curriculum-head .curriculum-kind {
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--teal);
+  background: var(--teal-light);
+  border-radius: 4px;
+  padding: .18rem .55rem;
+  margin-bottom: .45rem;
+}
+.curriculum-head .curriculum-facts {
+  color: var(--slate);
+  font-size: .95rem;
+  margin-top: .45rem;
+}
+.curriculum-head .curriculum-facts strong { color: var(--ink); }
+
+/* ---- Facts strip ------------------------------------------- */
+.curriculum-facts-strip {
+  display: flex;
+  gap: 2.2rem;
+  flex-wrap: wrap;
+  background: var(--teal-mist);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .9rem 1.2rem;
+  margin: 1.2rem 0 1.8rem;
+}
+.curriculum-facts-strip .fact {
+  font-size: .92rem;
+  color: var(--slate);
+}
+.curriculum-facts-strip .fact strong {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--teal-dark);
+}
+
+/* ---- Module list ------------------------------------------- */
+.module-list {
+  columns: 2;
+  column-gap: 2.5rem;
+  padding-left: 1.2rem;
+  margin: .8rem 0 0;
+}
+.module-list li { margin-bottom: .35rem; break-inside: avoid; }
+
+/* ---- Dataset list ------------------------------------------- */
+.dataset-list {
+  padding-left: 1.2rem;
+  margin: .8rem 0 0;
+}
+.dataset-list li { margin-bottom: .55rem; }
+
+/* ---- OTTR book call-to-action ------------------------------- */
+.curriculum-cta {
+  background: var(--teal-dark);
+  border-radius: 10px;
+  color: #fff;
+  padding: 1.4rem 1.6rem;
+  margin-top: 1.6rem;
+}
+.curriculum-cta h2 { color: #fff; margin-top: 0; }
+.curriculum-cta p { color: #D9E4E6; }
+
+@media (max-width: 760px) {
+  .curriculum-head { flex-direction: column; align-items: flex-start; }
+  .module-list { columns: 1; }
+}
+
+/* The custom .curriculum-head block already shows the title,
+   kind badge, and description — hide Quarto's automatic title
+   block to avoid printing everything twice. */
+#title-block-header { display: none; }
