@@ -55,6 +55,9 @@ website:
     border: false
     center:
       - text: "Educators · Students · Scientists · Companies · Supporters"
+    right:
+      - text: Accessibility
+        href: accessibility.qmd
 
   # Quarto adds a small "Built with Quarto" note; disable it here.
   reader-mode: false
