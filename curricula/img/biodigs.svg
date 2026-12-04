@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" role="img" aria-label="BioDIGS miniCURE placeholder image">
+  <rect width="800" height="533" fill="#EAF3F3"/>
+  <path d="M0 180 L800 180" stroke="#8FBF4D" stroke-width="6"/>
+  <rect x="0" y="180" width="800" height="70" fill="#9C7A48" opacity="0.85"/>
+  <rect x="0" y="250" width="800" height="70" fill="#8A6A3E" opacity="0.9"/>
+  <rect x="0" y="320" width="800" height="70" fill="#6E5430" opacity="0.95"/>
+  <rect x="0" y="390" width="800" height="60" fill="#5A452A"/>
+  <circle cx="240" cy="300" r="16" fill="#fff" opacity=".85"/><circle cx="300" cy="350" r="10" fill="#fff" opacity=".7"/>
+  <circle cx="420" cy="280" r="12" fill="#fff" opacity=".8"/><circle cx="500" cy="360" r="9" fill="#fff" opacity=".65"/>
+  <circle cx="600" cy="300" r="14" fill="#fff" opacity=".8"/><circle cx="660" cy="250" r="8" fill="#fff" opacity=".7"/>
+  <path d="M120 150 C 160 120 200 120 240 150" stroke="#0D6A72" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M560 150 C 600 120 640 120 680 150" stroke="#0D6A72" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="400" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#0A5056">BioDIGS miniCURE — placeholder image</text>
+</svg>

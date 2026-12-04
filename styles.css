@@ -15,6 +15,7 @@
   --slate:      #5B6B72;   /* secondary text     */
   --line:       #D8E0E2;   /* hairlines          */
   --green:      #8FBF4D;   /* small accents      */
+  --parchment:  #F8F5EC;   /* header bar cream    */
 }
 
 /* ---------- Base typography ---------- */
@@ -74,19 +75,21 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 .text-link.right { float: right; }
 
 /* ---------- Quarto navbar polish ---------- */
-/* Quarto has no built-in top utility strip, so Forum / Contact /
-   Give live in the navbar's "right" items (_quarto.yml). If we
-   later want the separate dark strip from the mockup, it needs
-   a small include — a good thing to try together. */
-.navbar-title { display: none; }  /* logo.svg already carries the wordmark */
-.navbar { padding-top: .6rem; padding-bottom: .6rem; border-bottom: 1px solid var(--line); }
-.navbar-brand img { height: 34px; width: auto; }
+/* All page links live in ONE list on the right (per team decision);
+   the left side is empty, so only the logo sits on the left. */
+.navbar-title { display: none; }  /* the logo image already says C-MOOR */
+.navbar { background: var(--parchment) !important; padding-top: .55rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
+.navbar-brand img { height: 44px; width: auto; margin-top: .1rem; }
+/* Collapse hamburger button when the 9 items no longer fit */
+.navbar-toggler { border: 1px solid var(--line); }
+.navbar-toggler-icon { filter: invert(22%) sepia(18%) saturate(900%) hue-rotate(120deg); }
 .navbar .nav-link { font-weight: 600; color: var(--ink); font-size: .95rem; }
 .navbar .nav-link:hover { color: var(--teal); }
 .navbar .nav-link.active { color: var(--teal); border-bottom: 2px solid var(--teal); }
-/* The "Give" item in the top-right becomes an orange pill.
-   ms-auto targets only the RIGHT-side nav list, so left items
-   like About are not affected. */
+/* The external Forum link gets a subtle out-arrow cue */
+.navbar .nav-link[href^="https://help.c-moor.org"]::after { content: "\2197"; font-size: .75em; margin-left: .25rem; opacity: .65; }
+/* The "Give" item (last in the right-side list) becomes an
+   orange pill, matching the mockup's call-to-action style. */
 .navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link {
   background: var(--orange);
   color: #1b1b1b !important;
@@ -168,6 +171,8 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
   text-transform: uppercase;
   margin-left: .3rem;
 }
+a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
+.chip em.badge-planned { color: var(--slate); }
 
 /* ---------- Feature rows (photo beside text) ---------- */
 .feature-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; align-items: center; }

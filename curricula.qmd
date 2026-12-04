@@ -1,0 +1,22 @@
+---
+title: "Curricula"
+description: "Free, open CUREs and miniCUREs in genomic data science — datasets, modules, and links to each full curriculum."
+listing:
+  contents: curricula
+  type: grid
+  sort: "title asc"
+  categories: true
+  sort-ui: false
+  filter-ui: false
+image-height: 220px
+---
+
+C-MOOR curricula bring authentic genomic data-science research into the
+classroom. **miniCUREs** concentrate a research experience into a few
+weeks that fit inside an existing course; **CUREs** run as a
+full-semester research course. Each page below summarizes what students
+do, which datasets they work with, and links to the complete OTTR book.
+
+Want to teach one of these? [Reach out](about.qmd#contact) — we provide
+the training, cloud compute, and a community of instructors using the
+same materials.

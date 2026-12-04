@@ -1,3 +1,8 @@
 /* Instructor profile pages: the photo + roles header replaces
    Quarto's automatic title block, so hide the automatic one. */
 #title-block-header { display: none; }
+
+/* The custom .profile-head block already shows the name, roles,
+   and institution — hide Quarto's automatic title block to avoid
+   printing everything twice. */
+#title-block-header { display: none; }

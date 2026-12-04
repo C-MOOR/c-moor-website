@@ -1,0 +1,100 @@
+---
+# =============================================================
+# Curriculum page — copy this file and edit it to add a new
+# curriculum to the listing (same recipe as instructor profiles).
+# Fields:
+#   title       curriculum name (shows on the Curricula listing)
+#   description one-line summary (shows on the card)
+#   image       card + header image, saved in img/ (3:2, ~800px wide)
+#   categories  miniCURE or CURE, plus tags like In development
+# =============================================================
+title: "BioDIGS miniCURE"
+description: "Explore soil metagenomes from the built environment with modern long-read tools — genome assembly to AMR genes."
+image: "img/biodigs.svg"
+categories:
+  - miniCURE
+css: curricula.css
+---
+
+::: {.curriculum-head}
+![](img/biodigs.svg){.curriculum-icon}
+
+<div>
+
+<span class="curriculum-kind">miniCURE</span>
+
+## BioDIGS miniCURE
+
+Students work with soil metagenomes collected around the Baltimore area, assembling genomes and hunting for antimicrobial resistance genes with modern long-read tools.
+
+</div>
+:::
+
+::: {.curriculum-facts-strip}
+::: {.fact}
+**8 modules**
+Foundations → analysis → research project
+:::
+
+::: {.fact}
+**Tools**
+Galaxy · AnVIL
+:::
+
+::: {.fact}
+**Format**
+Fits one semester, no prior coding
+:::
+:::
+
+## About this curriculum
+
+The BioDIGS miniCURE uses datasets from the GDSCN BioDIGS
+consortium: soil metagenomes collected from urban and suburban sites.
+Students learn how metagenome-assembled genomes (MAGs) are built and
+screened for antimicrobial resistance genes, gaining experience with
+the current generation of bioinformatics tools.
+
+Analysis runs in Galaxy and AnVIL through guided activities — no
+command-line experience needed.
+
+## What students do
+
+1. **Foundations.** Scientific literature, microbial databases, and
+   an introduction to bacterial genomes.
+2. **Analysis skills.** Taxonomy profiling, finding antimicrobial
+   resistance (AMR) genes, working with course datasets.
+3. **Research project.** Students kick off their own project work and
+   communicate results as a scientific poster.
+
+## Modules
+
+::: {.module-list}
+1. Introduction
+2. Scientific Literature
+3. Microbial Databases
+4. Bacterial Genomes
+5. Taxonomy Profiling
+6. Finding AMRs
+7. Kickstart Project Work
+8. Scientific Communication
+:::
+
+## Datasets
+
+::: {.dataset-list}
+- **BioDIGS soil metagenomes** — sequencing data from soil samples collected around Baltimore, part of the GDSCN BioDIGS public dataset collection.
+- **Metagenome-assembled genomes (MAGs)** — genomes reconstructed from the soil data, used for taxonomy and AMR-gene analysis.
+:::
+
+<div class="curriculum-cta">
+
+## Explore the full curriculum
+
+The complete OTTR book — every module, plus the instructor guide with
+sample schedules and support materials — lives at
+[science.c-moor.org/miniCURE-BioDIGS](https://science.c-moor.org/miniCURE-BioDIGS/).
+
+[Open the book →](https://science.c-moor.org/miniCURE-BioDIGS/){.btn .btn-primary}
+
+</div>
