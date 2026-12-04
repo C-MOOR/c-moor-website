@@ -1,0 +1,63 @@
+---
+title: "RNA-seq: Mouse Brain Data"
+description: "Explore gene expression in two brain regions tied to social behavior"
+image: "img/mouse-brain-comparison.png"
+categories:
+  - Dataset
+  - RNA-seq
+css: curricula.css
+---
+
+::: {.dataset-hero}
+![](img/mouse-brain-comparison.png){.dataset-hero-img}
+
+<span class="chip">RNA-seq</span> <span class="chip">Biology</span> <span class="chip">Brain · PFC & STR</span>
+:::
+
+## About this dataset
+
+Although drastically different in overall shape and size, the human and
+mouse brain are remarkably similar in structure and organization, and
+show homology in neural pathways. Specific parts of the brain are
+responsible for specific functions — the amygdala, for example, is
+involved in processing emotions.
+
+[Sharon et al.](https://pubmed.gov/31150625) offers an opportunity to
+explore gene expression in two areas of the brain responsible for social
+behavior: the prefrontal cortex (PFC) and the striatum (STR). These two
+brain sections are in close proximity to each other and are hypothesized
+to have similar functions, though each region's exact purpose and their
+relationship to each other are still being studied. That makes this a
+real, open research question — not one with a known answer key.
+
+![Side-by-side comparison of the human brain and the mouse brain, with matching regions colored the same in both. The prefrontal cortex and striatum are among the regions studied in this dataset. Human Protein Atlas (2025).](img/mouse-brain-comparison.png)
+
+## Working with the data
+
+Launch the **"RNA-seq Project Work"** tutorial (in SciServer) to apply
+the skills you learned in earlier modules: calculate differential
+expression, explore genetic pathways, and plot across conditions. Be
+sure to use the new functions designed for this dataset:
+
+- `runClusterProfilerMouse()` and `getClusterProfilerGenesMouse()` for
+  mouse datasets
+- `plotAcrossTissue()`, `plotAcrossHostDonor()`, and `plotAcrossMice()`
+  for SharonBrainData samples
+
+![The "RNA-seq Project Work" tutorial running plotAcrossMice() to compare a gene's expression across prefrontal cortex and striatum samples from each individual mouse.](img/tutorial-plot-across-mice.png)
+
+We look forward to hearing about your research into each region and how
+they may connect to different disease states or developmental pathways.
+
+## Credits
+
+This SharonBrainData module is being developed as part of an ongoing
+collaboration with the [Genomics Education Modules (GEMs)
+Program](https://genomicseducation.org) to create accessible,
+research-focused genomics training modules. All materials are CC-BY
+unless noted otherwise.
+
+Join the C-MOOR
+[community](https://github.com/c-moor/discussions) to talk with other
+people working on C-MOOR datasets — we'd love to hear what you're
+investigating.

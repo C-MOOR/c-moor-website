@@ -103,6 +103,28 @@ major midgut regions (Marianes & Spradling, 2013).
 :::
 
 ::: {.dataset-card}
+[![](datasets/img/mouse-brain-comparison.png){.dataset-thumb}](datasets/mouse-brain-data.qmd)
+
+::: {.dataset-card-body}
+#### [RNA-seq: Mouse Brain Data](datasets/mouse-brain-data.qmd)
+
+Explore gene expression in two brain regions tied to social behavior —
+the prefrontal cortex and striatum (Sharon et al., 2019).
+
+[See the dataset →](datasets/mouse-brain-data.qmd)
+:::
+:::
+
+<!-- =====================================================
+     TEMPLATE — third dataset card
+     To add the next dataset: 1) create a page in
+     datasets/ (copy datasets/mouse-brain-data.qmd as the
+     starting structure), 2) put its thumbnail image in
+     datasets/img/, then 3) copy the card block below and
+     fill in the three links, the title, and the blurb.
+     ===================================================== -->
+
+::: {.dataset-card}
 ::: {.dataset-thumb-placeholder}
 More datasets coming soon
 :::
