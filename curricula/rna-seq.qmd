@@ -151,12 +151,10 @@ sample schedules and support materials — lives at
 
 </div>
 
-<!-- TEMPORARY preview diagnostics — delete before merging --><style>
-.pv-diag { position: fixed; top: 8px; right: 8px; z-index: 9999;
-  background: #8FBF4D; color: #14232B; font-size: 13px; font-weight: 600;
-  padding: 6px 12px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.25); }
-</style>
-::: {#pv-diag .pv-diag}
+<!-- TEMPORARY preview diagnostics — delete before merging -->
+::: {#pv-diag style="position: fixed; top: 8px; right: 8px; z-index: 9999; background: #8FBF4D; color: #14232B; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.25);"}
+<!-- inline-styled so it renders even if a stylesheet is missing -->
+
 Checking preview generation…
 :::
 
