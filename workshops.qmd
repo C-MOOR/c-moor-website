@@ -1,0 +1,76 @@
+---
+title: Training workshops
+---
+
+::: {.page-intro}
+## Instructor training workshops
+
+Free, online, synchronous workshops that prepare instructors to teach a
+C-MOOR miniCURE in the upcoming academic year.
+:::
+
+|            |                       |
+|------------|-----------------------|
+| **Cost**   | Free                  |
+| **Format** | Online, synchronous   |
+| **Cloud computing** | Covered for your course offering |
+
+## Overview
+
+C-MOOR workshops train instructors to teach the RNA-seq and 16S Microbiome
+miniCUREs, which are designed to fit in an introductory biology course. If
+you teach a different course and want to run an independent research group
+in the style of our miniCUREs, you are welcome to attend; the training
+transfers.
+
+Cloud computing costs for teaching C-MOOR curricula are covered for
+workshop participants through the end of 2027, so there is no cost to you
+or your institution.
+
+No prior experience with genomics or bioinformatics is required — this
+program is especially designed for instructors without any prior
+experience.
+
+::: {.callout-note}
+## Join the waitlist
+
+We are currently planning the dates for our next workshop. Join the
+waitlist and we will notify you as soon as applications open.
+
+<a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdcDO0OxvafhhHPw-tC_14q-8TccJR5pmfAMSa3rf_-Q7lYug/viewform" target="_blank" rel="noopener">Join the workshop waitlist ↗</a>
+
+Already interested in teaching but not tied to a workshop? Use the
+**[I want to teach](want-to-teach.qmd)** form — we accept expressions of
+interest year-round.
+:::
+
+## Frequently asked questions
+
+**What will I learn in the workshop?**
+: How to run a C-MOOR miniCURE: the course materials, the cloud
+  computing tools your students will use, and how mentor support works
+  during the semester.
+
+**Who can apply?**
+: Instructors at two- and four-year institutions who plan to teach a
+  C-MOOR miniCURE in the upcoming academic year. If you teach a different
+  course, you are welcome to join and run an independent research group.
+
+**Do I need prior experience?**
+: No. The program is designed especially for instructors without prior
+  experience in genomics or bioinformatics.
+
+**How much does it cost?**
+: The workshop is free. Cloud computing costs for teaching the curricula
+  are covered through the end of 2027.
+
+**What is expected of me afterwards?**
+: Teach a miniCURE (or run an independent research group) in the upcoming
+  academic year, with support from C-MOOR mentors.
+
+**Can my students use the materials too?**
+: Yes — all C-MOOR curricula are open access and free for anyone to use.
+
+## Questions?
+
+Contact Sayumi York at <syork@ndm.edu>.

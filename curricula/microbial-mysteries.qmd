@@ -1,0 +1,102 @@
+---
+# =============================================================
+# Curriculum page — copy this file and edit it to add a new
+# curriculum to the listing (same recipe as instructor profiles).
+# Fields:
+#   title       curriculum name (shows on the Curricula listing)
+#   description one-line summary (shows on the card)
+#   image       card + header image, saved in img/ (3:2, ~800px wide)
+#   categories  miniCURE or CURE, plus tags like In development
+# =============================================================
+title: "Microbial Mysteries CURE"
+description: "Identify unknown microbes from soil metagenomes, assemble their genomes, and probe them for antimicrobial resistance."
+image: "img/microbial-mysteries.svg"
+categories:
+  - CURE
+css: curricula.css
+---
+
+::: {.curriculum-head}
+![](img/microbial-mysteries.svg){.curriculum-icon}
+
+<div>
+
+<span class="curriculum-kind">CURE</span>
+
+## Microbial Mysteries CURE
+
+A semester-long CURE where students identify unknown microbes from soil, assemble their genomes, and search them for antimicrobial resistance genes.
+
+</div>
+:::
+
+::: {.curriculum-facts-strip}
+::: {.fact}
+**9 modules**
+Foundations → analysis → research project
+:::
+
+::: {.fact}
+**Tools**
+SciServer · Galaxy
+:::
+
+::: {.fact}
+**Format**
+Fits one semester, no prior coding
+:::
+:::
+
+## About this curriculum
+
+Microbial Mysteries is a full CURE — a longer-format research
+course compared with the miniCUREs. Students are given "mystery"
+microbial genomes assembled from soil metagenomes and work out what
+they are: profiling taxonomy, comparing against reference genomes,
+and screening for antimicrobial resistance genes.
+
+Students also learn how to identify and retrieve their own datasets
+from public repositories such as NCBI SRA, a key step toward
+independent research. Analysis runs in Galaxy and SciServer.
+
+## What students do
+
+1. **Foundations.** Scientific literature and microbial genomics
+   fundamentals.
+2. **Analysis skills.** Genome assembly concepts, taxonomy profiling,
+   and finding AMR genes.
+3. **Research project.** Students identify their own datasets, conduct
+   their research, and present results as a scientific poster.
+
+## Modules
+
+::: {.module-list}
+1. Introduction
+2. Scientific Literature
+3. Microbial Genomes
+4. Taxonomy Profiling
+5. Finding AMRs
+6. Kickstart Project Work
+7. Identifying Datasets
+8. Conducting Your Research
+9. Scientific Posters
+:::
+
+## Datasets
+
+::: {.dataset-list}
+- **Mystery microbial genomes** — metagenome-assembled genomes from soil sequencing data, used throughout the course.
+- **Public sequence repositories** — students learn to find and download their own datasets from NCBI SRA for the research phase.
+:::
+
+<div class="curriculum-cta">
+
+## Explore the full curriculum
+
+The complete OTTR book — every module, plus the instructor guide with
+sample schedules and support materials — lives at
+[science.c-moor.org/CURE-MicrobialMysteries](https://science.c-moor.org/CURE-MicrobialMysteries/).
+
+[Open the book →](https://science.c-moor.org/CURE-MicrobialMysteries/){.btn .btn-primary}
+
+</div>

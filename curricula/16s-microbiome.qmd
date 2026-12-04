@@ -1,0 +1,101 @@
+---
+# =============================================================
+# Curriculum page — copy this file and edit it to add a new
+# curriculum to the listing (same recipe as instructor profiles).
+# Fields:
+#   title       curriculum name (shows on the Curricula listing)
+#   description one-line summary (shows on the card)
+#   image       card + header image, saved in img/ (3:2, ~800px wide)
+#   categories  miniCURE or CURE, plus tags like In development
+# =============================================================
+title: "16S Microbiome miniCURE"
+description: "Investigate the human gut microbiome using real diet-intervention study data and the phyloseq R package."
+image: "img/16s-microbiome.svg"
+categories:
+  - miniCURE
+css: curricula.css
+---
+
+::: {.curriculum-head}
+![](img/16s-microbiome.svg){.curriculum-icon}
+
+<div>
+
+<span class="curriculum-kind">miniCURE</span>
+
+## 16S Microbiome miniCURE
+
+Students analyze 16S rRNA sequencing data from the MiSO study, a published human diet-intervention trial, to ask how what we eat shapes which microbes live in our gut.
+
+</div>
+:::
+
+::: {.curriculum-facts-strip}
+::: {.fact}
+**9 modules**
+Foundations → analysis → research project
+:::
+
+::: {.fact}
+**Tools**
+AnVIL · R · phyloseq
+:::
+
+::: {.fact}
+**Format**
+Fits one semester, no prior coding
+:::
+:::
+
+## About this curriculum
+
+The 16S Microbiome miniCURE introduces students to microbiome
+analysis using real data from the MiSO study, a published diet
+intervention in human volunteers. Students compare microbiome
+communities across study variables such as diet, age, and gender,
+learning the standard 16S rRNA analysis workflow along the way.
+
+Analysis is done with the phyloseq R package through guided,
+no-prior-experience activities, hosted on AnVIL.
+
+## What students do
+
+1. **Foundations.** Scientific literature and an introduction to
+   16S rRNA data in spreadsheets.
+2. **Analysis skills.** Exploring and analyzing 16S rRNA data with
+   phyloseq, working with the course dataset.
+3. **Research project.** Students dig into additional datasets, run
+   their own comparisons, and present results as a scientific poster.
+
+## Modules
+
+::: {.module-list}
+1. Introduction
+2. Scientific Literature
+3. 16S rRNA Data in spreadsheets
+4. Exploring 16S rRNA Data with phyloseq
+5. Analyzing 16S rRNA Data with phyloseq
+6. Kickstart Project Work
+7. Additional Datasets
+8. Scientific Posters
+9. Professional Development
+:::
+
+## Datasets
+
+::: {.dataset-list}
+- **MiSO study dataset** — 16S rRNA data from a published human diet-intervention study, with sample metadata covering diet, age, and gender.
+- **Additional microbiome datasets** — public 16S datasets students can choose for their independent projects.
+:::
+
+<div class="curriculum-cta">
+
+## Explore the full curriculum
+
+The complete OTTR book — every module, plus the instructor guide with
+sample schedules and support materials — lives at
+[science.c-moor.org/miniCURE-16S-Microbiome](https://science.c-moor.org/miniCURE-16S-Microbiome/).
+
+[Open the book →](https://science.c-moor.org/miniCURE-16S-Microbiome/){.btn .btn-primary}
+
+</div>

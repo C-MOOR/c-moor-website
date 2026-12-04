@@ -1,0 +1,32 @@
+---
+title: Accessibility
+---
+
+::: {.page-intro}
+## Accessibility statement
+
+C-MOOR is committed to making our website and curricula usable by everyone,
+including people using screen readers, keyboard-only navigation, and other
+assistive technologies.
+:::
+
+## Our commitment
+
+We aim to meet **WCAG 2.1 Level AA**, the standard referenced by NIH and NSF
+grantees. Concretely, that means:
+
+- Text alternatives (alt text) for images that carry meaning
+- Sufficient color contrast between text and background
+- Keyboard-accessible navigation and forms
+- Descriptive link text (no bare "click here" links)
+- Captions or transcripts for video content
+
+## Known issues
+
+We test new pages as we publish them, and we fix what we find. If something
+on this site is hard for you to use, that is a bug we want to know about.
+
+## Feedback
+
+Email us or use the [contact form](about.qmd#contact) with the subject
+"Accessibility" and we will respond as quickly as we can.

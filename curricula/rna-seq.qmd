@@ -1,0 +1,107 @@
+---
+# =============================================================
+# Curriculum page — copy this file and edit it to add a new
+# curriculum to the listing (same recipe as instructor profiles).
+# Fields:
+#   title       curriculum name (shows on the Curricula listing)
+#   description one-line summary (shows on the card)
+#   image       card + header image, saved in img/ (3:2, ~800px wide)
+#   categories  miniCURE or CURE, plus tags like In development
+# =============================================================
+title: "RNA-seq miniCURE"
+description: "Analyze real gene-expression data from a published Drosophila study — designed to fit inside an intro biology course."
+image: "img/rna-seq.svg"
+categories:
+  - miniCURE
+css: curricula.css
+---
+
+::: {.curriculum-head}
+![](img/rna-seq.svg){.curriculum-icon}
+
+<div>
+
+<span class="curriculum-kind">miniCURE</span>
+
+## RNA-seq miniCURE
+
+Students analyze real RNA-seq data from a published study on the
+genetic basis of fly behavior, learning the standard gene-expression
+analysis pipeline as they go.
+
+</div>
+:::
+
+::: {.curriculum-facts-strip}
+::: {.fact}
+**9 modules**
+Foundations → analysis → research project
+:::
+
+::: {.fact}
+**Tools**
+SciServer · AnVIL · R
+:::
+
+::: {.fact}
+**Format**
+Fits one semester, no prior coding
+:::
+:::
+
+## About this curriculum
+
+The RNA-seq miniCURE walks students through a complete
+transcriptomics investigation using published Drosophila data: they
+form hypotheses, explore the literature, run the RNA-seq analysis
+pipeline (from raw counts to differential expression), and present
+their findings as a scientific poster. The miniCURE format concentrates
+the core research experience into a short series of modules so it can
+fit inside an existing intro biology course.
+
+No prior coding experience is assumed — analysis is done through
+guided activities in R, with every step explained.
+
+## What students do
+
+1. **Foundations.** Scientific literature, model organisms, biological
+   databases, and onboarding to the analysis platforms.
+2. **Analysis skills.** RNA-seq analysis and differential gene
+   expression, working with the course dataset.
+3. **Research project.** Students pick from additional datasets, run
+   their own analysis, and present results as a scientific poster.
+
+## Modules
+
+::: {.module-list}
+1. Introduction
+2. Scientific Literature
+3. Model Organisms and Databases
+4. RNA-seq Analysis
+5. Differential Gene Expression
+6. Kickstart Project Work
+7. Additional Datasets
+8. Conducting Research
+9. Scientific Posters
+:::
+
+## Datasets
+
+::: {.dataset-list}
+- **Fly RNA-seq dataset** — gene-expression data from a published
+  Drosophila study on behavior, the main dataset for the course.
+- **Mouse brain RNA-seq** — an extension dataset students can choose
+  for their independent project work.
+:::
+
+<div class="curriculum-cta">
+
+## Explore the full curriculum
+
+The complete OTTR book — every module, plus the instructor guide with
+sample schedules and support materials — lives at
+[science.c-moor.org/miniCURE-RNA-seq](https://science.c-moor.org/miniCURE-RNA-seq/).
+
+[Open the book →](https://science.c-moor.org/miniCURE-RNA-seq/){.btn .btn-primary}
+
+</div>
