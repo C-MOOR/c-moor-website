@@ -87,7 +87,7 @@ guided activities in R, with every step explained.
 
 ## Datasets
 
-::: {.card-grid}
+::: {.dataset-grid}
 
 ::: {.dataset-card}
 [![](datasets/img/fly-gut.png){.dataset-thumb}](datasets/fly-gut-midgut.qmd)
