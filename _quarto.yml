@@ -28,8 +28,10 @@ website:
     left: []
     right:
       - text: Curriculum
-        href: curricula.qmd
         menu:
+          - text: Overview
+            href: curricula.qmd
+          - text: "---"
           - text: RNA-seq miniCURE
             href: curricula/rna-seq.qmd
           - text: 16S Microbiome miniCURE
@@ -42,7 +44,6 @@ website:
         menu:
           - text: Directory
             href: instructors.qmd
-          - text: "---"
           - text: Training workshops
             href: workshops.qmd
           - text: I want to teach
@@ -80,7 +81,6 @@ format:
   html:
     theme: cosmo          # base Bootstrap theme; _brand.yml recolors it
     css: styles.css       # our custom layout styles (see below)
-    include-in-header: assets/navbar-parent.html
     toc: false            # no table of contents in the sidebar
     page-layout: full     # use the full page width (no sidebar)
     link-external-newwindow: true

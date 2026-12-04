@@ -270,11 +270,9 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
 .profile-head .profile-inst { color: var(--slate); }
 
 /* ---------- Navbar dropdowns (desktop) ---------- */
-/* On desktop the dropdown opens on HOVER, so a click on the parent
-   can navigate to the section page instead (see assets/navbar-parent.html).
-   On mobile the hamburger works the normal Bootstrap way. */
+/* Dropdown menus open on CLICK (standard Bootstrap behavior) on all
+   screen sizes; these rules only restyle the panel to match the site. */
 @media (min-width: 992px) {
-  .navbar .nav-item.dropdown:hover > .dropdown-menu { display: block; margin-top: 0; }
   .navbar .dropdown-menu {
     background: var(--parchment);
     border: 1px solid var(--line);
