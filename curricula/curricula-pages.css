@@ -97,6 +97,7 @@
 /* Image on top, title, one-line pitch — mirrors the card that lived
    on the original Datasets page. */
 .dataset-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 940px; }
+.dataset-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1240px; }
 @media (max-width: 860px) { .dataset-grid { grid-template-columns: 1fr; } }
 .dataset-card { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
 .dataset-card .dataset-thumb,

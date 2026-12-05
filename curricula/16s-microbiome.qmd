@@ -83,7 +83,7 @@ no-prior-experience activities, hosted on AnVIL.
 
 ## Datasets
 
-::: {.dataset-grid}
+::: {.dataset-grid .cols-4}
 
 ::: {.dataset-card}
 [![](datasets/img/miso-design.png){.dataset-thumb}](datasets/miso-study.qmd)
