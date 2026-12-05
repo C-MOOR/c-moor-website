@@ -1,0 +1,67 @@
+---
+title: "16S: Alzheimer's Disease and the Gut–Brain Axis"
+description: "A case-control 16S dataset from patients with Alzheimer’s disease and matched controls"
+image: "img/alzheimers-metadata.png"
+categories:
+  - Dataset
+  - 16S Microbiome
+css: curricula-pages.css
+---
+
+::: {.dataset-hero}
+![](img/alzheimers-metadata.png){.dataset-hero-img}
+
+<span class="chip">16S rRNA</span> <span class="chip">Gut–brain axis</span> <span class="chip">43 patients &middot; 43 controls</span>
+:::
+
+## About this dataset
+
+Our organs work in tandem, constantly communicating with each other —
+and one of the most intriguing of those relationships is the
+**gut–brain axis**, the bidirectional connection between the
+gastrointestinal system and the central nervous system. To explore it
+in the context of disease, this dataset comes from **Zhuang et al.
+(2018)**, *Gut microbiota is altered in patients with Alzheimer's
+disease*.
+
+The study sequenced the gut microbiome of **43 patients with
+Alzheimer's disease** alongside **43 age- and sex-matched controls**.
+The metadata is sparser than our other 16S datasets, but a wealth of
+taxonomic information remains unanalyzed — and this dataset has a
+special place in C-MOOR history: it was selected by a student from
+Clovis Community College and integrated into our curriculum.
+
+One more reason this dataset is interesting: computational methods and
+reference databases have advanced in the years since the original
+analysis. We reanalyzed the raw data with a more recent database
+(**SILVA 138.2**), so your results may differ — sometimes drastically —
+from the published study. Changes in our understanding of microbiology
+and in how data are processed can lead us to draw different conclusions
+than the original authors. That's not a problem to avoid; it's science
+in action.
+
+
+
+## What can you investigate?
+
+- How similar are microbiomes between healthy individuals and those
+  with Alzheimer's disease, in composition and/or alpha diversity?
+- Looking at other published studies, are the microbial taxa
+  associated with Alzheimer's disease also found in this dataset?
+- Choose a microbial taxon of interest (perhaps one associated with
+  Alzheimer's disease in the literature) and explore it at increasing
+  levels of resolution up to the species level. What functions are
+  these taxa associated with? Do those functions have any relation to
+  Alzheimer's disease or other neurodegenerative conditions?
+
+## Credits
+
+Data from Zhuang, Z.-Q. et al. (2018). *Gut microbiota is altered in
+patients with Alzheimer's disease*. [Read the paper](https://journals.sagepub.com/doi/abs/10.3233/JAD-180176)
+(*Journal of Alzheimer's Disease*). The [Alzheimer's chapter of the 16S
+miniCURE book](https://science.c-moor.org/miniCURE-16S-Microbiome/additional-datasets.html)
+walks through this dataset with your students.
+
+Join the C-MOOR [community](https://github.com/c-moor/discussions) to talk
+with other people working on C-MOOR datasets — we'd love to hear what
+you're investigating.

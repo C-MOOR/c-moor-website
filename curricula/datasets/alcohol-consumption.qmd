@@ -1,0 +1,77 @@
+---
+title: "16S: Alcohol Consumption and the Gut Microbiome"
+description: "A 16S dataset comparing gut microbiomes across alcohol-consumption groups"
+image: "img/alcohol-metadata.png"
+categories:
+  - Dataset
+  - 16S Microbiome
+css: curricula-pages.css
+---
+
+::: {.dataset-hero}
+![](img/alcohol-metadata.png){.dataset-hero-img}
+
+<span class="chip">16S rRNA</span> <span class="chip">Human health</span> <span class="chip">Groups defined by sex & daily intake</span>
+:::
+
+## About this dataset
+
+Alcohol is a staple of many celebrations — and ethanol, its main
+inebriating ingredient, is also the agent we use to sterilize lab
+benches. While the host is enjoying (or regretting) their drink, alcohol
+exposure could be a major disturbance to the gut!
+
+This dataset comes from **Bjørkhaug et al. (2019)**, *Characterization
+of gut microbiota composition and functions in patients with chronic
+alcohol overconsumption*. Subjects fall into three groups, defined
+separately for men and women using grams of (presumably pure) alcohol
+consumed per day:
+
+- **Control** — men: < 10 g/day; women: < 5 g/day
+- **Intermediate** — men: 10–40 g/day; women: 5–20 g/day
+- **Overconsumption** — men: > 40 g/day; women: > 20 g/day
+
+Two of these groups were defined by the original study; the third was
+created by the C-MOOR team to make use of subjects who didn't fall into
+either original category.
+
+As you analyze, remember what the metadata can and cannot tell you.
+These categories describe **present-day** consumption: the study noted
+no prior history of binge drinking in the control group, but no
+timeline is given for what "present day" means, and nothing records
+what kind of alcohol was consumed or over what timespan — so don't
+assume a standard drink or consistent drinking pattern across subjects.
+It's a great dataset for practicing reading the fine print of a study
+design.
+
+
+
+## What can you investigate?
+
+- The World Health Organization and the U.S. government recognize
+  alcohol as a carcinogen for which there is no "safe" level of
+  consumption. Using the individual consumption values (not just the
+  three groups), consider how even a little alcohol might change the
+  gut microbiome compared to completely abstinent individuals. Is
+  there a distinct difference between consumers and non-consumers, or
+  a more gradient-like pattern as consumption increases?
+- Alcohol consumption can lead to other health issues such as nausea
+  or dehydration. How do your results compare with common hangover
+  symptoms? Is there a common microbiome across symptoms, or do
+  different microbiomes lead to the same symptoms?
+- GLP-1 medications have been linked to reducing substance abuse and
+  cravings. How does the gut microbiome connect with other addictions
+  or relate to the gut–brain axis?
+
+## Credits
+
+Data from Bjørkhaug, S. T. et al. (2019). *Characterization of gut
+microbiota composition and functions in patients with chronic alcohol
+overconsumption*. [Read the paper](https://doi.org/10.1080/19490976.2019.1580097)
+(*Gut Microbes*). The [alcohol chapter of the 16S miniCURE
+book](https://science.c-moor.org/miniCURE-16S-Microbiome/additional-datasets.html)
+walks through this dataset with your students.
+
+Join the C-MOOR [community](https://github.com/c-moor/discussions) to talk
+with other people working on C-MOOR datasets — we'd love to hear what
+you're investigating.

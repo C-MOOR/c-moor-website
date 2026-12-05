@@ -1,0 +1,74 @@
+---
+title: "16S: The MISO Study"
+description: "A homogeneous human diet study with samples across five timepoints"
+image: "img/miso-design.png"
+categories:
+  - Dataset
+  - 16S Microbiome
+css: curricula-pages.css
+---
+
+::: {.dataset-hero}
+![](img/miso-design.png){.dataset-hero-img}
+
+<span class="chip">16S rRNA</span> <span class="chip">Human diet</span> <span class="chip">21 subjects &middot; 5 timepoints</span>
+:::
+
+## About this dataset
+
+Human diet is deeply intertwined with the gut microbiome — but studying
+that relationship is hard, because everyone eats differently. The
+**M**icrobiome **I**ndividuality and **S**tability over time study
+(**MISO**) — published as Guthrie et al. (2022), *Impact of a 7-day
+homogeneous diet on interpersonal variation in human gut microbiomes
+and metabolomes* — made diet the one variable: for seven straight days,
+every participant ate the same foods.
+
+The study ran 28 days per participant. Everyone started on their usual
+**baseline diet (BD)** for 14 days, switched to the shared
+**homogenized diet (HD)** for 7 days, then returned to their usual
+habits for a 7-day **washout (WO)**. Blood, stool, and urine samples
+were taken at five timepoints (days 0, 13, 17, 21, and 28), giving both
+16S rRNA data and metabolite measurements.
+
+Because every sample is labeled with its subject, timepoint, and diet,
+you can ask rich questions: does the microbiome of each person snap
+back after the diet ends? Do all people respond the same way to the
+same food? And what happens to microbial by-products — the metabolites
+creatinine, p-cresol sulfate, indoxyl sulfate, hippuric acid, and
+phenylacetylglutamine — as diets change?
+
+The study's 21 subjects are identified as `S##` (not numbered 1
+through 20), with gender (M/F; all subjects were cisgender), age
+(23–75), and body surface area (1.6–2.8) recorded for each. Sample
+IDs encode both subject and timepoint, e.g. `MISO1-S02-1`.
+
+## What can you investigate?
+
+- Is each person's microbiome at a given timepoint similar to other
+  people's, or similar to their *own* samples across timepoints? How
+  much of the variation is explained by the individual vs. the diet?
+- Do all individuals respond to the homogenized diet the same way, or
+  are some people much more sensitive to dietary change than others?
+- What happens to the metabolites — creatinine, p-cresol sulfate
+  (PCS), indoxyl sulfate (IS), hippuric acid (HIPP), and
+  phenylacetylglutamine (PAG) — between the baseline, homogenized, and
+  washout diets?
+- How do the ASV counts differ between the baseline and homogenized
+  diets? Between the baseline and washout? What does that say about
+  how quickly the microbiome recovers?
+- Sample IDs follow the pattern `MISO1-S02-1` (subject 2, timepoint 1).
+  Can you predict which samples come from the same subject just by
+  looking at their ASV profiles?
+
+## Credits
+
+Data produced by the MISO study and published as Guthrie, L. et al.
+(2022). *Impact of a 7-day homogeneous diet on interpersonal variation
+in human gut microbiomes and metabolomes*. You can read the curriculum
+chapter that walks through this dataset in the [16S miniCURE
+book](https://science.c-moor.org/miniCURE-16S-Microbiome/meet-the-miso-study.html).
+
+Join the C-MOOR [community](https://github.com/c-moor/discussions) to talk
+with other people working on C-MOOR datasets — we'd love to hear what
+you're investigating.
