@@ -6,26 +6,29 @@
    ============================================================ */
 
 :root {
-  --teal:       #0D6A72;   /* primary            */
-  --teal-dark:  #0A5056;   /* footer, dark cards */
-  --teal-light: #EAF3F3;   /* pale wash          */
-  --teal-mist:  #F4F8F8;   /* alternating rows   */
-  --orange:     #E89B3C;   /* action color       */
-  --ink:        #14232B;   /* body text          */
-  --slate:      #5B6B72;   /* secondary text     */
-  --line:       #D8E0E2;   /* hairlines          */
-  --green:      #8FBF4D;   /* small accents      */
-  --parchment:  #F8F5EC;   /* header bar cream    */
+  --blue:       #136DBD;   /* primary — C-MOOR blue (from logo) */
+  --blue-deep:  #0E528F;   /* deep blue — dark bands, footer     */
+  --sky:        #33BAEA;   /* light blue — small accents         */
+  --sky-pale:   #EAF5FC;   /* pale sky wash — hero, tinted rows  */
+  --mist:       #F4F8FA;   /* barely-there blue — alternating rows */
+  --green-deep: #108A5B;   /* deep green (from logo) — large text/graphics */
+  --green:      #5EA53B;   /* green — accents, chips             */
+  --lime:       #BACA27;   /* lime (from logo) — chips           */
+  --yellow:     #E2DB32;   /* yellow (from logo) — chips         */
+  --amber:      #FCBA03;   /* action color — Give, Donate        */
+  --ink:        #14232B;   /* body text                          */
+  --slate:      #5B6B72;   /* secondary text                     */
+  --line:       #DCE4EA;   /* hairlines                          */
 }
 
 /* ---------- Base typography ---------- */
 body {
-  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
   color: var(--ink);
   font-size: 1.02rem;
   line-height: 1.6;
 }
-h1, h2, h3 { font-family: "Inter Tight", Inter, sans-serif; font-weight: 700; color: var(--ink); }
+h1, h2, h3 { font-family: Montserrat, Roboto, sans-serif; font-weight: 700; color: var(--ink); }
 h2 { font-size: 1.7rem; letter-spacing: -0.01em; }
 p.lede { font-size: 1.1rem; color: var(--slate); }
 .muted { color: var(--slate); }
@@ -38,15 +41,15 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
   letter-spacing: .12em;
   font-size: .78rem;
   font-weight: 700;
-  color: var(--teal);
+  color: var(--blue);
   margin-bottom: .35rem;
 }
-.eyebrow-on-dark { color: #BFE3E0; }
+.eyebrow-on-dark { color: #BFD9EF; }
 
 /* One shared horizontal gutter for every section */
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
 .section { padding: 3.2rem 0; }
-.section.tinted { background: var(--teal-mist); }
+.section.tinted { background: var(--mist); }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -58,19 +61,19 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
   text-decoration: none;
   border: 1.5px solid transparent;
 }
-.btn-primary  { background: var(--teal); color: #fff; }
-.btn-primary:hover  { background: var(--teal-dark); color: #fff; }
-.btn-outline  { border-color: var(--teal); color: var(--teal); background: transparent; }
-.btn-outline:hover  { background: var(--teal); color: #fff; }
-.btn-orange   { background: var(--orange); color: #1b1b1b; }
+.btn-primary  { background: var(--blue); color: #fff; }
+.btn-primary:hover  { background: var(--blue-deep); color: #fff; }
+.btn-outline  { border-color: var(--blue); color: var(--blue); background: transparent; }
+.btn-outline:hover  { background: var(--blue); color: #fff; }
+.btn-orange   { background: var(--amber); color: #1b1b1b; }
 .btn-orange:hover   { filter: brightness(.95); color: #1b1b1b; }
-.btn-light    { background: #fff; color: var(--teal-dark); }
-.btn-light:hover    { background: var(--teal-light); color: var(--teal-dark); }
+.btn-light    { background: #fff; color: var(--blue-deep); }
+.btn-light:hover    { background: var(--sky-pale); color: var(--blue-deep); }
 .btn-ghost    { color: #fff; border-color: rgba(255,255,255,.6); }
 .btn-ghost:hover    { background: rgba(255,255,255,.15); color: #fff; }
 .btn-row { display: flex; gap: .7rem; flex-wrap: wrap; }
 
-.text-link { color: var(--teal); font-weight: 600; text-decoration: none; }
+.text-link { color: var(--blue); font-weight: 600; text-decoration: none; }
 .text-link:hover { text-decoration: underline; }
 .text-link.right { float: right; }
 
@@ -78,20 +81,20 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 /* All page links live in ONE list on the right (per team decision);
    the left side is empty, so only the logo sits on the left. */
 .navbar-title { display: none; }  /* the logo image already says C-MOOR */
-.navbar { background: var(--parchment) !important; padding-top: .55rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
+.navbar { background: #fff !important; padding-top: .55rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
 .navbar-brand img { height: 58px; width: auto; margin-top: .1rem; }
 /* Collapse hamburger button when the 9 items no longer fit */
 .navbar-toggler { border: 1px solid var(--line); }
 .navbar-toggler-icon { filter: invert(22%) sepia(18%) saturate(900%) hue-rotate(120deg); }
-.navbar .nav-link { font-weight: 600; color: var(--ink); font-size: .95rem; }
-.navbar .nav-link:hover { color: var(--teal); }
-.navbar .nav-link.active { color: var(--teal); border-bottom: 2px solid var(--teal); }
+.navbar .nav-link { font-weight: 600; color: #37424A; font-size: .95rem; }
+.navbar .nav-link:hover { color: var(--blue); }
+.navbar .nav-link.active { color: var(--blue); border-bottom: 2px solid var(--blue); }
 /* The external Forum link gets a subtle out-arrow cue */
 .navbar .nav-link[href^="https://help.c-moor.org"]::after { content: "\2197"; font-size: .75em; margin-left: .25rem; opacity: .65; }
 /* The "Give" item (last in the right-side list) becomes an
    orange pill, matching the mockup's call-to-action style. */
 .navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link {
-  background: var(--orange);
+  background: var(--amber);
   color: #1b1b1b !important;
   border-radius: 6px;
   padding: .35rem .9rem !important;
@@ -99,7 +102,7 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 }
 
 /* ---------- Hero ---------- */
-.hero { background: linear-gradient(180deg, var(--teal-light) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
+.hero { background: linear-gradient(180deg, var(--sky-pale) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
 .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; }
 .hero-title { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 1rem; }
 .hero-sub { color: var(--slate); max-width: 34rem; margin-bottom: 1.4rem; }
@@ -116,7 +119,7 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
   align-items: center;
   padding: 1.3rem 1.5rem;
 }
-.stat-num { display: block; font-family: "Inter Tight", sans-serif; font-weight: 800; font-size: 1.9rem; color: var(--teal); }
+.stat-num { display: block; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 1.9rem; color: var(--blue); }
 .stat-label { color: var(--slate); font-size: .92rem; }
 .stat-link { margin-left: auto; }
 
@@ -143,8 +146,8 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 .tag {
   display: inline-block;
   align-self: flex-start;
-  background: var(--teal-light);
-  color: var(--teal-dark);
+  background: var(--sky-pale);
+  color: var(--blue-deep);
   font-size: .75rem;
   font-weight: 700;
   padding: .15rem .6rem;
@@ -171,7 +174,7 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
   text-transform: uppercase;
   margin-left: .3rem;
 }
-a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
+a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
 .chip em.badge-planned { color: var(--slate); }
 
 /* ---------- Feature rows (photo beside text) ---------- */
@@ -185,7 +188,7 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
 .step-num {
   display: inline-flex; align-items: center; justify-content: center;
   width: 1.9rem; height: 1.9rem; border-radius: 50%;
-  background: var(--teal); color: #fff; font-weight: 700; font-size: .95rem;
+  background: var(--blue); color: #fff; font-weight: 700; font-size: .95rem;
   margin-bottom: .6rem;
 }
 .step h3 { font-size: 1.05rem; margin: 0 0 .3rem; }
@@ -197,11 +200,11 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
 /* ---------- Mentor / Internship panels ---------- */
 .duo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: stretch; }
 .panel { border-radius: 14px; padding: 2rem 2.2rem; display: flex; flex-direction: column; gap: .6rem; }
-.panel-dark { background: var(--teal-dark); color: #E8F4F3; }
+.panel-dark { background: var(--blue-deep); color: #E8F2FB; }
 .panel-dark h2, .panel-dark .panel-title { color: #fff; font-size: 1.5rem; }
-.panel-dark p { color: #CDE5E3; }
-.panel-dark .quote { font-style: italic; color: #A8D3D0; }
-.panel-outline { border: 1.5px solid var(--teal); background: #fff; }
+.panel-dark p { color: #CDE2F0; }
+.panel-dark .quote { font-style: italic; color: #A8CBE8; }
+.panel-outline { border: 1.5px solid var(--blue); background: #fff; }
 .panel-outline .panel-title { font-size: 1.5rem; }
 .panel .btn { align-self: flex-start; margin-top: .3rem; }
 .panel .btn-row { margin-top: .3rem; }
@@ -232,7 +235,7 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
 }
 
 /* ---------- Closing CTA band ---------- */
-.cta-band { background: var(--teal-dark); color: #fff; padding: 3rem 0; }
+.cta-band { background: var(--blue-deep); color: #fff; padding: 3rem 0; }
 .cta-band h2 { color: #fff; margin-bottom: 1rem; }
 
 /* ---------- Footer ---------- */
@@ -274,10 +277,10 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
    screen sizes; these rules only restyle the panel to match the site. */
 @media (min-width: 992px) {
   .navbar .dropdown-menu {
-    background: var(--parchment);
+    background: #fff;
     border: 1px solid var(--line);
     border-radius: 8px;
-    box-shadow: 0 8px 24px rgba(10, 80, 86, .14);
+    box-shadow: 0 8px 24px rgba(14, 82, 143, .14);
     padding: .4rem;
   }
   .navbar .dropdown-item {
@@ -287,7 +290,7 @@ a.chip:hover { border-color: var(--teal); color: var(--teal); text-decoration: n
     border-radius: 6px;
     padding: .45rem .8rem;
   }
-  .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: var(--teal-light); color: var(--teal-dark); }
+  .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: var(--sky-pale); color: var(--blue-deep); }
   .navbar .dropdown-divider { border-color: var(--line); margin: .3rem 0; }
 }
 

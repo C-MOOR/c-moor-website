@@ -22,8 +22,8 @@
   font-weight: 800;
   letter-spacing: .06em;
   text-transform: uppercase;
-  color: var(--teal);
-  background: var(--teal-light);
+  color: var(--blue);
+  background: var(--sky-pale);
   border-radius: 4px;
   padding: .18rem .55rem;
   margin-bottom: .45rem;
@@ -40,7 +40,7 @@
   display: flex;
   gap: 2.2rem;
   flex-wrap: wrap;
-  background: var(--teal-mist);
+  background: var(--mist);
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: .9rem 1.2rem;
@@ -53,7 +53,7 @@
 .curriculum-facts-strip .fact strong {
   display: block;
   font-size: 1.15rem;
-  color: var(--teal-dark);
+  color: var(--blue-deep);
 }
 
 /* ---- Module list ------------------------------------------- */
@@ -74,7 +74,7 @@
 
 /* ---- OTTR book call-to-action ------------------------------- */
 .curriculum-cta {
-  background: var(--teal-dark);
+  background: var(--blue-deep);
   border-radius: 10px;
   color: #fff;
   padding: 1.4rem 1.6rem;
@@ -92,3 +92,34 @@
    kind badge, and description — hide Quarto's automatic title
    block to avoid printing everything twice. */
 #title-block-header { display: none; }
+
+/* ---------- Dataset cards (old science.c-moor.org style) ---------- */
+/* Image on top, title, one-line pitch — mirrors the card that lived
+   on the original Datasets page. */
+.dataset-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; max-width: 940px; }
+.dataset-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1240px; }
+@media (max-width: 860px) { .dataset-grid { grid-template-columns: 1fr; } }
+.dataset-card { display: flex; flex-direction: column; overflow: hidden; padding: 0; }
+.dataset-card .dataset-thumb,
+.dataset-card img { width: 100%; height: 170px; object-fit: contain; background: #fff; border-bottom: 1px solid var(--line); display: block; }
+.dataset-thumb-placeholder {
+  width: 100%; height: 170px; display: flex; align-items: center;
+  justify-content: center; background: var(--mist);
+  color: var(--slate); font-weight: 600; font-size: .95rem;
+  border-bottom: 1px solid var(--line);
+}
+.dataset-card-body { padding: .9rem 1.1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; }
+.dataset-card-body h4 { margin: 0; font-size: 1.02rem; }
+.dataset-card-body p { margin: 0; color: var(--slate); font-size: .92rem; }
+.dataset-card .text-link { font-size: .9rem; font-weight: 600; margin-top: .2rem; }
+
+/* Card link polish: teal titles and CTA links, no default blue */
+.dataset-card-body a { color: var(--teal); text-decoration: none; }
+.dataset-card-body a:hover { text-decoration: underline; }
+.dataset-card-body h4 { font-size: 1rem; }
+
+/* TEMPORARY diagnostic banner (delete before merging) */
+.pv-diag { position: fixed; top: 66px; right: 8px; z-index: 9999;
+  background: #ddd; color: #14232B; font-size: .8rem; font-weight: 600;
+  padding: .3rem .7rem; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.25);
+}
