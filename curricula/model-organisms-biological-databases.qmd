@@ -13,7 +13,7 @@ description: "Explore various model organisms and learn how to use popular onlin
 image: "img/microbial-mysteries.svg"
 categories:
   - Other
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}

@@ -10,33 +10,35 @@ meta:
     url: https://www.c-moor.org
 
 color:
-  # core palette, defined once:
+  # core palette, defined once (matches the :root block in styles.css
+  # and the logo-derived palette in assets/C-MOOR_palette.jpg):
   foreground: "#14232B"   # near-black navy — body text
   background: "#FFFFFF"   # white
-  primary:    "#0D6A72"   # C-MOOR teal — links, headings, buttons
-  secondary:  "#E89B3C"   # warm orange — the "action" color (Give, Donate)
-  tertiary:   "#8FBF4D"   # green — small accents
-  # lighter tints derived from the teal (section backgrounds):
+  primary:    "#136DBD"   # C-MOOR blue — links, headings, buttons
+  secondary:  "#FCBA03"   # amber — the "action" color (Give, Donate)
+  tertiary:   "#5EA53B"   # green — small accents
+  # darker/lighter variants (section backgrounds, dark bands):
   palette:
-    teal-dark:   "#0A5056"   # deep teal — footer / dark cards
-    teal-light:  "#EAF3F3"   # pale teal wash — hero, tinted sections
-    teal-mist:   "#F4F8F8"   # barely-there teal — alternating rows
-    slate:       "#5B6B72"   # muted gray-teal — secondary text
-    line:        "#D8E0E2"   # hairline borders
+    blue-deep:   "#0E528F"   # deep blue — dark bands, footer
+    sky-pale:    "#EAF5FC"   # pale sky wash — hero, tinted sections
+    mist:        "#F4F8FA"   # barely-there blue — alternating rows
+    slate:       "#5B6B72"   # muted gray-blue — secondary text
+    line:        "#DCE4EA"   # hairline borders
 
 typography:
-  # Load two Google fonts: Inter Tight for headings, Inter for body.
+  # Match the old site (Hugo Academic theme): Montserrat headings,
+  # Roboto body.
   fonts:
-    - family: Inter Tight
+    - family: Montserrat
       source: google
       weight: [400, 600, 700, 800]
       style: [normal]
-    - family: Inter
+    - family: Roboto
       source: google
-      weight: [400, 500, 600, 700]
+      weight: [400, 500, 700]
       style: [normal, italic]
   headings:
-    family: Inter Tight
+    family: Montserrat
     weight: 700
   base:
-    family: Inter
+    family: Roboto

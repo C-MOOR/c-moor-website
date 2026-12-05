@@ -13,7 +13,7 @@ description: "Analyze real gene-expression data from a published Drosophila stud
 image: "img/rna-seq.svg"
 categories:
   - miniCURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}
@@ -87,11 +87,56 @@ guided activities in R, with every step explained.
 
 ## Datasets
 
-::: {.dataset-list}
-- **Fly RNA-seq dataset** — gene-expression data from a published
-  Drosophila study on behavior, the main dataset for the course.
-- **Mouse brain RNA-seq** — an extension dataset students can choose
-  for their independent project work.
+::: {.dataset-grid}
+
+::: {.dataset-card}
+[![](datasets/img/fly-gut.png){.dataset-thumb}](datasets/fly-gut-midgut.qmd)
+
+::: {.dataset-card-body}
+#### [RNA-seq: Fruit-fly Midgut Regions](datasets/fly-gut-midgut.qmd)
+
+Explore regionalization of the digestive system — 30 samples across the
+major midgut regions (Marianes & Spradling, 2013).
+
+[See the dataset →](datasets/fly-gut-midgut.qmd)
+:::
+:::
+
+::: {.dataset-card}
+[![](datasets/img/mouse-brain-comparison.png){.dataset-thumb}](datasets/mouse-brain-data.qmd)
+
+::: {.dataset-card-body}
+#### [RNA-seq: Mouse Brain Data](datasets/mouse-brain-data.qmd)
+
+Explore gene expression in two brain regions tied to social behavior —
+the prefrontal cortex and striatum (Sharon et al., 2019).
+
+[See the dataset →](datasets/mouse-brain-data.qmd)
+:::
+:::
+
+<!-- =====================================================
+     TEMPLATE — third dataset card
+     To add the next dataset: 1) create a page in
+     datasets/ (copy datasets/mouse-brain-data.qmd as the
+     starting structure), 2) put its thumbnail image in
+     datasets/img/, then 3) copy the card block below and
+     fill in the three links, the title, and the blurb.
+     ===================================================== -->
+
+::: {.dataset-card}
+::: {.dataset-thumb-placeholder}
+More datasets coming soon
+:::
+
+::: {.dataset-card-body}
+#### Extension datasets
+
+Additional datasets students can choose for independent project work
+will be listed here.
+:::
+:::
+
 :::
 
 <div class="curriculum-cta">

@@ -13,7 +13,7 @@ description: "Investigate the human gut microbiome using real diet-intervention 
 image: "img/16s-microbiome.svg"
 categories:
   - miniCURE
-css: curricula.css
+css: curricula-pages.css
 ---
 
 ::: {.curriculum-head}
@@ -83,9 +83,56 @@ no-prior-experience activities, hosted on AnVIL.
 
 ## Datasets
 
-::: {.dataset-list}
-- **MiSO study dataset** — 16S rRNA data from a published human diet-intervention study, with sample metadata covering diet, age, and gender.
-- **Additional microbiome datasets** — public 16S datasets students can choose for their independent projects.
+::: {.dataset-grid .cols-4}
+
+::: {.dataset-card}
+[![](datasets/img/miso-design.png){.dataset-thumb}](datasets/miso-study.qmd)
+
+::: {.dataset-card-body}
+#### [16S: The MISO Study](datasets/miso-study.qmd)
+
+A homogeneous human diet study — 21 subjects sampled at five timepoints across baseline, homogenized, and washout diets (Guthrie et al., 2022).
+
+[See the dataset →](datasets/miso-study.qmd)
+:::
+:::
+
+::: {.dataset-card}
+[![](datasets/img/fefifo-design.png){.dataset-thumb}](datasets/fefifo-diet-study.qmd)
+
+::: {.dataset-card-body}
+#### [16S: The FeFiFo Study — Fiber vs. Fermented Foods](datasets/fefifo-diet-study.qmd)
+
+A two-arm study of high-fiber versus fermented-food diets, with rich participant metadata (Wastyk et al., 2021).
+
+[See the dataset →](datasets/fefifo-diet-study.qmd)
+:::
+:::
+
+::: {.dataset-card}
+[![](datasets/img/alzheimers-metadata.png){.dataset-thumb}](datasets/alzheimers-disease.qmd)
+
+::: {.dataset-card-body}
+#### [16S: Alzheimer's Disease and the Gut–Brain Axis](datasets/alzheimers-disease.qmd)
+
+43 patients with Alzheimer's disease and 43 age- and sex-matched controls, reanalyzed with SILVA 138.2 (Zhuang et al., 2018).
+
+[See the dataset →](datasets/alzheimers-disease.qmd)
+:::
+:::
+
+::: {.dataset-card}
+[![](datasets/img/alcohol-metadata.png){.dataset-thumb}](datasets/alcohol-consumption.qmd)
+
+::: {.dataset-card-body}
+#### [16S: Alcohol Consumption and the Gut Microbiome](datasets/alcohol-consumption.qmd)
+
+Microbiomes compared across alcohol-consumption groups, defined separately for men and women (Bjørkhaug et al., 2019).
+
+[See the dataset →](datasets/alcohol-consumption.qmd)
+:::
+:::
+
 :::
 
 <div class="curriculum-cta">

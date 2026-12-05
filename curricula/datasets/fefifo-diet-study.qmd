@@ -1,0 +1,62 @@
+---
+title: "16S: The FeFiFo Study — Fiber vs. Fermented Foods"
+description: "A two-arm human diet study comparing high-fiber and fermented-food interventions"
+image: "img/fefifo-design.png"
+categories:
+  - Dataset
+  - 16S Microbiome
+css: curricula-pages.css
+---
+
+::: {.dataset-hero}
+![](img/fefifo-design.png){.dataset-hero-img}
+
+<span class="chip">16S rRNA</span> <span class="chip">Human diet</span> <span class="chip">36 participants &middot; two diets</span>
+:::
+
+## About this dataset
+
+You've probably heard that fermented foods like yogurt and cheese
+contain bacteria that support a healthy gut — and that fiber is good
+for digestion. **Wastyk et al. (2021)** tested both ideas in
+***Gut-microbiota-targeted diets modulate human immune status***
+(*Cell*, 2021), the study we call **FeFiFo** for its **Fe**rmented and
+**Fi**ber-rich **Fo**od treatment groups.
+
+Rather than controlling every meal, the researchers let participants
+choose their own foods — as long as those foods were high in fiber or
+were fermented. One group (n = 18) ate a high-fiber diet; the other
+(n = 18) ate a fermented-food diet. As in the MISO study, participants
+began with a baseline diet, switched to their intervention diet, and
+finished by returning to whatever they wanted. Metadata went well
+beyond diet: ethnicity, relationship status, employment status, and
+education level were all recorded — useful context for asking who a
+diet change actually works for.
+
+
+
+## What can you investigate?
+
+- How variable is the change in microbiome composition and alpha
+  diversity across individuals? Do all individuals change the same
+  amount, or are some much more sensitive to their chosen food group?
+- What are the most abundant microbes in each treatment (fiber vs.
+  fermented)? Are they similar taxa or different?
+- Is there any relationship between ethnicity, education, employment,
+  or relationship status and microbiome composition and/or alpha
+  diversity?
+- Are a subject's microbiomes at a given timepoint similar to each
+  other? Similar to other samples from the same subject no matter the
+  timepoint?
+
+## Credits
+
+Data from Wastyk, H. C. et al. (2021). *Gut-microbiota-targeted
+diets modulate human immune status*. [Read the paper in *Cell*](https://www.cell.com/cell/fulltext/S0092-8674(21)00754-6).
+The [FeFiFo chapter of the 16S miniCURE
+book](https://science.c-moor.org/miniCURE-16S-Microbiome/additional-datasets.html)
+walks through this dataset with your students.
+
+Join the C-MOOR [community](https://github.com/c-moor/discussions) to talk
+with other people working on C-MOOR datasets — we'd love to hear what
+you're investigating.
