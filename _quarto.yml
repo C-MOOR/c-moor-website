@@ -23,7 +23,7 @@ website:
     logo: assets/cmoor_logo.png
     logo-alt: "C-MOOR"
     pinned: true
-    left:
+    right:
       - text: Perspectives
         href: perspectives.qmd
       - text: Instructors
