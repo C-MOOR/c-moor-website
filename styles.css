@@ -91,15 +91,6 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 .navbar .nav-link.active { color: var(--blue); border-bottom: 2px solid var(--blue); }
 /* The external Forum link gets a subtle out-arrow cue */
 .navbar .nav-link[href^="https://help.c-moor.org"]::after { content: "\2197"; font-size: .75em; margin-left: .25rem; opacity: .65; }
-/* The "Give" item (last in the right-side list) becomes an
-   orange pill, matching the mockup's call-to-action style. */
-.navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link {
-  background: var(--amber);
-  color: #1b1b1b !important;
-  border-radius: 6px;
-  padding: .35rem .9rem !important;
-  font-weight: 700;
-}
 
 /* ---------- Hero ---------- */
 .hero { background: linear-gradient(180deg, var(--sky-pale) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
