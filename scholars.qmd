@@ -1,0 +1,14 @@
+---
+title: Scholars
+---
+
+::: {.page-intro}
+## The C-MOOR Scholars program
+
+This page is under construction — it will introduce the C-MOOR Scholars
+program and the students it supports.
+:::
+
+In the meantime, read
+[perspectives from our community](perspectives.qmd), or learn how students
+[get started](students.qmd) with a miniCURE.
