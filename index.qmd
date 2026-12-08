@@ -18,7 +18,10 @@ listing:
      which avoids Quarto's markdown parser re-interpretation and keeps
      each section independently editable. -->
 
-{{< include partials/hero.html >}}
+<div class="hero-option-label">Hero option A — static (temporary label)</div>
+{{< include partials/hero-static.html >}}
+<div class="hero-option-label">Hero option B — hover effects (temporary label)</div>
+{{< include partials/hero-hover.html >}}
 
 {{< include partials/stats.html >}}
 
