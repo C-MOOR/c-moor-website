@@ -1,0 +1,448 @@
+/* ============================================================
+   C-MOOR custom styles.
+   Colors come from _brand.yml; they are repeated here as CSS
+   variables so this file is readable on its own. If you change
+   a color, change it in BOTH places (or ask — we can automate).
+   ============================================================ */
+
+:root {
+  --blue:       #136DBD;   /* primary — C-MOOR blue (from logo) */
+  --blue-deep:  #0E528F;   /* deep blue — dark bands, footer     */
+  --sky:        #33BAEA;   /* light blue — small accents         */
+  --sky-pale:   #EAF5FC;   /* pale sky wash — hero, tinted rows  */
+  --mist:       #F4F8FA;   /* barely-there blue — alternating rows */
+  --green-deep: #108A5B;   /* deep green (from logo) — large text/graphics */
+  --green:      #5EA53B;   /* green — accents, chips             */
+  --lime:       #BACA27;   /* lime (from logo) — chips           */
+  --yellow:     #E2DB32;   /* yellow (from logo) — chips         */
+  --amber:      #FCBA03;   /* action color — Give, Donate        */
+  --ink:        #14232B;   /* body text                          */
+  --slate:      #5B6B72;   /* secondary text                     */
+  --line:       #DCE4EA;   /* hairlines                          */
+}
+
+/* ---------- Base typography ---------- */
+body {
+  font-family: Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+h1, h2, h3 { font-family: Montserrat, Roboto, sans-serif; font-weight: 700; color: var(--ink); }
+h2 { font-size: 1.7rem; letter-spacing: -0.01em; }
+p.lede { font-size: 1.1rem; color: var(--slate); }
+.muted { color: var(--slate); }
+.center { text-align: center; }
+p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap; }
+
+/* Small uppercase section labels: REFLECTIONS / TEACH / ... */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--blue);
+  margin-bottom: .35rem;
+}
+.eyebrow-on-dark { color: #BFD9EF; }
+
+/* One shared horizontal gutter for every section */
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+.section { padding: 3.2rem 0; }
+.section.tinted { background: var(--mist); }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: .55rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: .95rem;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+}
+.btn-primary  { background: var(--blue); color: #fff; }
+.btn-primary:hover  { background: var(--blue-deep); color: #fff; }
+.btn-outline  { border-color: var(--blue); color: var(--blue); background: transparent; }
+.btn-outline:hover  { background: var(--blue); color: #fff; }
+.btn-orange   { background: var(--amber); color: #1b1b1b; }
+.btn-orange:hover   { filter: brightness(.95); color: #1b1b1b; }
+.btn-light    { background: #fff; color: var(--blue-deep); }
+.btn-light:hover    { background: var(--sky-pale); color: var(--blue-deep); }
+.btn-ghost    { color: #fff; border-color: rgba(255,255,255,.6); }
+.btn-ghost:hover    { background: rgba(255,255,255,.15); color: #fff; }
+.btn-row { display: flex; gap: .7rem; flex-wrap: wrap; }
+
+.text-link { color: var(--blue); font-weight: 600; text-decoration: none; }
+.text-link:hover { text-decoration: underline; }
+.text-link.right { float: right; }
+
+/* ---------- Quarto navbar polish ---------- */
+/* All page links live in ONE list on the right (per team decision);
+   the left side is empty, so only the logo sits on the left. */
+.navbar-title { display: none; }  /* the logo image already says C-MOOR */
+.navbar { background: #fff !important; padding-top: .55rem; padding-bottom: .55rem; border-bottom: 1px solid var(--line); }
+.navbar-brand img { height: 58px; width: auto; margin-top: .1rem; }
+/* Collapse hamburger button when the 9 items no longer fit */
+.navbar-toggler { border: 1px solid var(--line); }
+.navbar-toggler-icon { filter: invert(22%) sepia(18%) saturate(900%) hue-rotate(120deg); }
+.navbar .nav-link { font-weight: 600; color: #37424A; font-size: .95rem; }
+.navbar .nav-link:hover { color: var(--blue); }
+.navbar .nav-link.active { color: var(--blue); border-bottom: 2px solid var(--blue); }
+/* The external Forum link gets a subtle out-arrow cue */
+.navbar .nav-link[href^="https://help.c-moor.org"]::after { content: "\2197"; font-size: .75em; margin-left: .25rem; opacity: .65; }
+
+/* ---------- Hero ---------- */
+.hero { background: linear-gradient(180deg, var(--sky-pale) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; }
+.hero-title { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.hero-sub { color: var(--slate); max-width: 34rem; margin-bottom: 1.4rem; }
+.hero-ctas { display: flex; gap: .7rem; flex-wrap: wrap; }
+.hero-photo img { width: 100%; height: auto; border-radius: 12px; }
+.hero-photo { margin: 0; }
+
+/* ---------- Stats band ---------- */
+.stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr auto;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.3rem 1.5rem;
+}
+.stat-num { display: block; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 1.9rem; color: var(--blue); }
+.stat-label { color: var(--slate); font-size: .92rem; }
+.stat-link { margin-left: auto; }
+
+/* ---------- Card grids (Reflections, News) ---------- */
+.card-grid { display: grid; gap: 1.2rem; margin: 1.4rem 0 1rem; }
+.card-grid.two { grid-template-columns: 1fr 1fr; }
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1.3rem 1.4rem;
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+.card:hover { box-shadow: 0 6px 18px rgba(10, 80, 86, .12); transform: translateY(-2px); color: inherit; }
+.card h3 { font-size: 1.08rem; margin: .2rem 0 0; }
+.card p { color: var(--slate); font-size: .95rem; margin: 0; }
+.byline { color: var(--slate); font-size: .85rem; margin-top: auto; }
+
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--sky-pale);
+  color: var(--blue-deep);
+  font-size: .75rem;
+  font-weight: 700;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+/* ---------- Chips (audience filters, curricula) ---------- */
+.chips-row { display: flex; gap: .55rem; flex-wrap: wrap; align-items: center; margin: 1rem 0; }
+.chip {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: .3rem .85rem;
+  font-size: .88rem;
+  background: #fff;
+  color: var(--ink);
+}
+.chip em.badge {
+  font-style: normal;
+  color: var(--green);
+  font-weight: 700;
+  font-size: .72rem;
+  text-transform: uppercase;
+  margin-left: .3rem;
+}
+a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: none; }
+.chip em.badge-planned { color: var(--slate); }
+
+/* ---------- Feature rows (photo beside text) ---------- */
+.feature-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 3rem; align-items: center; }
+.feature-photo img { width: 100%; height: auto; border-radius: 12px; }
+.feature-photo { margin: 0; }
+
+/* ---------- Student path (3 steps) ---------- */
+.steps-grid { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 1rem; align-items: stretch; margin: 1.4rem 0; }
+.step { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 1.2rem 1.3rem; }
+.step-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  background: var(--blue); color: #fff; font-weight: 700; font-size: .95rem;
+  margin-bottom: .6rem;
+}
+.step h3 { font-size: 1.05rem; margin: 0 0 .3rem; }
+.step p { color: var(--slate); font-size: .93rem; margin: 0; }
+.step-arrow { align-self: center; color: var(--slate); font-size: 1.3rem; }
+.anecdote { color: var(--ink); }
+.anecdote::after { content: ""; display: block; clear: both; }
+
+/* ---------- Mentor / Internship panels ---------- */
+.duo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: stretch; }
+.panel { border-radius: 14px; padding: 2rem 2.2rem; display: flex; flex-direction: column; gap: .6rem; }
+.panel-dark { background: var(--blue-deep); color: #E8F2FB; }
+.panel-dark h2, .panel-dark .panel-title { color: #fff; font-size: 1.5rem; }
+.panel-dark p { color: #CDE2F0; }
+.panel-dark .quote { font-style: italic; color: #A8CBE8; }
+.panel-outline { border: 1.5px solid var(--blue); background: #fff; }
+.panel-outline .panel-title { font-size: 1.5rem; }
+.panel .btn { align-self: flex-start; margin-top: .3rem; }
+.panel .btn-row { margin-top: .3rem; }
+.checklist { padding-left: 1.1rem; }
+.checklist li { margin: .15rem 0; }
+
+/* ---------- News listing (auto-generated cards) ---------- */
+.news-grid { margin: 1.2rem 0 1rem; }
+/* Quarto's listing renders its own card markup; these rules make
+   it match the .card look above. */
+.news-grid .listing-actions, .news-grid .listing-categories { display: none; }
+.news-grid .quarto-listing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.news-grid .listing .listing-item {
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 1.2rem 1.3rem;
+}
+.news-grid .listing .listing-item .post-title { font-size: 1.05rem; margin: .2rem 0; }
+.news-grid .listing .listing-item .post-meta { color: var(--slate); font-size: .85rem; }
+.news-grid .listing .listing-item .listing-description { color: var(--slate); font-size: .95rem; }
+
+/* ---------- Funders ---------- */
+.funders .eyebrow { color: var(--slate); text-align: center; }
+.funder-row { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: center; margin-top: 1rem; }
+.funder {
+  border: 1px solid var(--line); border-radius: 10px;
+  padding: .55rem 1.1rem; font-weight: 600; font-size: .92rem;
+  color: var(--slate); background: #fff;
+}
+
+/* ---------- Closing CTA band ---------- */
+.cta-band { background: var(--blue-deep); color: #fff; padding: 3rem 0; }
+.cta-band h2 { color: #fff; margin-bottom: 1rem; }
+
+/* ---------- Footer ---------- */
+.footnotes, .footer { font-size: .88rem; color: var(--slate); }
+.nav-footer { border-top: 1px solid var(--line); background: #fff; }
+.nav-footer .nav-footer-center { color: var(--slate); }
+
+/* ---------- Responsive: stack columns on small screens ---------- */
+@media (max-width: 900px) {
+  .hero-grid, .feature-grid, .duo-grid, .card-grid.two { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: 1fr; }
+  .step-arrow { transform: rotate(90deg); justify-self: center; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .news-grid .quarto-listing { grid-template-columns: 1fr; }
+}
+
+/* Force Quarto's grid wrapper into our card style */
+.news-grid .grid-listing-l-container { display: contents; }
+
+/* News cards: hide the gray image placeholder Quarto adds when a
+   post has no thumbnail image. */
+.news-grid .listing-item-img-placeholder { display: none; }
+
+
+/* ---------- Instructor profile pages ---------- */
+/* A small photo + intro block at the top of each instructor page. */
+.profile-head {
+  display: flex;
+  gap: 1.6rem;
+  align-items: flex-start;
+  margin: .4rem 0 1.6rem;
+}
+.profile-head .profile-photo { width: 170px; height: 170px; border-radius: 50%; object-fit: cover; }
+.profile-head .profile-roles { font-weight: 700; color: var(--ink); }
+.profile-head .profile-inst { color: var(--slate); }
+
+/* ---------- Navbar dropdowns (desktop) ---------- */
+/* Dropdown menus open on CLICK (standard Bootstrap behavior) on all
+   screen sizes; these rules only restyle the panel to match the site. */
+@media (min-width: 992px) {
+  .navbar .dropdown-menu {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(14, 82, 143, .14);
+    padding: .4rem;
+  }
+  .navbar .dropdown-item {
+    color: var(--ink);
+    font-weight: 600;
+    font-size: .95rem;
+    border-radius: 6px;
+    padding: .45rem .8rem;
+  }
+  .navbar .dropdown-item:hover, .navbar .dropdown-item:focus { background: var(--sky-pale); color: var(--blue-deep); }
+  .navbar .dropdown-divider { border-color: var(--line); margin: .3rem 0; }
+}
+
+/* ---------- Embedded Google Form ---------- */
+.form-embed { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 1rem 0 1.6rem; }
+
+/* ============================================================
+   HERO v2 — larger photo, balanced spacing, one-line buttons.
+   Used by both hero options (A static / B hover).
+   ============================================================ */
+.hero-v2 { padding: 2.6rem 0 2.8rem; }
+.hero-v2 .hero-main {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.6rem;
+  align-items: stretch;
+}
+.hero-v2 .hero-copy { align-self: center; }
+.hero-v2 .hero-photo {
+  margin: 0;
+  height: 100%;
+}
+.hero-v2 .hero-photo img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.hero-v2 .hero-ctas {
+  display: flex;
+  gap: .8rem;
+  margin-top: 1.6rem;
+}
+.hero-v2 .hero-ctas .btn { white-space: nowrap; }
+
+/* Option label strips (temporary — for team comparison) */
+.hero-option-label {
+  text-align: center;
+  padding: 1.1rem 0;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--slate);
+  background: #fff;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+}
+
+/* ============================================================
+   HERO v2 — Option B hover effects
+   ============================================================ */
+.hero-hover .btn {
+  transition: transform .18s ease, box-shadow .18s ease,
+              background-color .18s ease, color .18s ease;
+}
+.hero-hover .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 76, 141, .22);
+}
+.hero-hover .btn-outline:hover { background: var(--blue-050); color: var(--blue-900); }
+.hero-hover .hero-photo {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: box-shadow .25s ease;
+}
+.hero-hover .hero-photo img {
+  transition: transform .6s ease;
+}
+.hero-hover .hero-photo:hover {
+  box-shadow: 0 10px 28px rgba(23, 76, 141, .18);
+}
+.hero-hover .hero-photo:hover img { transform: scale(1.05); }
+
+@media (max-width: 900px) {
+  .hero-v2 .hero-main { grid-template-columns: 1fr; }
+  .hero-v2 .hero-photo img { min-height: 300px; }
+  .hero-v2 .hero-ctas { flex-wrap: wrap; }
+}
+
+/* ============================================================
+   HERO v2 — Option B: button-hover media swap.
+   Hovering an audience button crossfades the photo and swaps
+   the caption line. Desktop hover only; mobile shows default.
+   ============================================================ */
+.hero-hover .hero-media-col { align-self: stretch; }
+.hero-hover .hero-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 430px;
+  background: var(--mist);
+}
+.hero-hover .hero-media-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+.hero-hover .hero-media-img.active { opacity: 1; }
+.hero-hover .hero-media-caption {
+  margin: .9rem 0 0;
+  color: var(--slate);
+  font-size: .98rem;
+  min-height: 3.3em;
+}
+
+/* Mockup layout: title + buttons left (buttons bottom-aligned
+   with the photo), photo + caption right. Fixed media height and
+   reserved caption lines keep the hero height stable. */
+.hero-hover .hero-main {
+  grid-template-columns: 1.15fr .85fr;
+  gap: 2.2rem;
+}
+.hero-hover .hero-copy {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+.hero-hover .hero-title { margin-bottom: 0; }
+.hero-hover .hero-ctas {
+  margin-top: auto;
+  padding-top: 1.4rem;
+  gap: .6rem;
+}
+.hero-hover .hero-ctas .btn {
+  padding: .55rem 1rem;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+.hero-hover .hero-media { height: 400px; }
+.hero-hover .hero-media-caption { min-height: 4.6em; }
+
+@media (max-width: 900px) {
+  .hero-hover .hero-main { grid-template-columns: 1fr; }
+  .hero-hover .hero-media { height: 320px; }
+  .hero-hover .hero-ctas { flex-wrap: wrap; }
+  .hero-hover .hero-ctas .btn { white-space: normal; }
+}
+
+/* ============================================================
+   HERO v2 — Option B: four palette-colored buttons (left→right:
+   blue, teal-blue, green, orange). White text on the first three
+   (darkened just enough to pass WCAG AA ≥4.5:1); the orange keeps
+   its true palette hue with dark ink text (9.3:1).
+   ============================================================ */
+.hero-hover a[data-media="teach"]   { background: #136DBD; }
+.hero-hover a[data-media="student"] { background: #1D7595; }
+.hero-hover a[data-media="mentor"]  { background: #0E7D51; }
+.hero-hover a[data-media="intern"]  { background: #9C6B00; color: #FFFFFF; }
+.hero-hover a[data-media="intern"]:hover { color: #FFFFFF; }
+
+/* Subtitle centered in the space between title and buttons */
+.hero-hover .hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: space-between;
+}
+.hero-hover .hero-sub { margin: 0; }
+.hero-hover .hero-ctas { margin-top: 0; }

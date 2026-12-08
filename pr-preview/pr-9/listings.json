@@ -1,0 +1,48 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/2027-01-opportunity.html",
+      "/news/2026-12-workshop.html",
+      "/news/2026-11-publication.html"
+    ]
+  },
+  {
+    "listing": "/reflections.html",
+    "items": [
+      "/reflections/rosa-on-why.html",
+      "/reflections/instructor-voice.html"
+    ]
+  },
+  {
+    "listing": "/instructors.html",
+    "items": [
+      "/instructors/katherine-cox.html",
+      "/instructors/rosa-alcazar.html"
+    ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/news/2027-01-opportunity.html",
+      "/news/2026-12-workshop.html",
+      "/news/2026-11-publication.html"
+    ]
+  },
+  {
+    "listing": "/curricula.html",
+    "items": [
+      "/curricula/16s-microbiome.html",
+      "/curricula/datasets/alcohol-consumption.html",
+      "/curricula/datasets/alzheimers-disease.html",
+      "/curricula/datasets/fefifo-diet-study.html",
+      "/curricula/datasets/miso-study.html",
+      "/curricula/biodigs.html",
+      "/curricula/microbial-mysteries.html",
+      "/curricula/model-organisms-biological-databases.html",
+      "/curricula/rna-seq.html",
+      "/curricula/datasets/fly-gut-midgut.html",
+      "/curricula/datasets/mouse-brain-data.html"
+    ]
+  }
+]
