@@ -21,12 +21,19 @@ website:
   # below is the standard Quarto navbar.
   navbar:
     logo: assets/cmoor_logo.png
-    logo-alt: "C-MOOR home"
+    logo-alt: "C-MOOR"
     pinned: true
-    background: light
-    collapse-below: lg
-    left: []
     right:
+      - text: Perspectives
+        href: perspectives.qmd
+      - text: Instructors
+        href: instructors.qmd
+      - text: Students
+        menu:
+          - text: Internships
+            href: internships.qmd
+          - text: Scholars
+            href: scholars.qmd
       - text: Curriculum
         menu:
           - text: Overview
@@ -39,33 +46,23 @@ website:
             href: curricula/biodigs.qmd
           - text: Microbial Mysteries CURE
             href: curricula/microbial-mysteries.qmd
-          - text: Model Organisms and Biological Databases Module
+          - text: Model Organisms & Biological Databases
             href: curricula/model-organisms-biological-databases.qmd
-      - text: Instructors
-        menu:
-          - text: Directory
-            href: instructors.qmd
-          - text: Training workshops
-            href: workshops.qmd
-          - text: I want to teach
-            href: want-to-teach.qmd
-      - text: Students
-        href: students.qmd
-      - text: Research mentors
-        href: mentor.qmd
-      - text: Internships
-        href: internships.qmd
-      - text: Impact
-        href: impact.qmd
       - text: Forum
-        url: https://help.c-moor.org   # C-MOOR Academy discussion forum
+        href: https://help.c-moor.org
+        aria-label: "C-MOOR forum (external)"
+        target: _blank
       - text: About
-        href: about.qmd
-      - text: Give
-        href: give.qmd
-        aria-label: Donate to C-MOOR
+        menu:
+          - text: Overview
+            href: about.qmd
+          - text: History
+            href: history.qmd
+          - text: Funding
+            href: funding.qmd
+          - text: Give
+            href: give.qmd
 
-  # --- Footer columns ------------------------------------------
   page-footer:
     border: false
     center:

@@ -1,0 +1,42 @@
+---
+title: Funding
+---
+
+::: {.page-intro}
+## Supported by federal and institutional partners
+
+C-MOOR is funded through competitive grants and institutional support that pay
+for curriculum development, cloud computing, student stipends, and instructor
+training.
+:::
+
+## Current support
+
+- **NIH NHGRI** —
+  [Award #UE5HG013799](https://reporter.nih.gov/project-details/10983250),
+  supporting C-MOOR Scholars and curriculum expansion
+  (Notre Dame of Maryland University & Clovis Community College, 2024).
+- **NSF IUSE** —
+  [Award #2021013](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2021013),
+  supporting the development of course-based undergraduate research
+  experiences (Carnegie Institution, Johns Hopkins University & Clovis
+  Community College, 2020).
+- **Carnegie Science Venture Grant** — the founding support that launched
+  C-MOOR in 2016.
+- **[BEIC](https://beic.dtei.uci.edu)** — named Clovis Community College,
+  Notre Dame of Maryland University, and Carnegie Institution BEIC Fellows
+  in 2023.
+- **PODER** — partner for the annual student research symposium.
+
+## With gratitude
+
+The people who make this work possible are our students, instructors, and
+mentors — and the institutional staff who keep cloud platforms, classrooms,
+and transfer pathways running behind the scenes.
+
+::: {.cta-band-inner}
+### Want to support C-MOOR?
+
+[Give](give.qmd){.btn .btn-primary} ·
+[Partner with us](about.qmd#contact){.btn .btn-outline}
+:::

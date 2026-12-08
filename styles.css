@@ -91,15 +91,6 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 .navbar .nav-link.active { color: var(--blue); border-bottom: 2px solid var(--blue); }
 /* The external Forum link gets a subtle out-arrow cue */
 .navbar .nav-link[href^="https://help.c-moor.org"]::after { content: "\2197"; font-size: .75em; margin-left: .25rem; opacity: .65; }
-/* The "Give" item (last in the right-side list) becomes an
-   orange pill, matching the mockup's call-to-action style. */
-.navbar .navbar-nav.ms-auto .nav-item:last-child .nav-link {
-  background: var(--amber);
-  color: #1b1b1b !important;
-  border-radius: 6px;
-  padding: .35rem .9rem !important;
-  font-weight: 700;
-}
 
 /* ---------- Hero ---------- */
 .hero { background: linear-gradient(180deg, var(--sky-pale) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
@@ -296,3 +287,162 @@ a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: n
 
 /* ---------- Embedded Google Form ---------- */
 .form-embed { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin: 1rem 0 1.6rem; }
+
+/* ============================================================
+   HERO v2 — larger photo, balanced spacing, one-line buttons.
+   Used by both hero options (A static / B hover).
+   ============================================================ */
+.hero-v2 { padding: 2.6rem 0 2.8rem; }
+.hero-v2 .hero-main {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.6rem;
+  align-items: stretch;
+}
+.hero-v2 .hero-copy { align-self: center; }
+.hero-v2 .hero-photo {
+  margin: 0;
+  height: 100%;
+}
+.hero-v2 .hero-photo img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.hero-v2 .hero-ctas {
+  display: flex;
+  gap: .8rem;
+  margin-top: 1.6rem;
+}
+.hero-v2 .hero-ctas .btn { white-space: nowrap; }
+
+/* Option label strips (temporary — for team comparison) */
+.hero-option-label {
+  text-align: center;
+  padding: 1.1rem 0;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--slate);
+  background: #fff;
+  border-top: 1px dashed var(--line);
+  border-bottom: 1px dashed var(--line);
+}
+
+/* ============================================================
+   HERO v2 — Option B hover effects
+   ============================================================ */
+.hero-hover .btn {
+  transition: transform .18s ease, box-shadow .18s ease,
+              background-color .18s ease, color .18s ease;
+}
+.hero-hover .btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(23, 76, 141, .22);
+}
+.hero-hover .btn-outline:hover { background: var(--blue-050); color: var(--blue-900); }
+.hero-hover .hero-photo {
+  border-radius: 14px;
+  overflow: hidden;
+  transition: box-shadow .25s ease;
+}
+.hero-hover .hero-photo img {
+  transition: transform .6s ease;
+}
+.hero-hover .hero-photo:hover {
+  box-shadow: 0 10px 28px rgba(23, 76, 141, .18);
+}
+.hero-hover .hero-photo:hover img { transform: scale(1.05); }
+
+@media (max-width: 900px) {
+  .hero-v2 .hero-main { grid-template-columns: 1fr; }
+  .hero-v2 .hero-photo img { min-height: 300px; }
+  .hero-v2 .hero-ctas { flex-wrap: wrap; }
+}
+
+/* ============================================================
+   HERO v2 — Option B: button-hover media swap.
+   Hovering an audience button crossfades the photo and swaps
+   the caption line. Desktop hover only; mobile shows default.
+   ============================================================ */
+.hero-hover .hero-media-col { align-self: stretch; }
+.hero-hover .hero-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  height: 430px;
+  background: var(--mist);
+}
+.hero-hover .hero-media-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity .45s ease;
+}
+.hero-hover .hero-media-img.active { opacity: 1; }
+.hero-hover .hero-media-caption {
+  margin: .9rem 0 0;
+  color: var(--slate);
+  font-size: .98rem;
+  min-height: 3.3em;
+}
+
+/* Mockup layout: title + buttons left (buttons bottom-aligned
+   with the photo), photo + caption right. Fixed media height and
+   reserved caption lines keep the hero height stable. */
+.hero-hover .hero-main {
+  grid-template-columns: 1.15fr .85fr;
+  gap: 2.2rem;
+}
+.hero-hover .hero-copy {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+}
+.hero-hover .hero-title { margin-bottom: 0; }
+.hero-hover .hero-ctas {
+  margin-top: auto;
+  padding-top: 1.4rem;
+  gap: .6rem;
+}
+.hero-hover .hero-ctas .btn {
+  padding: .55rem 1rem;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+.hero-hover .hero-media { height: 400px; }
+.hero-hover .hero-media-caption { min-height: 4.6em; }
+
+@media (max-width: 900px) {
+  .hero-hover .hero-main { grid-template-columns: 1fr; }
+  .hero-hover .hero-media { height: 320px; }
+  .hero-hover .hero-ctas { flex-wrap: wrap; }
+  .hero-hover .hero-ctas .btn { white-space: normal; }
+}
+
+/* ============================================================
+   HERO v2 — Option B: four palette-colored buttons (left→right:
+   blue, teal-blue, green, orange). White text on the first three
+   (darkened just enough to pass WCAG AA ≥4.5:1); the orange keeps
+   its true palette hue with dark ink text (9.3:1).
+   ============================================================ */
+.hero-hover a[data-media="teach"]   { background: #136DBD; }
+.hero-hover a[data-media="student"] { background: #1D7595; }
+.hero-hover a[data-media="mentor"]  { background: #0E7D51; }
+.hero-hover a[data-media="intern"]  { background: #9C6B00; color: #FFFFFF; }
+.hero-hover a[data-media="intern"]:hover { color: #FFFFFF; }
+
+/* Subtitle centered in the space between title and buttons */
+.hero-hover .hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+  justify-content: space-between;
+}
+.hero-hover .hero-sub { margin: 0; }
+.hero-hover .hero-ctas { margin-top: 0; }
