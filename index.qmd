@@ -18,7 +18,7 @@ listing:
      which avoids Quarto's markdown parser re-interpretation and keeps
      each section independently editable. -->
 
-{{< include partials/hero.html >}}
+{{< include partials/hero-hover.html >}}
 
 {{< include partials/stats.html >}}
 

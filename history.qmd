@@ -1,0 +1,99 @@
+---
+title: History
+---
+
+::: {.page-intro}
+## From a kitchen-table idea to a national program
+
+C-MOOR began at the Carnegie Institution for Science in 2016 and now spans
+community colleges, universities, and research institutions across the country.
+:::
+
+## Milestones
+
+::: {.timeline}
+
+::: {.timeline-item}
+::: {.timeline-date}
+September 2024
+:::
+
+Notre Dame of Maryland University and Clovis Community College receive funding
+from NIH NHGRI
+[Award #UE5HG013799](https://reporter.nih.gov/project-details/10983250).
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+May 2023
+:::
+
+Clovis Community College, Notre Dame of Maryland University, and Carnegie
+Institution named [BEIC Fellows](https://beic.dtei.uci.edu).
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+January 2023
+:::
+
+Jennifer Kerr incorporates the RNA-seq miniCURE into the NDMU "Genetics"
+BIO-239.
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+May 2022
+:::
+
+C-MOOR Scholars present posters at the 1st Annual Clovis Community College
+Research Symposium with PODER.
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+August 2021
+:::
+
+Rosa Alcazar offers a Course-based Undergraduate Research Experience (CURE)
+focused on single-cell data through the CCC "Research in Biology" BIOL-12.
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+December 2020
+:::
+
+Carnegie Institution, Johns Hopkins University, and Clovis Community College
+receive funding from
+[NSF IUSE Award #2021013](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2021013).
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+August 2018
+:::
+
+Stephanie Coffman incorporates the RNA-seq miniCURE into the CCC "Biology for
+Science Majors" BIOL-11A.
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+January 2017
+:::
+
+Rosa Alcazar and Katherine Cox teach the JHU Intersession Course "Introductory
+RNA-seq analysis using R" AS.020.235.
+:::
+
+::: {.timeline-item}
+::: {.timeline-date}
+July 2016
+:::
+
+C-MOOR starts with a Carnegie Science Venture Grant to Frederick Tan and Zehra
+Nizami, who recruit Rosa Alcazar to launch the project.
+:::
+
+:::

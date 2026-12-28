@@ -1,0 +1,87 @@
+<!-- ============================================================
+HERO — Option B (button-hover media swap), mockup layout:
+title + buttons in the left column (buttons bottom-aligned with
+the photo), photo + caption in the right column. Hovering a
+button crossfades the photo and swaps the caption. On touch
+devices the default photo shows and buttons work as links.
+Buttons link exactly as before. [EXPERIMENT — Option B]
+============================================================ -->
+<section class="hero hero-v2 hero-hover">
+<div class="wrap">
+<div class="hero-main">
+<div class="hero-copy">
+<h1 class="hero-title">Real genomics research, starting in a&nbsp;student's first biology course.</h1>
+<p class="hero-sub">
+C-MOOR brings free, open genomic data-science research experiences to
+students at all institutions, including community colleges — with
+training for instructors and support from scientists who mentor.
+</p>
+<div class="hero-ctas">
+<a class="btn btn-primary" data-media="teach"
+data-caption="Free curricula that fit inside an intro biology course — with instructor training and cloud compute provided."
+href="teach.qmd">I teach</a>
+<a class="btn btn-primary" data-media="student"
+data-caption="Do real research in your first biology course — no coding experience needed, and everything runs in the cloud."
+href="students.qmd">I'm a student</a>
+<a class="btn btn-primary" data-media="mentor"
+data-caption="Give feedback on posters and answer career questions — a few hours a month, on your schedule."
+href="mentor.qmd">I want to mentor</a>
+<a class="btn btn-primary" data-media="intern"
+data-caption="Our scholars arrive with R, RNA-seq analysis, and poster presentation experience."
+href="internships.qmd">Host an intern</a>
+</div>
+</div>
+<div class="hero-media-col">
+<div class="hero-media">
+<img class="hero-media-img active" data-key="default"
+src="assets/scholars-posters.jpg"
+alt="C-MOOR scholars presenting research posters" width="1280" height="719">
+<img class="hero-media-img" data-key="student"
+src="assets/hero-photo-abrcms-poster.jpg"
+alt="A C-MOOR scholar presenting her microbiome research poster at the ABRCMS conference" width="800" height="1131">
+<img class="hero-media-img" data-key="teach"
+src="assets/hero-photo-ndmu.jpg" alt="I teach placeholder photo">
+<img class="hero-media-img" data-key="mentor"
+src="assets/hero-photo-symposium.jpg" alt="I want to mentor placeholder photo">
+<img class="hero-media-img" data-key="intern"
+src="assets/hero-photo-gauri.jpg" alt="Host an intern placeholder photo">
+</div>
+<p class="hero-media-caption"
+data-default="C-MOOR Scholars presenting their research at the annual symposium.">
+C-MOOR Scholars presenting their research at the annual symposium.
+</p>
+</div>
+</div>
+</div>
+<script>
+window.addEventListener('DOMContentLoaded', function () {
+var box = document.querySelector('.hero-hover');
+var imgs = box.querySelectorAll('.hero-media-img');
+var cap = box.querySelector('.hero-media-caption');
+var defaultCap = cap.getAttribute('data-default');
+function activate(key) {
+imgs.forEach(function (im) {
+im.classList.toggle('active', im.getAttribute('data-key') === key);
+});
+}
+box.querySelectorAll('.hero-ctas .btn').forEach(function (btn) {
+btn.addEventListener('mouseenter', function () {
+activate(btn.getAttribute('data-media'));
+cap.textContent = btn.getAttribute('data-caption');
+});
+btn.addEventListener('mouseleave', function () {
+activate('default');
+cap.textContent = defaultCap;
+});
+btn.addEventListener('focus', function () {
+activate(btn.getAttribute('data-media'));
+cap.textContent = btn.getAttribute('data-caption');
+});
+btn.addEventListener('blur', function () {
+activate('student');
+cap.textContent = defaultCap;
+});
+});
+});
+</script>
+</section>
