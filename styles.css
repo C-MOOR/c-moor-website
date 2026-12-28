@@ -94,13 +94,9 @@ p.center { display: flex; justify-content: center; gap: .75rem; flex-wrap: wrap;
 
 /* ---------- Hero ---------- */
 .hero { background: linear-gradient(180deg, var(--sky-pale) 0%, #fff 100%); padding: 3.4rem 0 3rem; }
-.hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; }
 .hero-title { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; margin-bottom: 1rem; }
 .hero-sub { color: var(--slate); max-width: 34rem; margin-bottom: 1.4rem; }
 .hero-ctas { display: flex; gap: .7rem; flex-wrap: wrap; }
-.hero-photo img { width: 100%; height: auto; border-radius: 12px; }
-.hero-photo { margin: 0; }
-
 /* ---------- Stats band ---------- */
 .stats { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #fff; }
 .stats-grid {
@@ -300,16 +296,6 @@ a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: n
   align-items: stretch;
 }
 .hero-v2 .hero-copy { align-self: center; }
-.hero-v2 .hero-photo {
-  margin: 0;
-  height: 100%;
-}
-.hero-v2 .hero-photo img {
-  width: 100%;
-  height: 430px;
-  object-fit: cover;
-  border-radius: 14px;
-}
 .hero-v2 .hero-ctas {
   display: flex;
   gap: .8rem;
@@ -317,22 +303,8 @@ a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: n
 }
 .hero-v2 .hero-ctas .btn { white-space: nowrap; }
 
-/* Option label strips (temporary — for team comparison) */
-.hero-option-label {
-  text-align: center;
-  padding: 1.1rem 0;
-  font-size: .8rem;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--slate);
-  background: #fff;
-  border-top: 1px dashed var(--line);
-  border-bottom: 1px dashed var(--line);
-}
-
 /* ============================================================
-   HERO v2 — Option B hover effects
+   HERO v2 — button hover effects
    ============================================================ */
 .hero-hover .btn {
   transition: transform .18s ease, box-shadow .18s ease,
@@ -343,22 +315,9 @@ a.chip:hover { border-color: var(--blue); color: var(--blue); text-decoration: n
   box-shadow: 0 6px 16px rgba(23, 76, 141, .22);
 }
 .hero-hover .btn-outline:hover { background: var(--blue-050); color: var(--blue-900); }
-.hero-hover .hero-photo {
-  border-radius: 14px;
-  overflow: hidden;
-  transition: box-shadow .25s ease;
-}
-.hero-hover .hero-photo img {
-  transition: transform .6s ease;
-}
-.hero-hover .hero-photo:hover {
-  box-shadow: 0 10px 28px rgba(23, 76, 141, .18);
-}
-.hero-hover .hero-photo:hover img { transform: scale(1.05); }
 
 @media (max-width: 900px) {
   .hero-v2 .hero-main { grid-template-columns: 1fr; }
-  .hero-v2 .hero-photo img { min-height: 300px; }
   .hero-v2 .hero-ctas { flex-wrap: wrap; }
 }
 

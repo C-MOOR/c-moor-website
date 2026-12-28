@@ -48,6 +48,8 @@ website:
             href: curricula/microbial-mysteries.qmd
           - text: Model Organisms & Biological Databases
             href: curricula/model-organisms-biological-databases.qmd
+      - text: News
+        href: news.qmd
       - text: Forum
         href: https://help.c-moor.org
         aria-label: "C-MOOR forum (external)"
